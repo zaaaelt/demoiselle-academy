@@ -63,6 +63,9 @@ body{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(-
 @media(max-width:640px){.poses{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.poses video{scroll-snap-align:center}}
 .pay{display:none;gap:8px;flex-wrap:wrap;margin-bottom:8px}.pay.on{display:flex}.pay a{flex:1 1 120px;text-align:center;padding:12px 14px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}.pay .stripe{background:#635bff;color:#fff}.pay .paypal{background:#ffc439;color:#111}
 .eur{font-size:12.5px;color:var(--muted);margin:-4px 0 8px}
+.about-wrap{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
+.me{margin:0}.me img{width:100%!important;height:auto!important;aspect-ratio:auto!important;transform:none!important;border-radius:24px;box-shadow:0 12px 28px rgba(90,20,40,.18);display:block}
+@media(max-width:640px){.about-wrap{grid-template-columns:1fr}.me{max-width:280px;margin:0 auto}}
 .reviews{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .review{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .review .st{color:#e0a321;letter-spacing:2px;font-size:15px}
@@ -264,7 +267,9 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
 <section id="apropos">
   <div class="wrap"><div class="panel">
     <h2><span class="num">02</span>Qui suis-je ?</h2>
-    <div class="about">
+    <div class="about-wrap">
+      <figure class="me"><img src="portrait.webp" alt="Fondatrice de Demoiselle Academy, formatrice en extension de cils" loading="lazy" width="720" height="1280"></figure>
+      <div class="about">
       <div>
         <p>Je suis esthéticienne diplômée en extension de cils depuis 2012, et formatrice diplômée. J'ai ensuite suivi les formations lash lift, IPL et laser visage, Hydrafacial, cryolipolyse, lipocavitation et RF, microneedling, blanchiment dentaire, PRP, butt lift, madérothérapie, Halo et BBL de Sciton, et bien d'autres.</p>
         <p>À 23 ans, j'ai acheté mon premier salon. À 29 ans, j'en ai ouvert un deuxième en plein centre-ville de Montréal. J'ai formé des esthéticiennes aux USA, au Canada, en France et au Maroc.</p>
@@ -277,6 +282,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <li>A formé aux USA, au Canada, en France et au Maroc</li>
         <li>Gestion de salons à Marrakech</li>
       </ul>
+    </div>
     </div>
     <div class="cta-row"><a class="btn" href="#offres">Apprendre avec moi</a></div></div>
   </div>
