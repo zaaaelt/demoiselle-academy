@@ -170,6 +170,9 @@ section h2 .num{font-family:'Cormorant Garamond',serif;color:var(--accent);font-
 .about p{color:var(--muted);margin-bottom:10px}
 .about ul{list-style:none}
 .about li{background:var(--pill);border-radius:999px;padding:8px 14px;margin-bottom:7px;font-size:14px}
+.card.laser{margin-top:16px;display:grid;grid-template-columns:1.1fr 1fr auto;gap:18px;align-items:center;border-color:#c9a25a}
+.card.laser .tag{position:absolute;top:-12px;left:22px}.card.laser ul{margin:0}.laser-cta{min-width:200px}
+@media(max-width:800px){.card.laser{grid-template-columns:1fr}}
 .option{margin-top:14px;font-size:14px;color:var(--muted)}.option a{color:var(--accent);font-weight:600}
 .f h3{font-size:15px;letter-spacing:.06em;margin-bottom:4px}
 .faq summary::after{content:"+";float:right;color:var(--accent);font-weight:600}
@@ -249,7 +252,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
       <div class="f"><h3>Lipocavitation &amp; RF</h3><p>Déroulé d'une séance, protocoles, contre-indications, précautions.</p></div>
       <div class="f"><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
     </div>
-    <p class="option"><b>En option : Carbon peel.</b> Un soin laser plus avancé, pour celles qui ont déjà des notions en laser. <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20suis%20int%C3%A9ress%C3%A9e%20par%20l'option%20Carbon%20peel." target="_blank" rel="noopener">Me renseigner sur WhatsApp</a></p></div>
+    <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#offres">Voir le pack</a></p></div>
   </div>
 </section>
 
@@ -374,6 +377,24 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <!-- PAIEMENT_ACCOMPAGNEE : lien à mettre dans PAY.accompagnee en bas du fichier -->
         <div class="pay" data-offer="accompagnee"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20la%20formation%20accompagn%C3%A9e%20(229%20%24)." target="_blank" rel="noopener">Je réserve</a>
+      </div>
+    </div>
+        <div class="card laser">
+      <span class="tag gold">Niveau avancé</span>
+      <div>
+        <h3>Pack Laser avancé</h3>
+        <p class="sub">IPL, laser et carbon peel, pour celles qui ont déjà des notions en laser</p>
+        <div class="price">129 $</div><p class="eur">soit environ 89 €</p>
+      </div>
+      <ul>
+        <li>3 formations PDF : IPL, laser, carbon peel</li>
+        <li>Protocoles, réglages, contre-indications</li>
+        <li>Envoyées dès le paiement confirmé</li>
+      </ul>
+      <div class="laser-cta">
+        <!-- PAIEMENT_LASER : lien à mettre dans PAY.laser en bas du fichier -->
+        <div class="pay" data-offer="laser"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20Pack%20Laser%20avanc%C3%A9%20(129%20%24)." target="_blank" rel="noopener">Je le veux</a>
       </div>
     </div>
     <p class="note">L'attestation remise est une attestation de suivi de formation, pas un diplôme d'État. Respecte la réglementation de ton pays et les consignes du fabricant de ton appareil.</p></div>
@@ -503,7 +524,8 @@ var PAY={
   accompagnee:{stripe:"",paypal:""},
   express:{stripe:"",paypal:""},
   cadeaux:{stripe:"",paypal:""},
-  kit:{stripe:"",paypal:""}
+  kit:{stripe:"",paypal:""},
+  laser:{stripe:"",paypal:""}
 };
 document.querySelectorAll('.pay').forEach(function(d){var p=PAY[d.dataset.offer]||{},h='';
  if(p.stripe)h+='<a class="stripe" href="'+p.stripe+'" target="_blank" rel="noopener">Payer par carte</a>';
