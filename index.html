@@ -61,6 +61,7 @@ body{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(-
 .poses{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
 .poses video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#f3dde3;box-shadow:0 8px 20px rgba(90,20,40,.12)}
 @media(max-width:640px){.poses{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.poses video{scroll-snap-align:center}}
+.pay{display:none;gap:8px;flex-wrap:wrap;margin-bottom:8px}.pay.on{display:flex}.pay a{flex:1 1 120px;text-align:center;padding:12px 14px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}.pay .stripe{background:#635bff;color:#fff}.pay .paypal{background:#ffc439;color:#111}
 .reviews{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
 .review{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px}
 .review .st{color:#e0a321;letter-spacing:2px;font-size:15px}
@@ -331,7 +332,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Le PDF complet, à garder</li>
           <li>Envoyé dès le paiement confirmé</li>
         </ul>
-        <!-- PAIEMENT_PDF -->
+        <!-- PAIEMENT_PDF : lien à mettre dans PAY.pdf en bas du fichier -->
+        <div class="pay" data-offer="pdf"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20acheter%201%20formation%20(39%20%E2%82%AC)%20%3A%20" target="_blank" rel="noopener">J'achète</a>
       </div>
       <div class="card featured">
@@ -345,7 +347,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Les 4 PDF complets</li>
           <li>Envoyés dès le paiement confirmé</li>
         </ul>
-        <!-- PAIEMENT_LOT -->
+        <!-- PAIEMENT_LOT : lien à mettre dans PAY.lot en bas du fichier -->
+        <div class="pay" data-offer="lot"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20les%204%20formations%20(99%20%E2%82%AC)." target="_blank" rel="noopener">J'achète les 4</a>
       </div>
       <div class="card">
@@ -359,7 +362,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Correction de tes poses sur photos</li>
           <li>Attestation de suivi de formation</li>
         </ul>
-        <!-- PAIEMENT_ACCOMPAGNEE -->
+        <!-- PAIEMENT_ACCOMPAGNEE : lien à mettre dans PAY.accompagnee en bas du fichier -->
+        <div class="pay" data-offer="accompagnee"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20la%20formation%20accompagn%C3%A9e%20(149%20%E2%82%AC)." target="_blank" rel="noopener">Je réserve</a>
       </div>
     </div>
@@ -396,7 +400,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Tous les textes et hashtags</li>
           <li>Calendrier : quoi publier, quel jour</li>
         </ul>
-        <!-- PAIEMENT_EXPRESS -->
+        <!-- PAIEMENT_EXPRESS : lien à mettre dans PAY.express en bas du fichier -->
+        <div class="pay" data-offer="express"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20Express." target="_blank" rel="noopener">Je réserve</a>
       </div>
       <div class="card featured">
@@ -411,7 +416,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Visuels de la carte cadeau</li>
           <li>Message WhatsApp prêt à envoyer à tes clientes</li>
         </ul>
-        <!-- PAIEMENT_CADEAUX -->
+        <!-- PAIEMENT_CADEAUX : lien à mettre dans PAY.cadeaux en bas du fichier -->
+        <div class="pay" data-offer="cadeaux"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20%2B%20Cartes%20cadeaux." target="_blank" rel="noopener">Je réserve</a>
       </div>
       <div class="card">
@@ -426,7 +432,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Story « Offrez une carte cadeau »</li>
           <li>Tu changes ton nom, tes soins et tes prix sur Canva</li>
         </ul>
-        <!-- PAIEMENT_KIT_CANVA -->
+        <!-- PAIEMENT_KIT_CANVA : lien à mettre dans PAY.kit en bas du fichier -->
+        <div class="pay" data-offer="kit"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(19%20%E2%82%AC)." target="_blank" rel="noopener">Je le veux</a>
       </div>
     </div></div>
@@ -476,6 +483,23 @@ function t(){var d=end-Date.now();if(d<=0){el.textContent='· Fermée';return}
 var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
 el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})();
 (function(){var s=document.getElementById('snow');if(!s)return;for(var i=0;i<14;i++){var e=document.createElement('i');e.textContent='❄';e.style.left=(i*7.3%100)+'%';e.style.fontSize=(10+(i*7)%10)+'px';e.style.opacity=(.5+(i%4)/10);e.style.animationDuration=(9+(i*3)%8)+'s';e.style.animationDelay=(-(i*1.7)%9)+'s';s.appendChild(e)}})();
+</script>
+<script>
+/* LIENS DE PAIEMENT PERSO (Stripe perso et PayPal perso de zz, JAMAIS ceux d'Olaé).
+   Colle chaque lien entre les guillemets. Tant qu'un lien est vide, son bouton reste caché
+   et seul le bouton WhatsApp s'affiche. */
+var PAY={
+  pdf:{stripe:"",paypal:""},
+  lot:{stripe:"",paypal:""},
+  accompagnee:{stripe:"",paypal:""},
+  express:{stripe:"",paypal:""},
+  cadeaux:{stripe:"",paypal:""},
+  kit:{stripe:"",paypal:""}
+};
+document.querySelectorAll('.pay').forEach(function(d){var p=PAY[d.dataset.offer]||{},h='';
+ if(p.stripe)h+='<a class="stripe" href="'+p.stripe+'" target="_blank" rel="noopener">Payer par carte</a>';
+ if(p.paypal)h+='<a class="paypal" href="'+p.paypal+'" target="_blank" rel="noopener">PayPal</a>';
+ if(h){d.innerHTML=h;d.classList.add('on');var w=d.nextElementSibling;if(w&&w.classList.contains('btn')){w.textContent='Une question ? WhatsApp';w.classList.add('ghost')}}});
 </script>
 </body>
 </html>
