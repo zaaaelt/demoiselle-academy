@@ -156,6 +156,7 @@ section h2 .num{font-family:'Cormorant Garamond',serif;color:var(--accent);font-
 .f{background:var(--pill);border-radius:22px;padding:16px 18px}
 .f b{font-family:'Playfair Display',serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:15px;display:block;margin-bottom:4px}
 .f p{font-size:14px;color:var(--muted)}
+.card .apercu{display:block;width:62%;height:auto;margin-left:auto!important;margin-right:auto!important;border-radius:10px;margin:6px 0 10px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .dispo{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#f6d3e1;color:#8a2f57;border-radius:20px;padding:2px 9px;margin-bottom:6px}
 .note{font-size:12px;color:var(--muted);margin-top:16px}
 .faq details{background:var(--pill);border-radius:20px;padding:14px 18px;margin-bottom:8px}
@@ -468,6 +469,24 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <div class="pay" data-offer="kit"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(29%20%24)." target="_blank" rel="noopener">Je le veux</a>
       </div>
+      <div class="card">
+        <span class="tag gold">Nouveau · FR + EN</span>
+        <img class="apercu" src="fiches.webp" width="560" height="725" alt="Couverture du kit de fiches clientes extension de cils Demoiselle" loading="lazy">
+        <h3>Kit fiches clientes cils</h3>
+        <p class="who">10 fiches pro à imprimer, avec ton logo</p>
+        <div class="price">19 $ <small>une fois</small></div><p class="eur">soit environ 12 €</p>
+        <p class="promo">PDF envoyé dès le paiement confirmé</p>
+        <ul>
+          <li>Fiche cliente et santé, test d'allergie</li>
+          <li>Consentement (et consentement parental)</li>
+          <li>Consultation, lash mapping, historique</li>
+          <li>Conseils après-pose, autorisation photos, carte fidélité</li>
+          <li>En français et en anglais</li>
+        </ul>
+        <!-- PAIEMENT_FICHES : lien à mettre dans PAY.fiches en bas du fichier -->
+        <div class="pay" data-offer="fiches"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(19%20%24)." target="_blank" rel="noopener">Je le veux</a>
+      </div>
     </div></div>
   </div>
 </section>
@@ -527,6 +546,7 @@ var PAY={
   express:{stripe:"",paypal:""},
   cadeaux:{stripe:"",paypal:""},
   kit:{stripe:"",paypal:""},
+  fiches:{stripe:"",paypal:""},
   laser:{stripe:"",paypal:""}
 };
 document.querySelectorAll('.pay').forEach(function(d){var p=PAY[d.dataset.offer]||{},h='';
