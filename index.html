@@ -19,13 +19,13 @@
   "@graph": [
     {"@type": "Organization", "@id": "#org", "name": "Demoiselle Academy",
      "sameAs": ["https://instagram.com/demoisellemedspaacademy", "https://www.tiktok.com/@demois.elle__"]},
-    {"@type": "Course", "name": "Formation extension de cils (PDF)", "inLanguage": "fr",
-     "description": "Matériel, isolation, collage, pose classique et volume, entretien et dépose.",
+    {"@type": "Course", "name": "Formation extension de cils classique (PDF)", "inLanguage": "fr",
+     "description": "Matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose et fiche cliente.",
      "provider": {"@id": "#org"},
      "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
-    {"@type": "Course", "name": "Formation lash lift / rehaussement de cils (PDF)", "inLanguage": "fr",
-     "description": "Choix des rouleaux, produits, temps de pose et erreurs à éviter.",
+    {"@type": "Course", "name": "Formation lash lift et teinture de cils (PDF)", "inLanguage": ["fr", "en"],
+     "description": "Boucliers, produits, temps de pose, teinture, après-soin, fiche cliente et quiz. Disponible en français et en anglais.",
      "provider": {"@id": "#org"},
      "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
@@ -156,6 +156,7 @@ section h2 .num{font-family:'Cormorant Garamond',serif;color:var(--accent);font-
 .f{background:var(--pill);border-radius:22px;padding:16px 18px}
 .f b{font-family:'Playfair Display',serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:15px;display:block;margin-bottom:4px}
 .f p{font-size:14px;color:var(--muted)}
+.dispo{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#f6d3e1;color:#8a2f57;border-radius:20px;padding:2px 9px;margin-bottom:6px}
 .note{font-size:12px;color:var(--muted);margin-top:16px}
 .faq details{background:var(--pill);border-radius:20px;padding:14px 18px;margin-bottom:8px}
 .faq summary{font-weight:500;cursor:pointer;list-style:none;letter-spacing:.02em}
@@ -247,8 +248,8 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
     <h2><span class="num">01</span>Les 4 formations</h2>
     <p class="lead">Pour les débutantes, les filles en reconversion, et les esthéticiennes qui veulent ajouter un soin à leur carte.</p>
     <div class="formations">
-      <div class="f"><h3>Extension de cils</h3><p>Matériel, isolation, collage, pose classique et volume, entretien et dépose.</p></div>
-      <div class="f"><h3>Lash lift</h3><p>Rehaussement de cils : choix des rouleaux, produits, temps de pose, erreurs à éviter.</p></div>
+      <div class="f"><span class="dispo">Disponible</span><h3>Extension de cils classique</h3><p>52 pages avec photos : matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose, fiche cliente.</p></div>
+      <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Lash lift &amp; teinture</h3><p>45 pages avec photos : boucliers, produits, temps de pose, teinture, après-soin, fiche cliente, quiz. Aussi en anglais.</p></div>
       <div class="f"><h3>Lipocavitation &amp; RF</h3><p>Déroulé d'une séance, protocoles, contre-indications, précautions.</p></div>
       <div class="f"><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
     </div>
@@ -343,6 +344,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <ul>
           <li>Le PDF complet, à garder</li>
           <li>Envoyé dès le paiement confirmé</li>
+          <li>Lash lift aussi en anglais</li>
         </ul>
         <!-- PAIEMENT_PDF : lien à mettre dans PAY.pdf en bas du fichier -->
         <div class="pay" data-offer="pdf"></div>
