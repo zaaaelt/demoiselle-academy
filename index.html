@@ -218,6 +218,8 @@ td:last-child{font-weight:600;color:var(--rose)}
 .card li::before{content:"✓";position:absolute;left:0;color:var(--rose);font-weight:600}
 .buy{display:flex;flex-direction:column;gap:8px}
 .buy .btn{width:100%;letter-spacing:.1em;padding:15px 12px}
+.buy .alt{font-size:13px;color:var(--muted);text-align:center;margin:0}
+.buy .alt a{color:var(--ink)}
 .pp{background:var(--rose);border-color:var(--rose)}
 .pp:hover{background:var(--ink);border-color:var(--ink)}
 .buy .wa-link{font-size:13px;text-align:center;color:var(--muted)}
@@ -284,7 +286,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   PAIEMENT : chaque produit a un bouton PayPal (compte business Demoiselle : paypal.me/demoiselleacademy)
   avec le montant déjà rempli, par exemple https://paypal.me/demoiselleacademy/59CAD.
   Pour changer un prix, change le montant dans le lien ET le texte du bouton.
-  Stripe perso : à ajouter plus tard (JAMAIS le Stripe d'Olaé). WhatsApp reste en option sous chaque bouton.
+  Stripe perso Demoiselle (liens buy.stripe.com, JAMAIS le Stripe d'Olaé) = bouton principal « Payer par carte ». PayPal reste en lien « ou payer avec PayPal ». WhatsApp reste en option sous chaque bouton.
 -->
 <div class="band"><b>Offre de Noël</b> Prix spéciaux jusqu'au 15 décembre <span class="cd" id="cd"></span></div>
 <header>
@@ -455,8 +457,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   <div class="wrap">
     <div class="tt"><span class="num">4</span><h2>Choisis ta formule</h2><div class="sub">prix de noël</div></div>
     <div class="paybox">
-      <div><b>1</b>Tu cliques sur « Payer avec PayPal » : le montant est déjà rempli.</div>
-      <div><b>2</b>Dans la note, tu écris ta formation et ta langue (FR ou EN).</div>
+      <div><b>1</b>Tu cliques sur « Payer par carte » : paiement sécurisé par Stripe, en $ CA, $ US ou €.</div>
+      <div><b>2</b>Tu choisis la langue de ton PDF (français ou anglais).</div>
       <div><b>3</b>Tu reçois ton PDF par e-mail dans la journée.</div>
     </div>
     <div class="grid">
@@ -467,11 +469,16 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         <ul>
           <li>Le PDF complet, à garder</li>
           <li>Envoyé dès le paiement confirmé</li>
-          <li>Cils et lash lift aussi en anglais</li>
+          <li>En français et en anglais</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/59CAD" target="_blank" rel="noopener">Payer 59 $ avec PayPal</a>
-          <p class="how">Écris le nom de ta formation dans la note PayPal</p>
+          <p class="how">Choisis ta formation :</p>
+          <!-- STRIPE_CILS : lien Stripe de la formation extension de cils à mettre ici (en attendant : PayPal) -->
+          <a class="btn rose" href="https://paypal.me/demoiselleacademy/59CAD" target="_blank" rel="noopener">Extension de cils · 59 $</a>
+          <a class="btn rose" href="https://buy.stripe.com/cNi00jd6v0QX6pK10ifrW01" target="_blank" rel="noopener">Lash lift · 59 $</a>
+          <a class="btn rose" href="https://buy.stripe.com/dRm28raYnfLReWg9wOfrW02" target="_blank" rel="noopener">Lipo &amp; RF · 59 $</a>
+          <a class="btn rose" href="https://buy.stripe.com/cNicN58Qf2Z54hCbEWfrW03" target="_blank" rel="noopener">Butt lift · 59 $</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/59CAD" target="_blank" rel="noopener">payer avec PayPal</a> (écris ta formation dans la note)</p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20acheter%201%20formation%20(59%20%24)%20%3A%20" target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -487,7 +494,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>Envoyés dès le paiement confirmé</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/149CAD" target="_blank" rel="noopener">Payer 149 $ avec PayPal</a>
+          <a class="btn rose" href="https://buy.stripe.com/14AfZh3vV1V16pKgZgfrW04" target="_blank" rel="noopener">Payer 149 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/149CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="secure">Paiement sécurisé</p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20les%204%20formations%20(149%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
@@ -504,7 +512,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>Attestation de suivi de formation</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/229CAD" target="_blank" rel="noopener">Payer 229 $ avec PayPal</a>
+          <a class="btn rose" href="https://buy.stripe.com/7sYeVd9Uj1V1cO85gyfrW05" target="_blank" rel="noopener">Payer 229 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/229CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="how">Écris ta formation dans la note, je t'écris pour fixer l'appel</p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20la%20formation%20accompagn%C3%A9e%20(229%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
@@ -525,7 +534,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         <li>En français et en anglais</li>
       </ul>
       <div class="buy">
-        <a class="btn pp" href="https://paypal.me/demoiselleacademy/89CAD" target="_blank" rel="noopener">Payer 89 $ avec PayPal</a>
+        <a class="btn rose" href="https://buy.stripe.com/7sYfZhgiHbvBdSc8sKfrW06" target="_blank" rel="noopener">Payer 89 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/89CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
         <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20formation%20Volume%20russe%20et%20techniques%20avanc%C3%A9es%20(89%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
       </div>
     </div>
@@ -562,7 +572,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         <li>En français et en anglais</li>
       </ul>
       <div class="buy">
-        <a class="btn pp" href="https://paypal.me/demoiselleacademy/49CAD" target="_blank" rel="noopener">Payer 49 $ avec PayPal</a>
+        <a class="btn rose" href="https://buy.stripe.com/8x2bJ1c2rgPVaG0eR8frW07" target="_blank" rel="noopener">Payer 49 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/49CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
         <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20guide%20Business%20beaut%C3%A9%20(49%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
       </div>
     </div>
@@ -597,7 +608,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>Calendrier : quoi publier, quel jour</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" data-early="299" data-late="379" href="https://paypal.me/demoiselleacademy/299CAD" target="_blank" rel="noopener">Payer 299 $ avec PayPal</a>
+          <a class="btn rose" data-early="299" data-late="379" href="https://buy.stripe.com/aFaeVd6I78jp4hC38qfrW08" target="_blank" rel="noopener">Payer 299 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/299CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20Express." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -631,7 +643,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>Tu changes ton nom, tes soins et tes prix sur Canva</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/29CAD" target="_blank" rel="noopener">Payer 29 $ avec PayPal</a>
+          <a class="btn rose" href="https://buy.stripe.com/5kQ8wP9UjgPV6pK5gyfrW0a" target="_blank" rel="noopener">Payer 29 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/29CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(29%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -650,8 +663,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>En français et en anglais</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">Payer 15 $ avec PayPal</a>
-          <p class="how">Écris « fiches cils » dans la note PayPal</p>
+          <a class="btn rose" href="https://buy.stripe.com/28EfZh9Uj6bhg0k5gyfrW0b" target="_blank" rel="noopener">Payer 15 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(15%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -670,8 +683,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>En français et en anglais</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">Payer 15 $ avec PayPal</a>
-          <p class="how">Écris « consentement lipo » dans la note PayPal</p>
+          <a class="btn rose" href="https://buy.stripe.com/8x25kDaYn57daG024mfrW0c" target="_blank" rel="noopener">Payer 15 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20fiche%20de%20consentement%20lipocavitation%20et%20RF%20(15%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -690,8 +703,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>En français et en anglais</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">Payer 15 $ avec PayPal</a>
-          <p class="how">Écris « fiches butt lift » dans la note PayPal</p>
+          <a class="btn rose" href="https://buy.stripe.com/eVqeVdeaz1V16pK5gyfrW0d" target="_blank" rel="noopener">Payer 15 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20butt%20lift%20et%20mad%C3%A9roth%C3%A9rapie%20(15%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -709,7 +722,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
           <li>En français et en anglais</li>
         </ul>
         <div class="buy">
-          <a class="btn pp" href="https://paypal.me/demoiselleacademy/35CAD" target="_blank" rel="noopener">Payer 35 $ avec PayPal</a>
+          <a class="btn rose" href="https://buy.stripe.com/8x2cN59Uj0QX8xS6kCfrW0e" target="_blank" rel="noopener">Payer 35 $ par carte</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/35CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
           <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20pack%20toutes%20les%20fiches%20(35%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
         </div>
       </div>
@@ -763,7 +777,7 @@ el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})(
 
 /* Packs de Noël : prix réduit jusqu'au dimanche 7 décembre, puis prix normal */
 (function(){if(Date.now()<new Date('2026-12-07T23:59:59-05:00').getTime())return;
-document.querySelectorAll('a[data-late]').forEach(function(a){var v=a.dataset.late;a.href='https://paypal.me/demoiselleacademy/'+v+'CAD';a.textContent='Payer '+v+' $ avec PayPal'});
+document.querySelectorAll('a[data-late]').forEach(function(a){var v=a.dataset.late;a.href='https://paypal.me/demoiselleacademy/'+v+'CAD';a.textContent='Payer '+v+' $ avec PayPal';var alt=a.nextElementSibling;if(alt&&alt.classList.contains('alt'))alt.style.display='none'});
 document.querySelectorAll('.promo.early').forEach(function(p){p.style.display='none'})})();
 
 /* Tableau « Combien tu peux gagner » : mêmes prix que les pages « Tes revenus » des PDF
