@@ -38,6 +38,11 @@
      "description": "Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, protocoles, contre-indications.",
      "provider": {"@id": "#org"},
      "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
+     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
+    {"@type": "Course", "name": "Formation volume russe et techniques avancées (PDF)", "inLanguage": ["fr", "en"],
+     "description": "Niveau avancé pour lash techs : éventails à la pince et au doigt, mega volume, wet look, wispy, anime, fox eye, mapping avancé, rétention.",
+     "provider": {"@id": "#org"},
+     "offers": {"@type": "Offer", "category": "Paid", "price": "89", "priceCurrency": "CAD"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}}
   ]
 }
@@ -256,6 +261,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
       <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Lipocavitation &amp; RF</h3><p>43 pages avec schémas : cavitation et radiofréquence, cellulite, contre-indications, séance pas à pas, réglages par zone, réactions, résultats selon les études, quiz, fiche de consentement. Aussi en anglais.</p></div>
       <div class="f"><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
     </div>
+    <p class="option"><b>Nouveau : Volume russe &amp; techniques avancées</b> (FR + EN, 37 pages), pour les lash techs qui savent déjà poser en classique : toutes les techniques d'éventails, mega volume, wet look, wispy, anime, fox eye. <a href="#offres">Voir la formation</a></p>
     <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#offres">Voir le pack</a></p></div>
   </div>
 </section>
@@ -382,6 +388,25 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <!-- PAIEMENT_ACCOMPAGNEE : lien à mettre dans PAY.accompagnee en bas du fichier -->
         <div class="pay" data-offer="accompagnee"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20la%20formation%20accompagn%C3%A9e%20(229%20%24)." target="_blank" rel="noopener">Je réserve</a>
+      </div>
+    </div>
+    <div class="card laser">
+      <span class="tag gold">Niveau avancé · FR + EN</span>
+      <div>
+        <h3>Volume russe &amp; techniques avancées</h3>
+        <p class="sub">Pour les lash techs qui savent déjà poser en classique et veulent devenir master lash artist</p>
+        <div class="price">89 $</div><p class="eur">soit environ 59 €</p>
+      </div>
+      <ul>
+        <li>37 pages : 11 techniques d'éventails, à la pince et au doigt</li>
+        <li>Mega volume, wet look, wispy, anime, fox eye, couleurs</li>
+        <li>Mapping avancé, rétention, prix et revenus, quiz</li>
+        <li>En français et en anglais</li>
+      </ul>
+      <div class="laser-cta">
+        <!-- PAIEMENT_VOLUME : lien à mettre dans PAY.volume en bas du fichier -->
+        <div class="pay" data-offer="volume"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20formation%20Volume%20russe%20et%20techniques%20avanc%C3%A9es%20(89%20%24)." target="_blank" rel="noopener">Je la veux</a>
       </div>
     </div>
         <div class="card laser">
@@ -615,6 +640,7 @@ el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})(
    Colle chaque lien entre les guillemets. Tant qu'un lien est vide, son bouton reste caché
    et seul le bouton WhatsApp s'affiche. */
 var PAY={
+  volume:{stripe:"",paypal:""},
   pdf:{stripe:"",paypal:""},
   business:{stripe:"",paypal:""},
   lot:{stripe:"",paypal:""},
