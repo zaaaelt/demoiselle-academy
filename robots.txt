@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zaaaelt.github.io/demoiselle-academy/sitemap.xml
