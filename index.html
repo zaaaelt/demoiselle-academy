@@ -175,6 +175,8 @@ section h2 .num{font-family:'Cormorant Garamond',serif;color:var(--accent);font-
 .card.laser{margin-top:16px;display:grid;grid-template-columns:1.1fr 1fr auto;gap:18px;align-items:center;border-color:#c9a25a}
 .card.laser .tag{position:absolute;top:-12px;left:22px}.card.laser ul{margin:0}.laser-cta{min-width:200px}
 @media(max-width:800px){.card.laser{grid-template-columns:1fr}}
+.card.laser.biz{grid-template-columns:110px 1.1fr 1fr auto;border-color:var(--line,#e3d2da)}.card.laser.biz .apercu{width:110px;height:auto;border-radius:6px;margin:0}
+@media(max-width:800px){.card.laser.biz{grid-template-columns:1fr}.card.laser.biz .apercu{width:160px}}
 .option{margin-top:14px;font-size:14px;color:var(--muted)}.option a{color:var(--accent);font-weight:600}
 .f h3{font-size:15px;letter-spacing:.06em;margin-bottom:4px}
 .faq summary::after{content:"+";float:right;color:var(--accent);font-weight:600}
@@ -400,6 +402,26 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20Pack%20Laser%20avanc%C3%A9%20(129%20%24)." target="_blank" rel="noopener">Je le veux</a>
       </div>
     </div>
+    <div class="card laser biz">
+      <span class="tag">Nouveau · FR + EN</span>
+      <img class="apercu" src="guide-business.webp" width="560" height="792" alt="Couverture du guide Business beauté Demoiselle Academy" loading="lazy">
+      <div>
+        <h3>Guide Business beauté</h3>
+        <p class="sub">Pour remplir ton agenda et vivre de ton métier : prix, organisation, marketing, contenu</p>
+        <div class="price">49 $</div><p class="eur">soit environ 33 €</p>
+      </div>
+      <ul>
+        <li>43 pages : prix, taxes au Québec, agenda, acompte</li>
+        <li>Instagram, TikTok, Google, avis, 30 idées de posts</li>
+        <li>Messages à copier, checklist, plan de 90 jours</li>
+        <li>En français et en anglais</li>
+      </ul>
+      <div class="laser-cta">
+        <!-- PAIEMENT_BUSINESS : lien à mettre dans PAY.business en bas du fichier -->
+        <div class="pay" data-offer="business"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20guide%20Business%20beaut%C3%A9%20(49%20%24)." target="_blank" rel="noopener">Je le veux</a>
+      </div>
+    </div>
     <p class="note">L'attestation remise est une attestation de suivi de formation, pas un diplôme d'État. Respecte la réglementation de ton pays et les consignes du fabricant de ton appareil.</p></div>
   </div>
 </section>
@@ -594,6 +616,7 @@ el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})(
    et seul le bouton WhatsApp s'affiche. */
 var PAY={
   pdf:{stripe:"",paypal:""},
+  business:{stripe:"",paypal:""},
   lot:{stripe:"",paypal:""},
   accompagnee:{stripe:"",paypal:""},
   express:{stripe:"",paypal:""},
