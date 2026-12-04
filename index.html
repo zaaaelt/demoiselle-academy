@@ -487,6 +487,24 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <div class="pay" data-offer="fiches"></div>
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(19%20%24)." target="_blank" rel="noopener">Je le veux</a>
       </div>
+      <div class="card">
+        <span class="tag gold">Nouveau · FR + EN</span>
+        <img class="apercu" src="fiches-butt-lift.webp" width="560" height="725" alt="Couverture du kit de fiches clientes butt lift et madérothérapie Demoiselle" loading="lazy">
+        <h3>Kit fiches clientes butt lift &amp; madéro</h3>
+        <p class="who">Fiches pro à imprimer, avec ton logo</p>
+        <div class="price">12 $ <small>une fois</small></div><p class="eur">soit environ 8 €</p>
+        <p class="promo">PDF envoyé dès le paiement confirmé</p>
+        <ul>
+          <li>Fiche cliente et questionnaire santé</li>
+          <li>Consentement à signer, accord photos</li>
+          <li>Suivi des mesures, photos et séances</li>
+          <li>Conseils après le soin à remettre à la cliente</li>
+          <li>En français et en anglais</li>
+        </ul>
+        <!-- PAIEMENT_FICHES_BUTT_LIFT : lien à mettre dans PAY.fichesbl en bas du fichier -->
+        <div class="pay" data-offer="fichesbl"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20butt%20lift%20et%20mad%C3%A9roth%C3%A9rapie%20(12%20%24)." target="_blank" rel="noopener">Je le veux</a>
+      </div>
     </div></div>
   </div>
 </section>
@@ -547,6 +565,7 @@ var PAY={
   cadeaux:{stripe:"",paypal:""},
   kit:{stripe:"",paypal:""},
   fiches:{stripe:"",paypal:""},
+  fichesbl:{stripe:"",paypal:""},
   laser:{stripe:"",paypal:""}
 };
 document.querySelectorAll('.pay').forEach(function(d){var p=PAY[d.dataset.offer]||{},h='';
