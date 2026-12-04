@@ -6,7 +6,7 @@
 <title>Formation extension de cils, lash lift &amp; madérothérapie en PDF · Demoiselle Academy</title>
 <meta name="description" content="Formations beauté en ligne (PDF) par une formatrice diplômée, esthéticienne depuis 2012, qui a ouvert 2 salons à Montréal et formé aux USA, au Canada, en France et au Maroc : extension de cils, lash lift, lipocavitation &amp; RF, butt lift et madérothérapie. Dès 59 $ CA.">
 <meta name="robots" content="index, follow">
-<meta name="theme-color" content="#fde9ee">
+<meta name="theme-color" content="#ecebe9">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="fr_FR">
 <meta property="og:site_name" content="Demoiselle Academy">
@@ -48,275 +48,385 @@
 }
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Great+Vibes&family=Jost:wght@300;400;500;600&family=Cormorant+Garamond:wght@500;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#fde9ee; --bg2:#fbdce4; --card:#fff6f8; --ink:#4a3a3d; --muted:#8c7378; --line:#f5c9d4;
-  --accent:#e07a98; --accent-ink:#ffffff; --soft:#fbd9e2; --pill:#f9dbe3; --gold:#c99a4e;
-}
+/* Même DA que les livrets de formation : papier déchiré, Bodoni Moda, Jost, bandes roses, photos noir et blanc */
+:root{--paper:#ecebe9;--paper2:#f5f5f3;--pink:#e9c6db;--pink-soft:rgba(233,198,219,.45);--rose:#d9579b;--ink:#2f2a2b;--muted:#6f6668;--line:#e3d2da;--gold:#b08a4a}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:linear-gradient(180deg,var(--bg) 0%,var(--bg2) 100%);color:var(--ink);font:16px/1.6 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
-.popup{background:var(--ink);color:#fff;text-align:center;font-size:13px;letter-spacing:.08em;padding:9px 14px;line-height:1.5}
-.popup b{font-family:'Great Vibes',cursive;font-weight:400;font-size:22px;letter-spacing:0;color:#f5b3c6;margin-right:6px;vertical-align:-2px}
-.popup .cd{display:inline-block;font-weight:500;color:#f5b3c6;margin-left:6px;font-variant-numeric:tabular-nums}
-.chips{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:16px}
-.chips span{background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--ink)}
-.chips span::before{content:"✓ ";color:var(--accent);font-weight:600}
+body{background:var(--paper);color:var(--ink);font:16px/1.65 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+img{max-width:100%}
+a{color:inherit}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+.serif{font-family:'Bodoni Moda',Georgia,serif}
+h1,h2,h3{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;text-transform:uppercase;line-height:1.05;letter-spacing:.01em}
+
+/* bande promo (comme le bas de page rose des livrets) */
+.band{background:var(--pink);color:var(--ink);text-align:center;font-size:13px;letter-spacing:.08em;padding:9px 14px;line-height:1.5}
+.band b{font-family:'Great Vibes',cursive;font-weight:400;font-size:22px;letter-spacing:0;color:var(--rose);margin-right:6px;vertical-align:-3px}
+.band .cd{font-weight:600;font-variant-numeric:tabular-nums}
+
+header{position:sticky;top:0;z-index:20;background:rgba(245,245,243,.92);backdrop-filter:blur(8px);border-bottom:1px solid #d9d4d6}
+header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-top:10px;padding-bottom:10px}
+.brand{font-family:'Great Vibes',cursive;font-size:32px;line-height:1;text-decoration:none;color:var(--ink)}
+.brand small{font-family:Jost,sans-serif;font-size:9px;letter-spacing:.42em;text-transform:uppercase;margin-left:6px;vertical-align:4px;color:var(--muted)}
+nav{display:flex;align-items:center;gap:20px}
+nav a{font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+@media(max-width:760px){nav a:not(.btn){display:none}.brand small{display:none}}
+
+/* boutons */
+.btn{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;font-weight:500;letter-spacing:.16em;text-transform:uppercase;padding:16px 26px;font-size:13px;border:1px solid var(--ink);cursor:pointer;text-align:center;transition:background .2s,color .2s}
+.btn:hover{background:var(--rose);border-color:var(--rose)}
+.btn.rose{background:var(--rose);border-color:var(--rose)}
+.btn.rose:hover{background:var(--ink);border-color:var(--ink)}
+.btn.ghost{background:transparent;color:var(--ink)}
+.btn.ghost:hover{background:var(--ink);color:#fff}
+.btn.small{padding:10px 16px;font-size:11px;color:#fff}
+.btn.wide{width:100%}
+
+/* sections papier déchiré */
+.sec{padding:64px 0;scroll-margin-top:64px;background:var(--paper) url(torn-a.webp) left top/min(1100px,140%) auto no-repeat}
+.sec.b{background-image:url(torn-b.webp);background-position:right top}
+.sec.plain{background-image:none}
+.tt{text-align:center;margin-bottom:34px}
+.tt .num{display:block;font-family:'Great Vibes',cursive;color:var(--rose);font-size:44px;line-height:1;margin-bottom:4px}
+.tt h2{font-size:clamp(34px,8vw,62px)}
+.tt .sub{font-size:13px;letter-spacing:.5em;text-transform:lowercase;margin-top:10px}
+.lead{max-width:640px;margin:14px auto 0;text-align:center;color:var(--muted)}
+.cta-row{text-align:center;margin-top:30px}
+.cta-row small{display:block;color:var(--muted);font-size:12px;margin-top:10px;letter-spacing:.06em}
+
+/* hero : couverture de livret */
+.hero{position:relative;background:var(--paper2);overflow:hidden}
+.hero-grid{display:grid;grid-template-columns:1fr;min-height:0}
+.hero-txt{padding:40px 20px 30px;text-align:center;position:relative;z-index:2}
+.hero .kicker{font-size:13px;letter-spacing:.38em;text-transform:uppercase}
+.hero h1{font-size:clamp(44px,12vw,92px);color:#4a4547;margin:8px 0 6px}
+.hero .sub{font-size:13px;letter-spacing:.45em;text-transform:lowercase}
+.hero .pitch{font-family:'Bodoni Moda',serif;font-size:clamp(20px,4.6vw,27px);line-height:1.3;max-width:560px;margin:26px auto 12px;text-transform:none}
+.hero .pitch em{color:var(--rose)}
+.hero p.desc{color:var(--muted);max-width:520px;margin:0 auto 24px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.ctas .btn{flex:1 1 230px;max-width:320px;padding:16px 18px;letter-spacing:.12em;white-space:nowrap}
+.chips{display:flex;flex-wrap:wrap;gap:6px 16px;justify-content:center;margin-top:20px;font-size:13px;color:var(--muted)}
+.chips span::before{content:"✓ ";color:var(--rose);font-weight:600}
+.hero-img{position:relative;height:340px}
+.hero-img img{width:100%;height:100%;object-fit:cover;object-position:70% 30%;display:block}
+.stamp{position:absolute;right:16px;bottom:16px;width:190px;background:rgba(150,150,150,.55);padding:16px 12px;text-align:center;color:var(--ink)}
+.stamp .s1{font-family:'Great Vibes',cursive;font-size:34px;line-height:1}
+.stamp .s2{font-size:9px;letter-spacing:.35em;text-transform:uppercase;margin-top:4px}
+@media(min-width:900px){
+ .hero-grid{grid-template-columns:1.05fr 1fr;min-height:640px}
+ .hero-txt{padding:64px 40px 56px;text-align:left;display:flex;flex-direction:column;justify-content:center}
+ .hero .pitch,.hero p.desc{margin-left:0}
+ .ctas,.chips{justify-content:flex-start}
+ .hero-img{height:auto}
+}
+
+/* bande de preuves */
+.proofband{background:var(--pink)}
+.proofband .wrap{display:grid;grid-template-columns:repeat(2,1fr);gap:0}
+.proofband div{padding:18px 10px;text-align:center;border-right:1px solid rgba(255,255,255,.6)}
+.proofband b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:30px;line-height:1.1}
+.proofband span{font-size:11px;letter-spacing:.16em;text-transform:uppercase}
+@media(min-width:760px){.proofband .wrap{grid-template-columns:repeat(4,1fr)}}
+
+/* cartes (comme les encadrés des livrets) */
+.card{background:rgba(255,255,255,.88);border:1px solid var(--line);padding:24px 22px;position:relative;display:flex;flex-direction:column}
+.card h3{font-size:20px;letter-spacing:.03em;margin-bottom:6px}
+.card .who,.card .sub{font-size:14px;color:var(--muted);margin-bottom:10px}
+.grid{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(270px,1fr))}
+.box{background:var(--pink-soft);padding:16px 20px}
+.box.warn{background:#fff;border-left:3px solid #c0392b}
+.box .lbl{display:block;font-weight:600;color:var(--rose);text-transform:uppercase;letter-spacing:.16em;font-size:11px;margin-bottom:4px}
+.box.warn .lbl{color:#c0392b}
+
+/* formations */
+.formations{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.f{background:rgba(255,255,255,.88);border:1px solid var(--line);padding:22px 20px}
+.f .n{font-family:'Great Vibes',cursive;color:var(--rose);font-size:34px;line-height:1}
+.f h3{font-size:18px;margin:6px 0 8px}
+.f p{font-size:14.5px;color:#4a4244}
+.dispo{display:inline-block;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;background:var(--pink);padding:3px 10px;margin-top:4px}
+.option{margin-top:16px;font-size:15px;background:rgba(255,255,255,.7);border-left:3px solid var(--rose);padding:12px 16px}
+.option a{color:var(--rose);font-weight:600}
+
+/* revenus */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-bottom:22px}
+.tabs button{font:500 12px Jost,sans-serif;letter-spacing:.14em;text-transform:uppercase;background:#fff;border:1px solid var(--line);color:var(--ink);padding:11px 14px;cursor:pointer}
+.tabs button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.rev{max-width:760px;margin:0 auto}
+.hl{text-align:center;margin-bottom:18px}
+.hl .big{font-family:'Bodoni Moda',serif;font-size:clamp(46px,13vw,84px);line-height:1;color:var(--rose)}
+.hl .big small{font-size:.32em;color:var(--ink);letter-spacing:.1em;text-transform:uppercase;margin-left:6px}
+.hl p{color:var(--muted);font-size:14px;margin-top:6px}
+table{width:100%;border-collapse:collapse;background:rgba(255,255,255,.9);font-size:15px}
+th{background:var(--pink);text-align:right;padding:12px 10px;font-weight:600;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+th:first-child,td:first-child{text-align:left}
+td{border-bottom:1px solid var(--line);padding:13px 10px;text-align:right;font-variant-numeric:tabular-nums}
+td:last-child{font-weight:600;color:var(--rose)}
+@media(max-width:480px){table{font-size:14px}th,td{padding:11px 6px}th{font-size:10.5px;letter-spacing:.04em}}
+.rev .meta{display:grid;gap:12px;margin-top:16px}
+@media(min-width:760px){.rev .meta{grid-template-columns:1fr 1fr}}
+.rev .meta p{font-size:14px}
+
+/* pourquoi */
+.why{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.why div{background:rgba(255,255,255,.88);border:1px solid var(--line);padding:22px}
+.why b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;text-transform:uppercase;font-size:18px;margin-bottom:6px}
+.why p{font-size:14.5px;color:var(--muted)}
+
+/* qui suis-je */
+.about-wrap{display:grid;grid-template-columns:1fr;gap:26px;align-items:start}
+.me{margin:0 auto;max-width:300px}
+.me img{width:100%;height:auto;display:block;filter:grayscale(100%) contrast(1.03)}
+.about p{margin-bottom:12px}
+.about ul{list-style:none;margin-top:16px}
+.about li{padding:9px 0 9px 26px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
+.about li::before{content:"";position:absolute;left:0;top:15px;width:12px;height:12px;border:1.3px solid var(--rose)}
+@media(min-width:760px){.about-wrap{grid-template-columns:300px 1fr;gap:40px}.me{margin:0}}
+
+/* poses */
+.photos{display:grid;grid-template-columns:1fr 1fr;gap:12px;max-width:620px;margin:0 auto 18px}
+.photos img{width:100%;aspect-ratio:304/164;object-fit:cover;display:block}
 .poses{display:grid;gap:12px;grid-template-columns:repeat(3,1fr)}
-.poses video{width:100%;aspect-ratio:9/16;object-fit:cover;border-radius:20px;background:#f3dde3;box-shadow:0 8px 20px rgba(90,20,40,.12)}
+.poses video{width:100%;aspect-ratio:9/16;object-fit:cover;background:#ddd;display:block}
 @media(max-width:640px){.poses{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.poses video{scroll-snap-align:center}}
-.pay{display:none;gap:8px;flex-wrap:wrap;margin-bottom:8px}.pay.on{display:flex}.pay a{flex:1 1 120px;text-align:center;padding:12px 14px;border-radius:999px;font-weight:600;font-size:14px;text-decoration:none}.pay .stripe{background:#635bff;color:#fff}.pay .paypal{background:#ffc439;color:#111}
-.eur{font-size:12.5px;color:var(--muted);margin:-4px 0 8px}
-.about-wrap{display:grid;grid-template-columns:260px 1fr;gap:28px;align-items:start}
-.me{margin:0}.me img{width:100%!important;height:auto!important;aspect-ratio:auto!important;transform:none!important;border-radius:24px;box-shadow:0 12px 28px rgba(90,20,40,.18);display:block}
-@media(max-width:640px){.about-wrap{grid-template-columns:1fr}.me{max-width:280px;margin:0 auto}}
-.reviews{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.review{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px;display:flex;flex-direction:column;gap:8px}
-.review .st{color:#e0a321;letter-spacing:2px;font-size:15px}
-.review q{font-size:14.5px;line-height:1.5;quotes:"« " " »"}
-.review small{color:var(--muted);font-size:12.5px;margin-top:auto}
-.rev-note{font-size:13px;color:var(--muted);margin:-4px 0 16px}
-.more-rev summary{cursor:pointer;font-weight:600;margin:14px 0 0;color:var(--ink,#222)}
-.more-rev .reviews{margin-top:12px}
-.why{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-bottom:22px}
-.why div{background:#fff;border:1.5px solid var(--line);border-radius:20px;padding:18px}
-.why b{display:block;font-family:'Playfair Display',serif;text-transform:uppercase;letter-spacing:.06em;font-size:15px;margin-bottom:4px}
-.why p{font-size:14px;color:var(--muted)}
-.cta-row{text-align:center;margin-top:22px}
-.cta-row small{display:block;color:var(--muted);font-size:12px;margin-top:8px}
-.save{display:inline-block;align-self:flex-start;background:#e9f7ee;color:#23804a;font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;margin-bottom:8px}
+
+/* avis */
+.reviews{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.review{background:rgba(255,255,255,.88);border:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:8px}
+.review .st{color:var(--rose);letter-spacing:3px;font-size:14px}
+.review q{font-size:15px;line-height:1.55;quotes:"« " " »"}
+.review small{color:var(--muted);font-size:12.5px;margin-top:auto;letter-spacing:.04em}
+.more-rev summary{cursor:pointer;font-weight:500;letter-spacing:.14em;text-transform:uppercase;font-size:12px;margin:18px 0 0;text-align:center;list-style:none}
+.more-rev summary::-webkit-details-marker{display:none}
+.more-rev .reviews{margin-top:14px}
+
+/* offres */
+.card.featured{border:2px solid var(--rose);background:#fff}
+.tag{position:absolute;top:-13px;left:20px;background:var(--rose);color:#fff;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;padding:5px 12px}
+.tag.gold{background:var(--ink)}
+.price{font-family:'Bodoni Moda',serif;font-size:44px;line-height:1.05;margin:4px 0 0}
+.price small{font-family:Jost,sans-serif;font-size:14px;color:var(--muted);margin-left:4px}
+.eur{font-size:12.5px;color:var(--muted);margin:2px 0 8px}
+.save{display:inline-block;align-self:flex-start;background:var(--pink);font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:4px 10px;margin-bottom:8px}
+.promo{font-size:13.5px;color:var(--rose);font-weight:500;margin-bottom:8px}
+.card ul{list-style:none;margin:10px 0 18px;flex:1}
+.card li{padding:7px 0 7px 22px;border-bottom:1px solid var(--line);font-size:14.5px;position:relative}
+.card li::before{content:"✓";position:absolute;left:0;color:var(--rose);font-weight:600}
+.buy{display:flex;flex-direction:column;gap:8px}
+.buy .btn{width:100%;letter-spacing:.1em;padding:15px 12px}
+.pp{background:var(--rose);border-color:var(--rose)}
+.pp:hover{background:var(--ink);border-color:var(--ink)}
+.buy .wa-link{font-size:13px;text-align:center;color:var(--muted)}
+.buy .wa-link a{color:var(--ink);font-weight:500}
+.buy .how{font-size:12.5px;color:var(--muted);text-align:center;line-height:1.45}
+.secure{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-align:center}
+.secure::before{content:"🔒 "}
+.card .apercu{display:block;width:58%;height:auto;margin:4px auto 12px;box-shadow:0 4px 14px rgba(0,0,0,.1)}
+.card.wide{margin-top:22px;display:grid;grid-template-columns:1fr;gap:16px;align-items:center}
+.card.wide ul{margin:0}
+@media(min-width:860px){.card.wide{grid-template-columns:1.1fr 1fr 250px}.card.wide.biz{grid-template-columns:120px 1.1fr 1fr 250px}.card.wide.biz .apercu{width:120px;margin:0}}
+.note{font-size:12.5px;color:var(--muted);margin-top:22px;text-align:center}
+.paybox{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));margin:0 auto 34px;max-width:860px}
+.paybox div{background:rgba(255,255,255,.8);border:1px solid var(--line);padding:14px 16px;font-size:14px;text-align:center}
+.paybox b{display:block;font-family:'Great Vibes',cursive;color:var(--rose);font-size:28px;font-weight:400;line-height:1}
+
+/* guide gratuit */
+.lead-magnet{background:var(--ink);color:#fff;padding:36px 24px;display:grid;gap:18px;text-align:center}
+.lead-magnet h2{font-size:clamp(26px,6vw,40px)}
+.lead-magnet .script{font-family:'Great Vibes',cursive;color:var(--pink);font-size:34px;line-height:1}
+.lead-magnet p{color:#ddd5d8;max-width:560px;margin:0 auto}
+.lead-magnet .btn{background:#fff;color:var(--ink);border-color:#fff;justify-self:center}
+.lead-magnet .btn:hover{background:var(--pink);border-color:var(--pink)}
+
+/* faq */
+.faq details{background:rgba(255,255,255,.88);border:1px solid var(--line);padding:16px 20px;margin-bottom:10px}
+.faq summary{font-weight:500;cursor:pointer;list-style:none;padding-right:24px;position:relative}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";position:absolute;right:0;top:-2px;color:var(--rose);font-size:20px}
+.faq details[open] summary::after{content:"–"}
+.faq p{margin-top:10px;color:var(--muted);font-size:15px}
+.faq .wrap{max-width:780px}
+
+/* contact */
+.final{text-align:center}
+.final .script{font-family:'Great Vibes',cursive;color:var(--rose);font-size:48px;line-height:1;margin-bottom:6px}
+.final h2{font-size:clamp(28px,6vw,44px);margin-bottom:10px}
+.final p{color:var(--muted);margin-bottom:22px}
+.socials{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));margin:26px auto 0;max-width:620px;text-align:left}
+.socials a{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1px solid var(--line);padding:12px 18px;text-decoration:none;font-size:13px}
+.socials a span:first-child{font-family:'Bodoni Moda',serif;text-transform:uppercase;letter-spacing:.08em}
+.socials a span:last-child{color:var(--rose)}
+footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:center;letter-spacing:.08em}
+@media(min-width:641px){footer{padding-bottom:16px}}
+
+/* mobile : barre d'achat fixe + bouton WhatsApp */
 .sticky{display:none}
+.wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:500;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.18);display:flex;align-items:center;gap:8px;font-size:15px}
+.wa svg{width:20px;height:20px;fill:#fff}
 @media(max-width:640px){
  #offres .card.featured{order:-1;margin-top:10px}
- .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:9;background:#fff;border-top:1.5px solid var(--line);padding:10px 14px;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(224,122,152,.18)}
- .sticky div{font-size:13px;line-height:1.3}
- .sticky div b{display:block;font-family:'Playfair Display',serif;color:var(--accent);font-size:18px}
- .sticky .btn{padding:12px 18px;flex-shrink:0}
- body .wa{bottom:84px;padding:12px;font-size:0;gap:0}
- body .wa svg{width:24px;height:24px}
+ .sticky{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:25;background:#fff;border-top:3px solid var(--pink);padding:10px 14px;gap:10px;align-items:center;justify-content:space-between;box-shadow:0 -6px 20px rgba(0,0,0,.08)}
+ .sticky div{font-size:12px;line-height:1.3;letter-spacing:.06em;text-transform:uppercase}
+ .sticky div b{display:block;font-family:'Bodoni Moda',serif;font-weight:400;font-size:22px;letter-spacing:0;text-transform:none}
+ .sticky .btn{padding:13px 16px;flex-shrink:0;font-size:12px}
+ .wa{bottom:84px;padding:12px;font-size:0;gap:0}
+ .wa svg{width:24px;height:24px}
+ .sec{padding:50px 0}
 }
-.garland{height:170px;margin-bottom:-90px;position:relative;z-index:3;pointer-events:none;background:url("garland.webp") center top/auto 170px repeat-x}
-@media(max-width:640px){.garland{height:105px;margin-bottom:-70px;background-size:auto 105px}}
-.xmas-hero{position:relative}
-.tree{position:absolute;width:150px;top:70px;pointer-events:none;filter:drop-shadow(0 8px 10px rgba(90,20,40,.15))}
-.tree.l{left:0}.tree.r{right:0;transform:scaleX(-1)}
-@media(max-width:640px){.xmas-hero .tree{display:none}}
-.snow{pointer-events:none;position:fixed;inset:0;z-index:4;overflow:hidden}
-.snow i{position:absolute;top:-20px;color:#fff;text-shadow:0 0 4px rgba(224,122,152,.5);font-style:normal;animation:fall linear infinite}
-@keyframes fall{to{transform:translateY(110vh) rotate(180deg)}}
-@media(prefers-reduced-motion:reduce){.snow{display:none}}
-.lead-magnet{background:linear-gradient(135deg,#2f6b4f,#24563f);color:#fff;border-radius:26px;padding:28px 22px;display:grid;gap:18px;grid-template-columns:auto 1fr;align-items:center}
-.lead-magnet h2{color:#fff}
-.lead-magnet p{color:#e5f1ea;margin:6px 0 16px}
-.lead-magnet .btn{background:#fff;color:#2f6b4f}
-.lead-magnet .tree{position:static;width:100px;align-self:start;margin-top:-30px}
-
-@media(max-width:640px){.lead-magnet{grid-template-columns:1fr;text-align:center}.lead-magnet .tree{margin:0 auto}}
-.wrap{max-width:1000px;margin:0 auto;padding:0 18px}
-h1,h2,h3{font-family:'Playfair Display',Georgia,serif;font-weight:600;line-height:1.2;letter-spacing:.04em;text-transform:uppercase;color:var(--ink)}
-a{color:inherit}
-header{padding:14px 0;position:sticky;top:0;background:rgba(253,233,238,.9);backdrop-filter:blur(8px);z-index:5;border-bottom:1px solid var(--line)}
-header .wrap{display:flex;justify-content:space-between;align-items:center;gap:12px}
-.brand{font-family:'Great Vibes',cursive;font-size:30px;color:var(--accent);text-decoration:none;line-height:1}
-nav a{font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);text-decoration:none;margin-left:18px}
-@media(max-width:640px){nav a:not(.btn){display:none}}
-.btn{display:inline-block;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:500;letter-spacing:.1em;text-transform:uppercase;padding:14px 24px;border-radius:999px;font-size:13px;border:0;cursor:pointer;text-align:center;box-shadow:0 6px 18px rgba(224,122,152,.3)}
-.btn.ghost{background:var(--card);color:var(--accent);border:1.5px solid var(--line);box-shadow:none}
-.btn.small{padding:10px 16px;font-size:12px;margin-left:0}
-.hero{padding:44px 0 36px;text-align:center}
-.puffy{font-family:Jost,sans-serif;font-weight:600;font-size:clamp(52px,13vw,96px);letter-spacing:.06em;line-height:1;color:#f5b3c6;text-shadow:0 2px 0 #ffffff,0 -1px 0 #fbd3de,0 6px 14px rgba(224,122,152,.45)}
-.script{font-family:'Great Vibes',cursive;font-size:clamp(34px,7vw,52px);color:var(--accent);line-height:1.1;margin-top:-4px}
-.eyebrow{display:block;color:var(--muted);font-size:12px;letter-spacing:.28em;text-transform:uppercase;margin:16px 0 20px}
-.hero h1{font-size:clamp(22px,4.4vw,32px);max-width:640px;margin:0 auto}
-.hero h1 em{font-style:normal;color:var(--accent)}
-.hero p{font-size:17px;color:var(--muted);max-width:560px;margin:14px auto 24px}
-.ctas{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
-.proof{display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center;margin-top:24px;font-size:13px;color:var(--muted);letter-spacing:.04em}
-.proof span::before{content:"♡ ";color:var(--accent)}
-section{padding:36px 0;scroll-margin-top:70px}
-.panel{background:var(--card);border:1.5px solid var(--line);border-radius:26px;padding:26px 20px;box-shadow:0 10px 30px rgba(224,122,152,.12)}
-section h2{font-size:clamp(20px,3.6vw,26px);margin-bottom:8px}
-section h2 .num{font-family:'Cormorant Garamond',serif;color:var(--accent);font-size:.8em;margin-right:10px;text-transform:none;letter-spacing:0}
-.lead{color:var(--muted);max-width:640px;margin-bottom:22px}
-.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}
-.card{background:#fff;border:1.5px solid var(--line);border-radius:22px;padding:22px;display:flex;flex-direction:column;position:relative}
-.card.featured{border:2px solid var(--accent)}
-.tag{position:absolute;top:-12px;left:18px;background:var(--accent);color:#fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;font-weight:500;padding:4px 12px;border-radius:999px}
-.tag.gold{background:var(--gold)}
-.card h3{font-size:17px;margin-bottom:4px}
-.who{font-size:14px;color:var(--muted);margin-bottom:12px}
-.price{font-family:'Playfair Display',serif;font-size:32px;font-weight:600;color:var(--accent);margin:2px 0}
-.price small{font-family:Jost,sans-serif;font-size:13px;font-weight:400;color:var(--muted)}
-.promo{font-size:13px;color:var(--accent);font-weight:500;margin-bottom:10px}
-.card ul{list-style:none;margin:8px 0 18px;flex:1}
-.card li{background:var(--pill);border-radius:999px;padding:8px 14px;margin-bottom:7px;font-size:14px;letter-spacing:.02em}
-.card .btn{width:100%}
-.steps{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));counter-reset:s}
-.step{background:#fff;border-radius:20px;padding:18px;border:1.5px solid var(--line)}
-.step::before{counter-increment:s;content:"0" counter(s);font-family:'Cormorant Garamond',serif;color:var(--accent);font-size:22px;display:block}
-.step b{display:block;margin-bottom:2px;text-transform:uppercase;letter-spacing:.08em;font-weight:500;font-size:14px}
-.step p{font-size:14px;color:var(--muted)}
-.formations{display:grid;gap:10px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
-.f{background:var(--pill);border-radius:22px;padding:16px 18px}
-.f b{font-family:'Playfair Display',serif;font-weight:600;text-transform:uppercase;letter-spacing:.06em;font-size:15px;display:block;margin-bottom:4px}
-.f p{font-size:14px;color:var(--muted)}
-.card .apercu{display:block;width:62%;height:auto;margin-left:auto!important;margin-right:auto!important;border-radius:10px;margin:6px 0 10px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
-.dispo{display:inline-block;font-size:11px;letter-spacing:.06em;text-transform:uppercase;background:#f6d3e1;color:#8a2f57;border-radius:20px;padding:2px 9px;margin-bottom:6px}
-.note{font-size:12px;color:var(--muted);margin-top:16px}
-.faq details{background:var(--pill);border-radius:20px;padding:14px 18px;margin-bottom:8px}
-.faq summary{font-weight:500;cursor:pointer;list-style:none;letter-spacing:.02em}
-.faq summary::-webkit-details-marker{display:none}
-.photos{display:flex;justify-content:center;gap:0;margin:22px auto 4px;max-width:560px}
-.photos figure{background:#fff;padding:7px;border-radius:12px;box-shadow:0 10px 26px rgba(224,122,152,.28);width:50%;position:relative}
-.photos figure:first-child{transform:rotate(-3deg);margin-right:-8px;z-index:1}
-.photos figure:last-child{transform:rotate(2.5deg);margin-top:8px}
-.photos figure::before{content:"";position:absolute;top:-9px;left:50%;width:64px;height:18px;margin-left:-32px;background:rgba(255,255,255,.75);box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.photos img{display:block;width:100%;aspect-ratio:304/164;object-fit:cover;border-radius:6px}
-.about{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));align-items:start}
-.about p{color:var(--muted);margin-bottom:10px}
-.about ul{list-style:none}
-.about li{background:var(--pill);border-radius:999px;padding:8px 14px;margin-bottom:7px;font-size:14px}
-.card.laser{margin-top:16px;display:grid;grid-template-columns:1.1fr 1fr auto;gap:18px;align-items:center;border-color:#c9a25a}
-.card.laser .tag{position:absolute;top:-12px;left:22px}.card.laser ul{margin:0}.laser-cta{min-width:200px}
-@media(max-width:800px){.card.laser{grid-template-columns:1fr}}
-.card.laser.biz{grid-template-columns:110px 1.1fr 1fr auto;border-color:var(--line,#e3d2da)}.card.laser.biz .apercu{width:110px;height:auto;border-radius:6px;margin:0}
-@media(max-width:800px){.card.laser.biz{grid-template-columns:1fr}.card.laser.biz .apercu{width:160px}}
-.option{margin-top:14px;font-size:14px;color:var(--muted)}.option a{color:var(--accent);font-weight:600}
-.f h3{font-size:15px;letter-spacing:.06em;margin-bottom:4px}
-.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:600}
-.faq details[open] summary::after{content:"–"}
-.faq p{margin-top:8px;color:var(--muted);font-size:15px}
-.final{text-align:center}
-.final .script{margin-bottom:6px}
-.final p{color:var(--muted);margin-bottom:20px}
-.socials{display:grid;gap:8px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));margin-top:22px;text-align:left}
-.socials a{display:flex;justify-content:space-between;gap:10px;background:#fff;border:1.5px solid var(--line);border-radius:999px;padding:10px 18px;text-decoration:none;font-size:13px}
-.socials a span:first-child{font-family:'Playfair Display',serif;text-transform:uppercase;letter-spacing:.08em}
-.socials a span:last-child{color:var(--accent)}
-footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;letter-spacing:.06em}
-.wa{position:fixed;right:16px;bottom:16px;z-index:10;background:#25d366;color:#fff;text-decoration:none;font-weight:500;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.18);display:flex;align-items:center;gap:8px;font-size:15px}
-.wa svg{width:20px;height:20px;fill:#fff}
 </style>
 </head>
 <body>
 <!--
-  LIENS D'ACHAT : en attendant les liens PayPal / Stripe PERSO, chaque bouton « J'achète » / « Je réserve »
-  ouvre WhatsApp avec un message déjà écrit. Pour mettre un lien de paiement, remplace le href du bouton
-  (il y a un commentaire PAIEMENT_... juste au-dessus de chaque bouton).
+  PAIEMENT : chaque produit a un bouton PayPal (compte business Demoiselle : paypal.me/demoiselleacademy)
+  avec le montant déjà rempli, par exemple https://paypal.me/demoiselleacademy/59CAD.
+  Pour changer un prix, change le montant dans le lien ET le texte du bouton.
+  Stripe perso : à ajouter plus tard (JAMAIS le Stripe d'Olaé). WhatsApp reste en option sous chaque bouton.
 -->
-<div class="popup"><b>Offre de Noël</b> Prix spéciaux jusqu'au 15 décembre<span class="cd" id="cd"></span></div>
+<div class="band"><b>Offre de Noël</b> Prix spéciaux jusqu'au 15 décembre <span class="cd" id="cd"></span></div>
 <header>
   <div class="wrap">
-    <a class="brand" href="#">Demoiselle</a>
+    <a class="brand" href="#">Demoiselle<small>Academy</small></a>
     <nav>
       <a href="#formations">Formations</a>
+      <a href="#revenus">Combien tu peux gagner</a>
       <a href="#apropos">Qui suis-je</a>
-      <a href="#offres">Prix</a>
-      <a href="#noel">Packs de Noël</a>
-      <a class="btn small" href="#offres">Commencer</a>
+      <a href="#noel">Pros</a>
+      <a class="btn small" href="#offres">Voir les prix</a>
     </nav>
   </div>
 </header>
-<div class="garland" aria-hidden="true"></div>
 
 <main>
-<section class="hero xmas-hero">
-  <img class="tree l" src="hanging.webp" alt="" aria-hidden="true">
-  <img class="tree r" src="hanging.webp" alt="" aria-hidden="true">
+<section class="hero">
+  <div class="hero-grid">
+    <div class="hero-txt">
+      <div class="kicker">Formations en ligne</div>
+      <h1>Demoiselle</h1>
+      <div class="sub">academy · édition 2026</div>
+      <p class="pitch">Apprends un métier de la beauté qui paie, <em>à ton rythme</em>, avec une formatrice qui a ouvert 2 salons.</p>
+      <p class="desc">Extension de cils, lash lift, lipocavitation/RF, butt lift et madérothérapie : plus de 14 ans de métier, écrits étape par étape. Dès 59 $ CA, en français et en anglais.</p>
+      <div class="ctas">
+        <a class="btn rose" href="#offres">Je choisis ma formation</a>
+        <a class="btn ghost" href="#revenus">Combien je peux gagner ?</a>
+      </div>
+      <div class="chips">
+        <span>PDF envoyé le jour même</span>
+        <span>Débutantes bienvenues</span>
+        <span>Paiement sécurisé PayPal</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="hero.webp" width="1241" height="855" alt="Portrait en noir et blanc, couverture de la formation Demoiselle Academy" fetchpriority="high">
+      <div class="stamp"><div class="s1">Demoiselle</div><div class="s2">Academy · Montréal</div></div>
+    </div>
+  </div>
+</section>
+
+<div class="proofband" aria-label="En bref">
   <div class="wrap">
-    <div class="puffy">Demoiselle</div>
-    <div class="script">Academy</div>
-    <div class="photos">
-      <figure><img src="eye1.jpg" width="304" height="164" alt="Regard sublimé par une extension de cils naturelle" loading="eager"></figure>
-      <figure><img src="eye2.jpg" width="304" height="164" alt="Cils rehaussés et teintés après un lash lift" loading="eager"></figure>
-    </div>
-    <span class="eyebrow">Formations beauté en ligne · USA · Canada · France · Maroc<br>Offres de Noël jusqu'au 15/12</span>
-    <h1>Formations extension de cils &amp; soins d'institut, <em>à ton rythme</em></h1>
-    <p>Extension de cils, lash lift, lipocavitation/RF, butt lift et madérothérapie : tout ce que j'ai appris en plus de 14 ans de métier, écrit étape par étape. Tu reçois ta formation dès que ton paiement est confirmé.</p>
-    <div class="ctas">
-      <a class="btn" href="#offres">Voir les prix</a>
-      <a class="btn ghost" href="#noel">Tu es une pro ? Packs de Noël</a>
-    </div>
-    <div class="chips">
-      <span>PDF envoyé dès le paiement</span>
-      <span>Débutantes bienvenues</span>
-      <span>Réponse WhatsApp dans la journée</span>
-    </div>
-    <div class="proof">
-      <span>Esthéticienne depuis 2012</span>
-      <span>2 salons ouverts à Montréal</span>
-      <span>Formatrice aux USA, au Canada, en France et au Maroc</span>
-    </div>
+    <div><b>2012</b><span>Esthéticienne depuis</span></div>
+    <div><b>2</b><span>Salons ouverts</span></div>
+    <div><b>4 pays</b><span>Où j'ai formé</span></div>
+    <div><b>FR + EN</b><span>Formations bilingues</span></div>
   </div>
-</section>
+</div>
 
-<section id="formations">
-  <div class="wrap"><div class="panel">
-    <h2><span class="num">01</span>Les 4 formations</h2>
-    <p class="lead">Pour les débutantes, les filles en reconversion, et les esthéticiennes qui veulent ajouter un soin à leur carte.</p>
+<section id="formations" class="sec">
+  <div class="wrap">
+    <div class="tt"><span class="num">1</span><h2>Les formations</h2><div class="sub">pour qui ?</div>
+      <p class="lead">Pour les débutantes, les filles en reconversion, et les esthéticiennes qui veulent ajouter un soin à leur carte.</p></div>
     <div class="formations">
-      <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Extension de cils classique</h3><p>53 pages avec photos : matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose, fiche cliente, tableau de revenus. Aussi en anglais.</p></div>
-      <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Lash lift &amp; teinture</h3><p>46 pages avec photos : boucliers, produits, temps de pose, teinture, après-soin, fiche cliente, quiz, tableau de revenus. Aussi en anglais.</p></div>
-      <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Lipocavitation &amp; RF</h3><p>43 pages avec schémas : cavitation et radiofréquence, cellulite, contre-indications, séance pas à pas, réglages par zone, réactions, résultats selon les études, quiz, fiche de consentement. Aussi en anglais.</p></div>
-      <div class="f"><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
+      <div class="f"><div class="n">i</div><h3>Extension de cils classique</h3><p>53 pages avec photos : matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose, fiche cliente, tableau de revenus. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
+      <div class="f"><div class="n">ii</div><h3>Lash lift &amp; teinture</h3><p>46 pages avec photos : boucliers, produits, temps de pose, teinture, après-soin, fiche cliente, quiz, tableau de revenus. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
+      <div class="f"><div class="n">iii</div><h3>Lipocavitation &amp; RF</h3><p>43 pages avec schémas : cavitation et radiofréquence, cellulite, contre-indications, séance pas à pas, réglages par zone, réactions, résultats selon les études, quiz, fiche de consentement. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
+      <div class="f"><div class="n">iv</div><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
     </div>
-    <p class="option"><b>Nouveau : Volume russe &amp; techniques avancées</b> (FR + EN, 37 pages), pour les lash techs qui savent déjà poser en classique : toutes les techniques d'éventails, mega volume, wet look, wispy, anime, fox eye. <a href="#offres">Voir la formation</a></p>
-    <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#offres">Voir le pack</a></p></div>
+    <p class="option"><b>Nouveau : Volume russe &amp; techniques avancées</b> (FR + EN, 37 pages), pour les lash techs qui savent déjà poser en classique : toutes les techniques d'éventails, mega volume, wet look, wispy, anime, fox eye. <a href="#volume">Voir la formation</a></p>
+    <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#laser">Voir le pack</a></p>
   </div>
 </section>
 
-<section id="pourquoi">
-  <div class="wrap"><div class="panel">
-    <h2>Pourquoi ça vaut le coup</h2>
-    <p class="lead">Une formation en salle coûte souvent plusieurs centaines de dollars. Ici, tu as les mêmes bases écrites par une formatrice, pour le prix d'un resto.</p>
+<section id="revenus" class="sec b">
+  <div class="wrap">
+    <div class="tt"><span class="num">2</span><h2>Combien tu peux gagner</h2><div class="sub">tes revenus</div>
+      <p class="lead">Choisis un métier et regarde ce que peut rapporter ton agenda. Les mêmes chiffres que dans la page « Tes revenus » de chaque formation.</p></div>
+    <div class="rev">
+      <div class="tabs" role="tablist" id="revtabs"></div>
+      <div class="hl"><div class="big" id="revbig">13 000 $<small>/ mois</small></div><p id="revhl">avec 5 clientes par jour en extension de cils, à 130 $ la pose</p></div>
+      <table aria-live="polite">
+        <thead><tr><th id="revunit">Clientes / jour</th><th>Par jour</th><th>Par semaine</th><th>Par mois</th></tr></thead>
+        <tbody id="revbody">
+          <tr><td><b>1</b></td><td>130 $</td><td>650 $</td><td>2 600 $</td></tr>
+          <tr><td><b>5</b></td><td>650 $</td><td>3 250 $</td><td>13 000 $</td></tr>
+          <tr><td><b>10</b></td><td>1 300 $</td><td>6 500 $</td><td>26 000 $</td></tr>
+        </tbody>
+      </table>
+      <div class="meta">
+        <div class="box"><span class="lbl">Est-ce réaliste ?</span><p id="revnote">Une pose complète dure environ 2 heures : seule, tu peux en faire 3 à 4 par jour. 5 clientes par jour, c'est possible en mélangeant poses et remplissages. 10 clientes par jour, c'est un salon avec 2 ou 3 techniciennes. Le vrai plus : une cliente revient pour un remplissage toutes les 2 à 3 semaines.</p></div>
+        <div class="box warn"><span class="lbl">Important</span><p>Ce sont des <strong>estimations</strong> de chiffre d'affaires <strong>brut</strong>, pas une promesse de revenus : avant tes produits, ton loyer, tes taxes et tes impôts. Prix moyens observés à Montréal, en $ CA, 5 jours par semaine et 4 semaines par mois. Au début, ton agenda se remplit petit à petit.</p></div>
+      </div>
+      <div class="cta-row"><a class="btn rose" href="#offres" id="revcta">Je commence avec cette formation</a><small>Une seule pose de cils rembourse ta formation</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="pourquoi" class="sec plain">
+  <div class="wrap">
+    <div class="tt"><h2>Pourquoi ça vaut le coup</h2><div class="sub">l'essentiel</div>
+      <p class="lead">Une formation en salle coûte souvent plusieurs centaines de dollars. Ici, tu as les mêmes bases écrites par une formatrice, pour le prix d'un resto.</p></div>
     <div class="why">
       <div><b>Rentabilisée vite</b><p>Une seule pose de cils rapporte plus que le prix d'une formation.</p></div>
       <div><b>À ton rythme</b><p>Tu relis chaque étape autant de fois que tu veux, sur ton téléphone.</p></div>
       <div><b>Sans te tromper</b><p>Le bon matériel, les contre-indications et les erreurs que je vois le plus souvent.</p></div>
     </div>
     <div class="cta-row"><a class="btn" href="#offres">Je choisis ma formule</a><small>Prix de Noël jusqu'au 15 décembre</small></div>
-  </div></div>
-</section>
-
-<section id="apropos">
-  <div class="wrap"><div class="panel">
-    <h2><span class="num">02</span>Qui suis-je ?</h2>
-    <div class="about-wrap">
-      <figure class="me"><img src="portrait.webp" alt="Fondatrice de Demoiselle Academy, formatrice en extension de cils" loading="lazy" width="720" height="1280"></figure>
-      <div class="about">
-      <div>
-        <p>Je suis esthéticienne diplômée en extension de cils depuis 2012, et formatrice diplômée. J'ai ensuite suivi les formations lash lift, IPL et laser visage, Hydrafacial, cryolipolyse, lipocavitation et RF, microneedling, blanchiment dentaire, PRP, butt lift, madérothérapie, Halo et BBL de Sciton, et bien d'autres.</p>
-        <p>À 23 ans, j'ai acheté mon premier salon. À 29 ans, j'en ai ouvert un deuxième en plein centre-ville de Montréal. J'ai formé des esthéticiennes aux USA, au Canada, en France et au Maroc.</p>
-        <p>Aujourd'hui, je vis à Marrakech, où j'ai géré des salons : organisation et marketing. Dans mes formations, je te donne ce que j'ai appris sur le terrain, étape par étape.</p>
-      </div>
-      <ul>
-        <li>Diplômée en extension de cils depuis 2012</li>
-        <li>Formatrice diplômée</li>
-        <li>2 salons ouverts, dont 1 au centre-ville de Montréal</li>
-        <li>A formé aux USA, au Canada, en France et au Maroc</li>
-        <li>Gestion de salons à Marrakech</li>
-      </ul>
-    </div>
-    </div>
-    <div class="cta-row"><a class="btn" href="#offres">Apprendre avec moi</a></div></div>
   </div>
 </section>
 
-<section id="poses">
-  <div class="wrap"><div class="panel">
-    <h2>Mes poses de cils</h2>
+<section id="apropos" class="sec">
+  <div class="wrap">
+    <div class="tt"><span class="num">3</span><h2>Bienvenue</h2><div class="sub">ta formatrice</div></div>
+    <div class="about-wrap">
+      <figure class="me"><img src="portrait.webp" alt="Fondatrice de Demoiselle Academy, formatrice en extension de cils" loading="lazy" width="720" height="1280"></figure>
+      <div class="about">
+        <p>Je suis esthéticienne diplômée en extension de cils depuis 2012, et formatrice diplômée. J'ai ensuite suivi les formations lash lift, IPL et laser visage, Hydrafacial, cryolipolyse, lipocavitation et RF, microneedling, blanchiment dentaire, PRP, butt lift, madérothérapie, Halo et BBL de Sciton, et bien d'autres.</p>
+        <p>À 23 ans, j'ai acheté mon premier salon. À 29 ans, j'en ai ouvert un deuxième en plein centre-ville de Montréal. J'ai formé des esthéticiennes aux USA, au Canada, en France et au Maroc.</p>
+        <p>Aujourd'hui, je vis à Marrakech, où j'ai géré des salons : organisation et marketing. Dans mes formations, je te donne ce que j'ai appris sur le terrain, étape par étape.</p>
+        <ul>
+          <li>Diplômée en extension de cils depuis 2012</li>
+          <li>Formatrice diplômée</li>
+          <li>2 salons ouverts, dont 1 au centre-ville de Montréal</li>
+          <li>A formé aux USA, au Canada, en France et au Maroc</li>
+          <li>Gestion de salons à Marrakech</li>
+        </ul>
+        <div class="cta-row" style="text-align:left"><a class="btn" href="#offres">Apprendre avec moi</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="poses" class="sec b">
+  <div class="wrap">
+    <div class="tt"><h2>Mes poses</h2><div class="sub">de cils</div></div>
+    <div class="photos">
+      <img src="eye1.jpg" width="304" height="164" alt="Regard sublimé par une extension de cils naturelle" loading="lazy">
+      <img src="eye2.jpg" width="304" height="164" alt="Cils rehaussés et teintés après un lash lift" loading="lazy">
+    </div>
     <div class="poses">
       <video src="pose1.mp4" poster="pose1.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 1"></video>
       <video src="pose2.mp4" poster="pose2.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 2"></video>
       <video src="pose3.mp4" poster="pose3.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 3"></video>
     </div>
-  </div></div>
+  </div>
 </section>
 
-<section id="avis">
-  <div class="wrap"><div class="panel">
-    <h2>Avis de mes clientes en salon</h2>
+<section id="avis" class="sec plain">
+  <div class="wrap">
+    <div class="tt"><h2>Avis</h2><div class="sub">de mes clientes en salon</div></div>
     <div class="reviews">
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Le salon est beau et propre et j'ai adoré ma pose de cils classique ! Zahira est vraiment minutieuse et adorable. Je recommande :)</q><small>Kendra K. · Google · il y a 7 ans</small></div>
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>L'ambiance, le service, les produits, TOUT est A1 ! Je viens ici depuis des années, Zahira est la seule qui touche mon visage, c'est la BEST !! Résultats et satisfaction assurés ! Merci !</q><small>Nadia M. · Google · il y a 4 ans</small></div>
@@ -325,7 +435,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Zahira est très professionnelle et aimable. Les prix sont très abordables. La qualité de travail est excellente. Coiffure, soins esthétiques etc… On se sent chez soi ici.</q><small>Christian · Google · il y a 7 ans</small></div>
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>PRP avec mon esthéticienne Zahra : un grand professionnalisme.</q><small>Cliente Fresha · Fresha · 11 oct. 2024</small></div>
     </div>
-    <details class="more-rev"><summary>Voir plus d'avis</summary>
+    <details class="more-rev"><summary>Voir plus d'avis +</summary>
     <div class="reviews">
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Service impeccable, professionnel, de plus les filles sont adorables, tu sors de là avec une confiance de malade ✨</q><small>Imoune K. · Google · il y a 3 ans</small></div>
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Très belle expérience, ma conjointe a été très satisfaite des services reçus (cils et fessiers).</q><small>Hary C. · Google, Montréal · il y a 7 ans</small></div>
@@ -337,27 +447,33 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Un excellent service à la clientèle…</q><small>Cliente Fresha · Fresha · 25 févr. 2025</small></div>
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Très professionnelle et attentionnée.</q><small>Cliente Fresha · Fresha</small></div>
     </div></details>
-    <div class="cta-row"><a class="btn" href="#offres">Apprendre avec moi</a></div></div>
+    <div class="cta-row"><a class="btn" href="#offres">Apprendre avec moi</a></div>
   </div>
 </section>
 
-<section id="offres">
-  <div class="wrap"><div class="panel">
-    <h2><span class="num">03</span>Choisis ta formule</h2>
-    <p class="lead">Clique sur le bouton, écris-moi la formule choisie, et je t'envoie le lien de paiement. Ton PDF arrive dès que c'est réglé.</p>
+<section id="offres" class="sec">
+  <div class="wrap">
+    <div class="tt"><span class="num">4</span><h2>Choisis ta formule</h2><div class="sub">prix de noël</div></div>
+    <div class="paybox">
+      <div><b>1</b>Tu cliques sur « Payer avec PayPal » : le montant est déjà rempli.</div>
+      <div><b>2</b>Dans la note, tu écris ta formation et ta langue (FR ou EN).</div>
+      <div><b>3</b>Tu reçois ton PDF par e-mail dans la journée.</div>
+    </div>
     <div class="grid">
       <div class="card">
         <h3>1 formation</h3>
         <p class="who">La formation de ton choix</p>
-        <div class="price">59 $</div><p class="eur">soit environ 39 €</p>
+        <div class="price">59 $ <small>CA</small></div><p class="eur">soit environ 39 €</p>
         <ul>
           <li>Le PDF complet, à garder</li>
           <li>Envoyé dès le paiement confirmé</li>
           <li>Cils et lash lift aussi en anglais</li>
         </ul>
-        <!-- PAIEMENT_PDF : lien à mettre dans PAY.pdf en bas du fichier -->
-        <div class="pay" data-offer="pdf"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20acheter%201%20formation%20(59%20%24)%20%3A%20" target="_blank" rel="noopener">J'achète</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/59CAD" target="_blank" rel="noopener">Payer 59 $ avec PayPal</a>
+          <p class="how">Écris le nom de ta formation dans la note PayPal</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20acheter%201%20formation%20(59%20%24)%20%3A%20" target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card featured">
         <span class="tag">Meilleur prix</span>
@@ -370,32 +486,37 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Les 4 PDF complets</li>
           <li>Envoyés dès le paiement confirmé</li>
         </ul>
-        <!-- PAIEMENT_LOT : lien à mettre dans PAY.lot en bas du fichier -->
-        <div class="pay" data-offer="lot"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20les%204%20formations%20(149%20%24)." target="_blank" rel="noopener">J'achète les 4</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/149CAD" target="_blank" rel="noopener">Payer 149 $ avec PayPal</a>
+          <p class="secure">Paiement sécurisé</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20les%204%20formations%20(149%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card">
         <span class="tag gold">6 places en décembre</span>
         <h3>Formation accompagnée</h3>
         <p class="who">Pour apprendre avec moi</p>
-        <div class="price">229 $</div><p class="eur">soit environ 149 €</p>
+        <div class="price">229 $ <small>CA</small></div><p class="eur">soit environ 149 €</p>
         <ul>
           <li>1 formation PDF au choix</li>
           <li>1 h d'appel vidéo avec moi</li>
           <li>Correction de tes poses sur photos</li>
           <li>Attestation de suivi de formation</li>
         </ul>
-        <!-- PAIEMENT_ACCOMPAGNEE : lien à mettre dans PAY.accompagnee en bas du fichier -->
-        <div class="pay" data-offer="accompagnee"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20la%20formation%20accompagn%C3%A9e%20(229%20%24)." target="_blank" rel="noopener">Je réserve</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/229CAD" target="_blank" rel="noopener">Payer 229 $ avec PayPal</a>
+          <p class="how">Écris ta formation dans la note, je t'écris pour fixer l'appel</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20la%20formation%20accompagn%C3%A9e%20(229%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
     </div>
-    <div class="card laser">
+
+    <div class="card wide" id="volume">
       <span class="tag gold">Niveau avancé · FR + EN</span>
       <div>
         <h3>Volume russe &amp; techniques avancées</h3>
         <p class="sub">Pour les lash techs qui savent déjà poser en classique et veulent devenir master lash artist</p>
-        <div class="price">89 $</div><p class="eur">soit environ 59 €</p>
+        <div class="price">89 $ <small>CA</small></div><p class="eur">soit environ 59 €</p>
       </div>
       <ul>
         <li>37 pages : 11 techniques d'éventails, à la pince et au doigt</li>
@@ -403,37 +524,36 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <li>Mapping avancé, rétention, prix et revenus, quiz</li>
         <li>En français et en anglais</li>
       </ul>
-      <div class="laser-cta">
-        <!-- PAIEMENT_VOLUME : lien à mettre dans PAY.volume en bas du fichier -->
-        <div class="pay" data-offer="volume"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20formation%20Volume%20russe%20et%20techniques%20avanc%C3%A9es%20(89%20%24)." target="_blank" rel="noopener">Je la veux</a>
+      <div class="buy">
+        <a class="btn pp" href="https://paypal.me/demoiselleacademy/89CAD" target="_blank" rel="noopener">Payer 89 $ avec PayPal</a>
+        <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20formation%20Volume%20russe%20et%20techniques%20avanc%C3%A9es%20(89%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
       </div>
     </div>
-        <div class="card laser">
+    <div class="card wide" id="laser">
       <span class="tag gold">Niveau avancé</span>
       <div>
         <h3>Pack Laser avancé</h3>
         <p class="sub">IPL, laser et carbon peel, pour celles qui ont déjà des notions en laser</p>
-        <div class="price">129 $</div><p class="eur">soit environ 89 €</p>
+        <div class="price">129 $ <small>CA</small></div><p class="eur">soit environ 89 €</p>
       </div>
       <ul>
         <li>3 formations PDF : IPL, laser, carbon peel</li>
         <li>Protocoles, réglages, contre-indications</li>
         <li>Envoyées dès le paiement confirmé</li>
       </ul>
-      <div class="laser-cta">
-        <!-- PAIEMENT_LASER : lien à mettre dans PAY.laser en bas du fichier -->
-        <div class="pay" data-offer="laser"></div>
+      <div class="buy">
+        <!-- PAIEMENT_LASER : pas de PayPal tant que les 3 PDF ne sont pas prêts. Ensuite : https://paypal.me/demoiselleacademy/129CAD -->
         <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20Pack%20Laser%20avanc%C3%A9%20(129%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <p class="how">Écris-moi sur WhatsApp, je t'envoie le lien de paiement</p>
       </div>
     </div>
-    <div class="card laser biz">
+    <div class="card wide biz">
       <span class="tag">Nouveau · FR + EN</span>
       <img class="apercu" src="guide-business.webp" width="560" height="792" alt="Couverture du guide Business beauté Demoiselle Academy" loading="lazy">
       <div>
         <h3>Guide Business beauté</h3>
         <p class="sub">Pour remplir ton agenda et vivre de ton métier : prix, organisation, marketing, contenu</p>
-        <div class="price">49 $</div><p class="eur">soit environ 33 €</p>
+        <div class="price">49 $ <small>CA</small></div><p class="eur">soit environ 33 €</p>
       </div>
       <ul>
         <li>43 pages : prix, taxes au Québec, agenda, acompte</li>
@@ -441,38 +561,34 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <li>Messages à copier, checklist, plan de 90 jours</li>
         <li>En français et en anglais</li>
       </ul>
-      <div class="laser-cta">
-        <!-- PAIEMENT_BUSINESS : lien à mettre dans PAY.business en bas du fichier -->
-        <div class="pay" data-offer="business"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20guide%20Business%20beaut%C3%A9%20(49%20%24)." target="_blank" rel="noopener">Je le veux</a>
+      <div class="buy">
+        <a class="btn pp" href="https://paypal.me/demoiselleacademy/49CAD" target="_blank" rel="noopener">Payer 49 $ avec PayPal</a>
+        <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20guide%20Business%20beaut%C3%A9%20(49%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
       </div>
     </div>
-    <p class="note">L'attestation remise est une attestation de suivi de formation, pas un diplôme d'État. Respecte la réglementation de ton pays et les consignes du fabricant de ton appareil.</p></div>
+    <p class="note">L'attestation remise est une attestation de suivi de formation, pas un diplôme d'État. Respecte la réglementation de ton pays et les consignes du fabricant de ton appareil.</p>
   </div>
 </section>
 
-
-<section id="guide">
+<section id="guide" class="sec plain">
   <div class="wrap"><div class="lead-magnet">
-    <img class="tree" src="baubles.webp" alt="" aria-hidden="true">
-    <div>
-      <h2>Pas encore prête ? Commence gratuitement</h2>
-      <p>Reçois mon mini-guide « Les 7 erreurs qui font tomber les extensions de cils » directement sur WhatsApp. Gratuit, sans engagement.</p>
-      <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20recevoir%20le%20guide%20gratuit%20%C2%AB%20Les%207%20erreurs%20%C2%BB." target="_blank" rel="noopener">Je reçois le guide gratuit</a>
-    </div>
+    <div class="script">Pas encore prête ?</div>
+    <h2>Commence gratuitement</h2>
+    <p>Reçois mon mini-guide « Les 7 erreurs qui font tomber les extensions de cils » directement sur WhatsApp. Gratuit, sans engagement.</p>
+    <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20recevoir%20le%20guide%20gratuit%20%C2%AB%20Les%207%20erreurs%20%C2%BB." target="_blank" rel="noopener">Je reçois le guide gratuit</a>
   </div></div>
 </section>
 
-<section id="noel">
-  <div class="wrap"><div class="panel">
-    <h2><span class="num">04</span>Packs de Noël pour les pros</h2>
-    <p class="lead">Je prépare tes posts, stories et Reels des fêtes, avec les textes. Tu reçois tout en 48 h et tu publies jusqu'au 31 décembre (10 places seulement). Tu préfères le faire toi-même ? Prends le kit Canva.</p>
+<section id="noel" class="sec b">
+  <div class="wrap">
+    <div class="tt"><span class="num">5</span><h2>Packs de Noël</h2><div class="sub">pour les pros</div>
+      <p class="lead">Je prépare tes posts, stories et Reels des fêtes, avec les textes. Tu reçois tout en 48 h et tu publies jusqu'au 31 décembre (10 places seulement). Tu préfères le faire toi-même ? Prends le kit Canva.</p></div>
     <div class="grid">
       <div class="card">
         <h3>Noël Express</h3>
         <p class="who">Pour être présente pendant les fêtes</p>
         <div class="price">379 $ <small>une fois</small></div><p class="eur">soit environ 249 €</p>
-        <p class="promo">299 $ si tu réserves avant le dimanche 7 décembre</p>
+        <p class="promo early">299 $ si tu réserves avant le dimanche 7 décembre</p>
         <ul>
           <li>8 posts de Noël à ton image</li>
           <li>4 stories</li>
@@ -480,25 +596,27 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Tous les textes et hashtags</li>
           <li>Calendrier : quoi publier, quel jour</li>
         </ul>
-        <!-- PAIEMENT_EXPRESS : lien à mettre dans PAY.express en bas du fichier -->
-        <div class="pay" data-offer="express"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20Express." target="_blank" rel="noopener">Je réserve</a>
+        <div class="buy">
+          <a class="btn pp" data-early="299" data-late="379" href="https://paypal.me/demoiselleacademy/299CAD" target="_blank" rel="noopener">Payer 299 $ avec PayPal</a>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20Express." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card featured">
         <span class="tag">Pour vendre plus</span>
         <h3>Noël + Cartes cadeaux</h3>
         <p class="who">Instituts, spas, salons</p>
         <div class="price">529 $ <small>une fois</small></div><p class="eur">soit environ 349 €</p>
-        <p class="promo">449 $ si tu réserves avant le dimanche 7 décembre</p>
+        <p class="promo early">449 $ si tu réserves avant le dimanche 7 décembre</p>
         <ul>
           <li>Tout le pack Noël Express</li>
           <li>Campagne « Offrez une carte cadeau »</li>
           <li>Visuels de la carte cadeau</li>
           <li>Message WhatsApp prêt à envoyer à tes clientes</li>
         </ul>
-        <!-- PAIEMENT_CADEAUX : lien à mettre dans PAY.cadeaux en bas du fichier -->
-        <div class="pay" data-offer="cadeaux"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20%2B%20Cartes%20cadeaux." target="_blank" rel="noopener">Je réserve</a>
+        <div class="buy">
+          <a class="btn pp" data-early="449" data-late="529" href="https://paypal.me/demoiselleacademy/449CAD" target="_blank" rel="noopener">Payer 449 $ avec PayPal</a>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20%2B%20Cartes%20cadeaux." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card">
         <span class="tag gold">Tu le fais toi-même</span>
@@ -512,9 +630,10 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Story « Offrez une carte cadeau »</li>
           <li>Tu changes ton nom, tes soins et tes prix sur Canva</li>
         </ul>
-        <!-- PAIEMENT_KIT_CANVA : lien à mettre dans PAY.kit en bas du fichier -->
-        <div class="pay" data-offer="kit"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(29%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/29CAD" target="_blank" rel="noopener">Payer 29 $ avec PayPal</a>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(29%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card">
         <span class="tag gold">Nouveau · FR + EN</span>
@@ -530,9 +649,11 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Conseils après-pose, autorisation photos, carte fidélité</li>
           <li>En français et en anglais</li>
         </ul>
-        <!-- PAIEMENT_FICHES : lien à mettre dans PAY.fiches en bas du fichier -->
-        <div class="pay" data-offer="fiches"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(15%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">Payer 15 $ avec PayPal</a>
+          <p class="how">Écris « fiches cils » dans la note PayPal</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(15%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card">
         <span class="tag gold">Nouveau · FR + EN</span>
@@ -548,9 +669,11 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Suivi des séances et conseils après le soin</li>
           <li>En français et en anglais</li>
         </ul>
-        <!-- PAIEMENT_CONSENTEMENT_LIPO : lien à mettre dans PAY.consentlipo en bas du fichier -->
-        <div class="pay" data-offer="consentlipo"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20fiche%20de%20consentement%20lipocavitation%20et%20RF%20(15%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">Payer 15 $ avec PayPal</a>
+          <p class="how">Écris « consentement lipo » dans la note PayPal</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20fiche%20de%20consentement%20lipocavitation%20et%20RF%20(15%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card">
         <span class="tag gold">Nouveau · FR + EN</span>
@@ -566,9 +689,11 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Conseils après le soin à remettre à la cliente</li>
           <li>En français et en anglais</li>
         </ul>
-        <!-- PAIEMENT_FICHES_BUTT_LIFT : lien à mettre dans PAY.fichesbl en bas du fichier -->
-        <div class="pay" data-offer="fichesbl"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20butt%20lift%20et%20mad%C3%A9roth%C3%A9rapie%20(15%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/15CAD" target="_blank" rel="noopener">Payer 15 $ avec PayPal</a>
+          <p class="how">Écris « fiches butt lift » dans la note PayPal</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20butt%20lift%20et%20mad%C3%A9roth%C3%A9rapie%20(15%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
       <div class="card featured">
         <span class="tag">Le plus avantageux</span>
@@ -583,28 +708,30 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
           <li>Kit fiches clientes butt lift &amp; madéro</li>
           <li>En français et en anglais</li>
         </ul>
-        <!-- PAIEMENT_PACK_FICHES : lien à mettre dans PAY.packfiches en bas du fichier -->
-        <div class="pay" data-offer="packfiches"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20pack%20toutes%20les%20fiches%20(35%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <div class="buy">
+          <a class="btn pp" href="https://paypal.me/demoiselleacademy/35CAD" target="_blank" rel="noopener">Payer 35 $ avec PayPal</a>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20pack%20toutes%20les%20fiches%20(35%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
       </div>
-    </div></div>
+    </div>
   </div>
 </section>
 
-<section class="faq" id="faq">
-  <div class="wrap"><div class="panel">
-    <h2><span class="num">05</span>Questions fréquentes</h2>
-    <details><summary>Comment je reçois ma formation ?</summary><p>Dès que ton paiement est confirmé, je t'envoie ton PDF (par WhatsApp ou par e-mail, comme tu préfères). Tu le gardes à vie.</p></details>
-    <details><summary>Comment je paie ?</summary><p>Clique sur le bouton de la formule choisie : tu m'écris sur WhatsApp et je t'envoie un lien de paiement sécurisé.</p></details>
+<section class="faq sec plain" id="faq">
+  <div class="wrap">
+    <div class="tt"><span class="num">6</span><h2>Questions</h2><div class="sub">fréquentes</div></div>
+    <details><summary>Comment je reçois ma formation ?</summary><p>Dès que ton paiement est confirmé, je t'envoie ton PDF à l'adresse e-mail de ton compte PayPal (ou par WhatsApp si tu préfères), dans la journée. Tu le gardes à vie.</p></details>
+    <details><summary>Comment je paie ?</summary><p>Clique sur « Payer avec PayPal » sous la formule choisie : le montant est déjà rempli, en dollars canadiens. Dans la note, écris ta formation et ta langue (FR ou EN). Tu préfères un autre moyen ? Écris-moi sur WhatsApp.</p></details>
     <details><summary>Je suis débutante, c'est pour moi ?</summary><p>Oui. Chaque formation part de zéro : le matériel, la préparation, puis chaque étape dans l'ordre.</p></details>
+    <details><summary>Les chiffres du tableau de revenus sont garantis ?</summary><p>Non. Ce sont des estimations de chiffre d'affaires brut, avec des prix moyens observés à Montréal. Tes revenus dépendent de tes prix, de ton temps et de ta clientèle, et tu as des frais (produits, loyer, taxes).</p></details>
     <details><summary>C'est quoi la formation accompagnée ?</summary><p>Tu reçois le PDF, puis on fait 1 h d'appel vidéo ensemble pour répondre à tes questions. Tu peux m'envoyer des photos de tes poses pour que je les corrige.</p></details>
     <details><summary>Je reçois un diplôme ?</summary><p>Tu reçois une attestation de suivi de formation (formule accompagnée). Ce n'est pas un diplôme d'État.</p></details>
     <details><summary>Pack de Noël : je dois fournir quoi ?</summary><p>Ton logo, quelques photos de ton travail ou de ton lieu, et tes offres de Noël. On échange 10 minutes sur WhatsApp, puis tu reçois tout sous 48 h. Une série de corrections est comprise.</p></details>
-    <details><summary>J'ai une autre question</summary><p>Écris-moi sur WhatsApp, je réponds dans la journée.</p></details></div>
+    <details><summary>J'ai une autre question</summary><p>Écris-moi sur WhatsApp, je réponds dans la journée.</p></details>
   </div>
 </section>
 
-<section id="contact" class="final">
+<section id="contact" class="final sec">
   <div class="wrap">
     <div class="script">Sublime ton regard</div>
     <h2>Une question avant de commencer ?</h2>
@@ -622,42 +749,51 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
   <div class="wrap">© 2026 Demoiselle Academy · Formations beauté et contenus pour les pros</div>
 </footer>
 
-<div class="snow" aria-hidden="true" id="snow"></div>
-<div class="sticky"><div>Les 4 formations<b>149 $ <small style="font-size:12px;color:var(--muted);text-decoration:line-through">236 $</small></b></div><a class="btn" href="#offres">J'en profite</a></div>
+<div class="sticky"><div>Les 4 formations<b>149 $ <small style="font-size:13px;color:var(--muted);text-decoration:line-through">236 $</small></b></div><a class="btn rose" href="#offres">J'en profite</a></div>
 <a class="wa" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20viens%20de%20ton%20site%2C%20j%27aimerais%20des%20infos." target="_blank" rel="noopener" aria-label="M'écrire sur WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>
   WhatsApp
 </a>
 <script>
-(function(){var end=new Date('2026-12-15T23:59:59+01:00').getTime(),el=document.getElementById('cd');
-function t(){var d=end-Date.now();if(d<=0){el.textContent='· Fermée';return}
+/* compte à rebours jusqu'au 15/12 */
+(function(){var end=new Date('2026-12-15T23:59:59-05:00').getTime(),el=document.getElementById('cd');
+function t(){var d=end-Date.now();if(d<=0){el.textContent='· Terminée';return}
 var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
 el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})();
-(function(){var s=document.getElementById('snow');if(!s)return;for(var i=0;i<14;i++){var e=document.createElement('i');e.textContent='❄';e.style.left=(i*7.3%100)+'%';e.style.fontSize=(10+(i*7)%10)+'px';e.style.opacity=(.5+(i%4)/10);e.style.animationDuration=(9+(i*3)%8)+'s';e.style.animationDelay=(-(i*1.7)%9)+'s';s.appendChild(e)}})();
-</script>
-<script>
-/* LIENS DE PAIEMENT PERSO (Stripe perso et PayPal perso de zz, JAMAIS ceux d'Olaé).
-   Colle chaque lien entre les guillemets. Tant qu'un lien est vide, son bouton reste caché
-   et seul le bouton WhatsApp s'affiche. */
-var PAY={
-  volume:{stripe:"",paypal:""},
-  pdf:{stripe:"",paypal:""},
-  business:{stripe:"",paypal:""},
-  lot:{stripe:"",paypal:""},
-  accompagnee:{stripe:"",paypal:""},
-  express:{stripe:"",paypal:""},
-  cadeaux:{stripe:"",paypal:""},
-  kit:{stripe:"",paypal:""},
-  fiches:{stripe:"",paypal:""},
-  consentlipo:{stripe:"",paypal:""},
-  fichesbl:{stripe:"",paypal:""},
-  packfiches:{stripe:"",paypal:""},
-  laser:{stripe:"",paypal:""}
-};
-document.querySelectorAll('.pay').forEach(function(d){var p=PAY[d.dataset.offer]||{},h='';
- if(p.stripe)h+='<a class="stripe" href="'+p.stripe+'" target="_blank" rel="noopener">Payer par carte</a>';
- if(p.paypal)h+='<a class="paypal" href="'+p.paypal+'" target="_blank" rel="noopener">PayPal</a>';
- if(h){d.innerHTML=h;d.classList.add('on');var w=d.nextElementSibling;if(w&&w.classList.contains('btn')){w.textContent='Une question ? WhatsApp';w.classList.add('ghost')}}});
+
+/* Packs de Noël : prix réduit jusqu'au dimanche 7 décembre, puis prix normal */
+(function(){if(Date.now()<new Date('2026-12-07T23:59:59-05:00').getTime())return;
+document.querySelectorAll('a[data-late]').forEach(function(a){var v=a.dataset.late;a.href='https://paypal.me/demoiselleacademy/'+v+'CAD';a.textContent='Payer '+v+' $ avec PayPal'});
+document.querySelectorAll('.promo.early').forEach(function(p){p.style.display='none'})})();
+
+/* Tableau « Combien tu peux gagner » : mêmes prix que les pages « Tes revenus » des PDF
+   (5 jours par semaine, 4 semaines par mois) */
+(function(){
+var M=[
+ {k:'Extension de cils',e:'extension de cils',p:130,u:'la pose',r:[1,5,10],hl:5,unit:'Clientes / jour',
+  n:"Une pose complète dure environ 2 heures : seule, tu peux en faire 3 à 4 par jour. 5 clientes par jour, c'est possible en mélangeant poses et remplissages. 10 clientes par jour, c'est un salon avec 2 ou 3 techniciennes. Le vrai plus : une cliente revient pour un remplissage toutes les 2 à 3 semaines."},
+ {k:'Lash lift',e:'lash lift',p:90,u:'le lash lift + teinture',r:[1,5,10],hl:5,unit:'Clientes / jour',
+  n:"Le soin dure 60 à 75 minutes. 5 clientes par jour, c'est une belle journée pleine. 10 clientes par jour, c'est une journée de 11 à 12 heures, ou 2 techniciennes. Le lift tient 6 à 8 semaines : une cliente contente revient 6 à 8 fois par année."},
+ {k:'Volume russe',e:'volume russe',p:180,u:'la pose volume',r:[1,2,3],hl:3,unit:'Poses / jour',
+  n:"Une pose volume dure près de 3 heures : seule, 2 à 3 poses par jour est un maximum réaliste. En pratique, tu mélanges poses et remplissages."},
+ {k:'Lipo & RF',e:'lipocavitation & RF',p:100,u:'la séance',r:[1,5,10],hl:5,unit:'Clientes / jour',
+  n:"Une séance dure 45 à 60 minutes, plus le temps de préparer la cabine. 5 séances par jour, c'est un bon rythme. 10, c'est une très longue journée, ou 2 appareils et 2 praticiennes. Ce soin se vend en forfait de 6 à 10 séances : une seule cliente remplit plusieurs semaines de ton agenda."},
+ {k:'Butt lift & madéro',e:'butt lift & madérothérapie',p:110,u:'la séance',r:[1,5,10],hl:5,unit:'Clientes / jour',
+  n:"Une séance dure 45 à 60 minutes et la madérothérapie est physique pour tes bras et ton dos. 5 séances par jour, c'est déjà une grosse journée. 10, c'est pour une équipe de 2 praticiennes ou plus. Ces soins se vendent en forfait (souvent 6 à 10 séances) : une cliente revient chaque semaine."}
+];
+var f=function(v){return v.toLocaleString('fr-CA').replace(/\s/g,' ')+' $'};
+var tabs=document.getElementById('revtabs'),body=document.getElementById('revbody');
+function show(i){var m=M[i];
+ [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i)});
+ document.getElementById('revunit').textContent=m.unit;
+ body.innerHTML=m.r.map(function(c){var d=c*m.p;return '<tr><td><b>'+c+'</b></td><td>'+f(d)+'</td><td>'+f(d*5)+'</td><td>'+f(d*20)+'</td></tr>'}).join('');
+ document.getElementById('revbig').innerHTML=f(m.hl*m.p*20)+'<small>/ mois</small>';
+ document.getElementById('revhl').textContent='avec '+m.hl+(m.unit[0]==='P'?' poses':' clientes')+' par jour en '+m.e+', à '+m.p+' $ '+m.u;
+ document.getElementById('revnote').textContent=m.n;
+}
+M.forEach(function(m,i){var b=document.createElement('button');b.type='button';b.setAttribute('role','tab');b.textContent=m.k;b.onclick=function(){show(i)};tabs.appendChild(b)});
+show(0);
+})();
 </script>
 </body>
 </html>
