@@ -29,8 +29,8 @@
      "provider": {"@id": "#org"},
      "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
-    {"@type": "Course", "name": "Formation lipocavitation et radiofréquence (PDF)", "inLanguage": "fr",
-     "description": "Déroulé d'une séance, protocoles, contre-indications et précautions.",
+    {"@type": "Course", "name": "Formation lipocavitation et radiofréquence (PDF)", "inLanguage": ["fr", "en"],
+     "description": "Cavitation et radiofréquence, contre-indications, séance pas à pas, réglages par zone, réactions, quiz et fiche de consentement. Disponible en français et en anglais.",
      "provider": {"@id": "#org"},
      "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
      "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
@@ -251,7 +251,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
     <div class="formations">
       <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Extension de cils classique</h3><p>53 pages avec photos : matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose, fiche cliente, tableau de revenus. Aussi en anglais.</p></div>
       <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Lash lift &amp; teinture</h3><p>46 pages avec photos : boucliers, produits, temps de pose, teinture, après-soin, fiche cliente, quiz, tableau de revenus. Aussi en anglais.</p></div>
-      <div class="f"><h3>Lipocavitation &amp; RF</h3><p>Déroulé d'une séance, protocoles, contre-indications, précautions.</p></div>
+      <div class="f"><span class="dispo">Disponible · FR + EN</span><h3>Lipocavitation &amp; RF</h3><p>43 pages avec schémas : cavitation et radiofréquence, cellulite, contre-indications, séance pas à pas, réglages par zone, réactions, résultats selon les études, quiz, fiche de consentement. Aussi en anglais.</p></div>
       <div class="f"><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
     </div>
     <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#offres">Voir le pack</a></p></div>
@@ -474,7 +474,7 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         <img class="apercu" src="fiches.webp" width="560" height="725" alt="Couverture du kit de fiches clientes extension de cils Demoiselle" loading="lazy">
         <h3>Kit fiches clientes cils</h3>
         <p class="who">10 fiches pro à imprimer, avec ton logo</p>
-        <div class="price">19 $ <small>une fois</small></div><p class="eur">soit environ 12 €</p>
+        <div class="price">15 $ <small>une fois</small></div><p class="eur">soit environ 10 €</p>
         <p class="promo">PDF envoyé dès le paiement confirmé</p>
         <ul>
           <li>Fiche cliente et santé, test d'allergie</li>
@@ -485,14 +485,32 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         </ul>
         <!-- PAIEMENT_FICHES : lien à mettre dans PAY.fiches en bas du fichier -->
         <div class="pay" data-offer="fiches"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(19%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20cils%20(15%20%24)." target="_blank" rel="noopener">Je le veux</a>
+      </div>
+      <div class="card">
+        <span class="tag gold">Nouveau · FR + EN</span>
+        <img class="apercu" src="consentement-lipo.webp" width="560" height="725" alt="Couverture de la fiche de consentement lipocavitation et radiofréquence Demoiselle" loading="lazy">
+        <h3>Fiche de consentement lipo &amp; RF</h3>
+        <p class="who">Modèle pro à imprimer, avec ton logo</p>
+        <div class="price">15 $ <small>une fois</small></div><p class="eur">soit environ 10 €</p>
+        <p class="promo">PDF envoyé dès le paiement confirmé</p>
+        <ul>
+          <li>Questionnaire santé et contre-indications</li>
+          <li>Information sur le soin et effets possibles</li>
+          <li>Consentement et autorisation photos séparée</li>
+          <li>Suivi des séances et conseils après le soin</li>
+          <li>En français et en anglais</li>
+        </ul>
+        <!-- PAIEMENT_CONSENTEMENT_LIPO : lien à mettre dans PAY.consentlipo en bas du fichier -->
+        <div class="pay" data-offer="consentlipo"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20la%20fiche%20de%20consentement%20lipocavitation%20et%20RF%20(15%20%24)." target="_blank" rel="noopener">Je le veux</a>
       </div>
       <div class="card">
         <span class="tag gold">Nouveau · FR + EN</span>
         <img class="apercu" src="fiches-butt-lift.webp" width="560" height="725" alt="Couverture du kit de fiches clientes butt lift et madérothérapie Demoiselle" loading="lazy">
         <h3>Kit fiches clientes butt lift &amp; madéro</h3>
         <p class="who">Fiches pro à imprimer, avec ton logo</p>
-        <div class="price">12 $ <small>une fois</small></div><p class="eur">soit environ 8 €</p>
+        <div class="price">15 $ <small>une fois</small></div><p class="eur">soit environ 10 €</p>
         <p class="promo">PDF envoyé dès le paiement confirmé</p>
         <ul>
           <li>Fiche cliente et questionnaire santé</li>
@@ -503,7 +521,24 @@ footer{padding:20px 0 100px;font-size:12px;color:var(--muted);text-align:center;
         </ul>
         <!-- PAIEMENT_FICHES_BUTT_LIFT : lien à mettre dans PAY.fichesbl en bas du fichier -->
         <div class="pay" data-offer="fichesbl"></div>
-        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20butt%20lift%20et%20mad%C3%A9roth%C3%A9rapie%20(12%20%24)." target="_blank" rel="noopener">Je le veux</a>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20de%20fiches%20clientes%20butt%20lift%20et%20mad%C3%A9roth%C3%A9rapie%20(15%20%24)." target="_blank" rel="noopener">Je le veux</a>
+      </div>
+      <div class="card featured">
+        <span class="tag">Le plus avantageux</span>
+        <img class="apercu" src="pack-fiches.webp" width="560" height="725" alt="Les 3 kits de fiches clientes Demoiselle : cils, lipo et RF, butt lift et madérothérapie" loading="lazy">
+        <h3>Pack toutes les fiches</h3>
+        <p class="who">Les 3 kits pro à imprimer, avec ton logo</p>
+        <div class="price">35 $ <small><s>45 $</s></small></div><p class="eur">soit environ 24 €</p>
+        <p class="promo">Tu économises 10 $ · PDF envoyés dès le paiement confirmé</p>
+        <ul>
+          <li>Kit fiches clientes cils</li>
+          <li>Fiche de consentement lipo &amp; RF</li>
+          <li>Kit fiches clientes butt lift &amp; madéro</li>
+          <li>En français et en anglais</li>
+        </ul>
+        <!-- PAIEMENT_PACK_FICHES : lien à mettre dans PAY.packfiches en bas du fichier -->
+        <div class="pay" data-offer="packfiches"></div>
+        <a class="btn" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20pack%20toutes%20les%20fiches%20(35%20%24)." target="_blank" rel="noopener">Je le veux</a>
       </div>
     </div></div>
   </div>
@@ -565,7 +600,9 @@ var PAY={
   cadeaux:{stripe:"",paypal:""},
   kit:{stripe:"",paypal:""},
   fiches:{stripe:"",paypal:""},
+  consentlipo:{stripe:"",paypal:""},
   fichesbl:{stripe:"",paypal:""},
+  packfiches:{stripe:"",paypal:""},
   laser:{stripe:"",paypal:""}
 };
 document.querySelectorAll('.pay').forEach(function(d){var p=PAY[d.dataset.offer]||{},h='';
