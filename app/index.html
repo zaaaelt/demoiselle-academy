@@ -15,6 +15,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="book.css">
+<link rel="stylesheet" href="courses.css">
 <style>
 /* VOICE: tendre, élégant, pro ; IDEA: le livret Demoiselle devenu appli ; PICTURE: photo de zz + photos N&B des livrets ;
    COLOUR and TYPE: blanc, encre, rose Demoiselle, Bodoni Moda + Jost + Great Vibes ; LAYOUT: une colonne lisible, mobile d'abord */
@@ -38,15 +39,20 @@ body{font:16px/1.6 Jost,system-ui,sans-serif;background:#f7f3f2;color:var(--ink)
 .lesson [style*="writing-mode"]{writing-mode:horizontal-tb!important;transform:none!important}
 .lesson .steps li{padding-left:34px}.lesson .steps li::before{width:24px;height:24px;font-size:12px}
 .lesson .check li{padding-left:26px}.lesson .check li::before{width:14px;height:14px;top:5px}
-.lesson .form-line{height:26px}.lesson *{max-width:100%}
+.lesson .form-line{height:26px}
+.lesson .stepph{grid-template-columns:minmax(0,1fr) minmax(0,1.3fr)!important;gap:14px!important}.lesson .stepph img{width:100%!important;height:auto!important;max-height:240px}
+@media(max-width:640px){.lesson .stepph{grid-template-columns:1fr!important}}
+.lesson .quiz span,.lesson table{font-size:14.5px!important}.lesson .qa b{font-size:15px!important}.lesson *{max-width:100%}
 .app{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;box-shadow:0 0 40px rgba(0,0,0,.04)}
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .logo{font-family:'Bodoni Moda',serif;letter-spacing:.18em;text-transform:uppercase;font-size:15px;cursor:pointer;white-space:nowrap;text-decoration:none;color:var(--ink)}
 .logo i{font-family:'Great Vibes',cursive;font-style:normal;color:var(--rose);letter-spacing:0;text-transform:none;font-size:22px;margin-left:4px}
+.logo img{height:46px;width:auto;display:block}
+.llogo{width:min(300px,80%);height:auto;margin:0 0 22px -4px}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{font-size:13px;padding:7px 11px;border-radius:20px;color:var(--ink);text-decoration:none;cursor:pointer}
 .nav a.on{background:var(--pink)}
-@media(max-width:640px){.top{flex-direction:column;align-items:stretch;gap:6px;padding:10px 12px}.logo{text-align:center}.nav{justify-content:center}.nav a{padding:6px 9px;font-size:12.5px}}
+@media(max-width:640px){.top{flex-direction:column;align-items:stretch;gap:6px;padding:10px 12px}.logo{text-align:center}.logo img{margin:0 auto;height:40px}.nav{justify-content:center}.nav a{padding:6px 9px;font-size:12.5px}}
 .wrap{padding:22px 20px 60px}
 h1.t{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(28px,6vw,40px);line-height:1.1;margin:6px 0 10px}
 .kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:600}
@@ -214,7 +220,7 @@ async function mark(cid,it){
 }
 // ---------- views ----------
 function shell(tab,inner){
- return `<div class="app"><div class="top"><a class="logo" href="#/">Demoiselle<i>Academy</i></a>
+ return `<div class="app"><div class="top"><a class="logo" href="#/"><img src="img/logo.png" alt="Demoiselle Academy"></a>
  <nav class="nav"><a class="${tab=='f'?'on':''}" href="#/">${t('myCourses')}</a><a class="${tab=='b'?'on':''}" href="#/boutique">${t('shop')}</a><a class="${tab=='a'?'on':''}" href="#/attestations">${t('certs')}</a>${P?.is_admin?`<a class="${tab=='x'?'on':''}" href="#/admin">${t('admin')}</a>`:''}<a data-act="lang">${t('lang')}</a><a data-act="out">${t('out')}</a></nav></div>
  <div class="wrap">${inner}</div></div>`}
 function authView(){
@@ -230,6 +236,7 @@ function authView(){
   <button class="btn" data-act="login">${t('login')}</button>
   <p style="margin-top:14px"><button class="lnk" data-mode="forgot">${t('forgot')}</button></p><p>${t('noAcc')} <button class="lnk" data-mode="signup">${t('signup')}</button></p>`;
  return `<div class="login"><div class="l" role="img" aria-label="Demoiselle Academy"></div><div class="r">
+ <img class="llogo" src="img/logo.png" alt="Demoiselle Academy">
  <div class="kick">${t('space')}</div><h1 class="t">${t('welcome')}</h1><p class="muted" style="margin-bottom:14px">${t('loginIntro')}</p>${m}
  <form onsubmit="return false">${f}</form><p class="small" style="margin-top:18px"><button class="lnk" data-act="lang">${t('lang')}</button></p></div></div>`}
 async function home(){
@@ -250,7 +257,7 @@ async function course(cid){
  <div class="hero"><img src="${k.img}" alt=""><div class="ov"><div class="kick" style="color:#fff">${L=='fr'?'Formation':'Course'}</div><h2>${esc(cname(cid))}</h2></div></div>
  <div class="bar" style="margin-bottom:6px"><i style="width:${p}%"></i></div><small class="muted">${p} ${t('doneP')}</small>
  <div style="margin-top:16px">${chs.map(c=>{const d=c.lessons.filter((l,i)=>has(cid,`l-${c.n}-${i}`)).length;const ok=chDone(cid,c);
-  return `<div class="chap" data-go="#/c/${cid}/${c.n}"><div class="n">${c.n||'★'}</div><div class="i"><b>${esc(c.title)}</b><small>${c.lessons.length} ${c.lessons.length>1?t('lessons'):t('lesson')}${c.quiz.length?' + '+t('quiz').toLowerCase():''}</small></div>
+  return `<div class="chap" data-go="#/c/${cid}/${c.n}"><div class="n">${c.n||'★'}</div><div class="i"><b>${esc(c.title)}</b><small>${c.lessons.length?c.lessons.length+' '+(c.lessons.length>1?t('lessons'):t('lesson')):''}${c.quiz.length?(c.lessons.length?' + '+t('quiz').toLowerCase():t('quiz')+' · '+c.quiz.length+' questions'):''}</small></div>
   <div class="st ${ok?'done':''}">${ok?t('finished'):d?d+'/'+c.lessons.length:''}</div></div>`}).join('')}</div>
  ${p===100?`<div class="pager"><span></span><a class="btn" href="#/attestations">${t('getCert')}</a></div>`:''}`)}
 async function chapter(cid,n){
@@ -260,13 +267,13 @@ async function chapter(cid,n){
  <p style="margin-bottom:14px">${c.intro||''}</p>
  <div class="lessons">${c.lessons.map((l,i)=>`<a href="#/l/${cid}/${n}/${i}"><span>${i+1}. ${esc(l.t)}</span><span class="${has(cid,`l-${n}-${i}`)?'done':'muted'}">${has(cid,`l-${n}-${i}`)?'✓':'›'}</span></a>`).join('')}
  ${c.quiz.length?`<a href="#/q/${cid}/${n}"><span>${t('quiz')}</span><span class="${has(cid,'q-'+n)?'done':'muted'}">${has(cid,'q-'+n)?'✓':'›'}</span></a>`:''}</div>
- <div class="pager"><span></span><a class="btn" href="#/l/${cid}/${n}/0">${t('startChap')}</a></div>`)}
+ <div class="pager"><span></span><a class="btn" href="${c.lessons.length?`#/l/${cid}/${n}/0`:`#/q/${cid}/${n}`}">${c.lessons.length?t('startChap'):t('quiz')}</a></div>`)}
 function nextOf(cid,chs,n,i){const ci=chs.findIndex(x=>x.n==n),c=chs[ci];
  if(i+1<c.lessons.length)return `#/l/${cid}/${n}/${i+1}`;if(c.quiz.length)return `#/q/${cid}/${n}`;if(chs[ci+1])return `#/c/${cid}/${chs[ci+1].n}`;return '#/attestations'}
 async function lesson(cid,n,i){
  if(!guard(cid))return'';const chs=await chapters(cid);const c=chs.find(x=>x.n==n);const l=c&&c.lessons[i];if(!l){go('#/c/'+cid);return''}
  return shell('f',`<a class="crumb" href="#/c/${cid}/${n}">← ${t('chap')} ${n||''} · ${esc(c.title)}</a>
- <div class="kick" style="margin-bottom:12px">${t('lessonOf')(i+1,c.lessons.length)}</div><div class="lesson">${l.h}</div>
+ <div class="kick" style="margin-bottom:12px">${t('lessonOf')(i+1,c.lessons.length)}</div><div class="lesson c-${cid}">${l.h}</div>
  <div class="pager">${i>0?`<a class="btn ghost" href="#/l/${cid}/${n}/${i-1}">${t('prev')}</a>`:'<span></span>'}
  <button class="btn" data-act="done" data-cid="${cid}" data-it="l-${n}-${i}" data-next="${nextOf(cid,chs,n,i)}">${t('nextDone')}</button></div>`)}
 async function quiz(cid,n){
