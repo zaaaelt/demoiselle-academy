@@ -110,3 +110,13 @@
 .c-lash-lift-coreen .stepph .n{font-family:'Great Vibes',cursive;color:var(--rose);font-size:26pt;line-height:1;float:left;margin-right:3mm}
 .c-lash-lift-coreen .cert{border:1px solid var(--rose);outline:6px solid rgba(233,198,219,.6);outline-offset:4px;padding:14mm 12mm;text-align:center;background:rgba(255,255,255,.85)}
 .c-lash-lift-coreen .quiz span{font-size:10.4pt}
+.c-brow-lift .quiz{margin:0 0 3.2mm}
+.c-brow-lift .quiz b{display:block;font-weight:600;margin-bottom:.6mm}
+.c-brow-lift .quiz span{display:inline-block;width:49%;font-size:9.6pt}
+.c-brow-lift .qa{margin-bottom:3.5mm}
+.c-brow-lift .qa b{font-family:'Bodoni Moda',serif;font-weight:500;text-transform:uppercase;letter-spacing:.04em;font-size:10.5pt;display:block;margin-bottom:.6mm}
+.c-brow-lift .stepph{display:grid;grid-template-columns:62mm 1fr;gap:5mm;align-items:center;margin-bottom:4mm}
+.c-brow-lift .stepph img{width:62mm;height:41mm;object-fit:cover;filter:grayscale(100%)}
+.c-brow-lift .stepph .n{font-family:'Great Vibes',cursive;color:var(--rose);font-size:26pt;line-height:1;float:left;margin-right:3mm}
+.c-brow-lift .cert{border:1px solid var(--rose);outline:6px solid rgba(233,198,219,.6);outline-offset:4px;padding:14mm 12mm;text-align:center;background:rgba(255,255,255,.85)}
+.c-brow-lift .quiz span{font-size:10.4pt}
