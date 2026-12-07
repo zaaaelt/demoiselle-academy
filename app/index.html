@@ -4,6 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#ffffff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Demoiselle">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
 <title>Espace élève · Demoiselle Academy</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
@@ -92,6 +99,18 @@ input[type=text],input[type=email],input[type=password],select{width:100%;paddin
 table.adm{width:100%;border-collapse:collapse;font-size:14px}table.adm td,table.adm th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
 .box2{border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
 .load{padding:80px 20px;text-align:center;color:var(--muted)}
+.onb{position:fixed;inset:0;z-index:30;background:#fff;display:flex;flex-direction:column}
+.onb .skip{position:absolute;top:14px;right:16px;z-index:2;background:rgba(255,255,255,.85);border:0;border-radius:20px;padding:8px 14px;font:500 14px Jost,sans-serif;color:var(--ink);cursor:pointer}
+.onb .tr{flex:1;display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}.onb .tr::-webkit-scrollbar{display:none}
+.onb .sl{flex:0 0 100%;scroll-snap-align:center;display:flex;flex-direction:column}
+.onb .ph{flex:1 1 55%;min-height:200px;background:#f2f1ef center/cover;filter:grayscale(100%)}
+.onb .ph.col{filter:none}.onb .ph.ic{background-size:min(55%,260px) auto;background-repeat:no-repeat;background-color:#f6e6ee;filter:none}
+.onb .tx{flex:0 0 auto;padding:22px 24px 8px;max-width:560px;margin:0 auto;width:100%}
+.onb h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(26px,6vw,34px);line-height:1.1;margin:6px 0 10px}
+.onb p{color:var(--muted);margin:0 0 8px}
+.onb .ft{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 24px calc(18px + env(safe-area-inset-bottom));max-width:560px;margin:0 auto;width:100%}
+.dots{display:flex;gap:8px}.dots i{width:8px;height:8px;border-radius:50%;background:#e8d7df}.dots i.on{background:var(--rose);width:22px;border-radius:5px}
+.steps-ios{margin:8px 0 0 18px;padding:0;color:var(--ink)}.steps-ios li{margin-bottom:6px}
 @media print{.top,.noprint{display:none!important}.app{box-shadow:none}.cert{border:0}}
 </style>
 </head>
@@ -130,7 +149,7 @@ const T={fr:{
  certLocked:p=>`Ton attestation se débloque quand toutes les leçons et tous les quiz sont terminés (tu en es à ${p} %).`,
  certName:'Ton nom complet, tel qu’il apparaîtra sur l’attestation',getCert:'Obtenir mon attestation',print:'Imprimer / enregistrer en PDF',noCerts:'Termine une formation pour obtenir ton attestation.',
  shopIntro:'Kits de démarrage et produits professionnels choisis et testés par Demoiselle. La boutique ouvre très bientôt.',soonShop:'Bientôt',
- back:'← Mes formations',lang:'English',err:'Oups, une erreur est survenue. Réessaie dans un instant.'
+ back:'← Mes formations',lang:'English',install:'Installer l’app',installT:'Installe l’app sur ton téléphone',installP:'Retrouve Demoiselle Academy sur ton écran d’accueil, comme une vraie application.',installBtn:'Installer l’app',installed:'✓ L’app est installée sur cet appareil.',iosSteps:['Touche le bouton Partager <b>⬆︎</b> (en bas dans Safari, ou dans la barre d’adresse dans Chrome).','Choisis <b>« Sur l’écran d’accueil »</b>.','Touche <b>« Ajouter »</b> : c’est fait !'],otherSteps:'Ouvre le menu de ton navigateur (⋮) et choisis <b>« Installer l’application »</b> ou <b>« Ajouter à l’écran d’accueil »</b>.',skip:'Passer',next:'Suivant',go:'C’est parti',onb:[['Bienvenue dans ton espace élève','Toutes tes formations Demoiselle au même endroit, sur ton téléphone comme sur ton ordinateur.'],['Apprends à ton rythme','Chaque formation est découpée en petites leçons avec photos. Ta progression est enregistrée toute seule : tu reprends là où tu t’es arrêtée.'],['Quiz et attestation','Un petit quiz à la fin de chaque chapitre. Tout est réussi ? Ton Attestation de suivi de formation t’attend.']],noCourses:'Tes formations n’ont pas pu s’afficher. Ferme l’app et rouvre-la dans un instant.',err:'Oups, une erreur est survenue. Réessaie dans un instant.'
 },en:{
  space:'Student area',welcome:'Welcome to<br>Demoiselle Academy',loginIntro:'Log in to find your courses, your progress and your certificate.',
  email:'Email',pwd:'Password',first:'First name',login:'Log in',signup:'Create my account',noAcc:'No account yet?',haveAcc:'Already have an account?',forgot:'Forgot your password?',
@@ -148,12 +167,12 @@ const T={fr:{
  certLocked:p=>`Your certificate unlocks when every lesson and quiz is complete (you are at ${p}%).`,
  certName:'Your full name, as it will appear on the certificate',getCert:'Get my certificate',print:'Print / save as PDF',noCerts:'Finish a course to get your certificate.',
  shopIntro:'Starter kits and professional products chosen and tested by Demoiselle. The shop opens very soon.',soonShop:'Soon',
- back:'← My courses',lang:'Français',err:'Oops, something went wrong. Please try again in a moment.'
+ back:'← My courses',lang:'Français',install:'Install the app',installT:'Install the app on your phone',installP:'Keep Demoiselle Academy on your home screen, like a real app.',installBtn:'Install the app',installed:'✓ The app is installed on this device.',iosSteps:['Tap the Share button <b>⬆︎</b> (at the bottom in Safari, or in the address bar in Chrome).','Choose <b>“Add to Home Screen”</b>.','Tap <b>“Add”</b>: done!'],otherSteps:'Open your browser menu (⋮) and choose <b>“Install app”</b> or <b>“Add to Home screen”</b>.',skip:'Skip',next:'Next',go:'Let’s go',onb:[['Welcome to your student area','All your Demoiselle courses in one place, on your phone and your computer.'],['Learn at your own pace','Each course is split into short lessons with photos. Your progress saves itself: pick up where you left off.'],['Quizzes and certificate','A short quiz at the end of each chapter. Passed them all? Your certificate of completion is waiting.']],noCourses:'Your courses could not be displayed. Close the app and open it again in a moment.',err:'Oops, something went wrong. Please try again in a moment.'
 }};
 const SHOPI=[['Kit Découverte cils','Lash starter kit'],['Kit Pro cils classique','Pro classic lash kit'],['Kit Lash lift et teinture','Lash lift & tint kit'],['Kit Volume russe et Méga volume','Russian & mega volume kit'],['Kit entretien cliente','Client aftercare kit'],['Recharges cils et colle','Lash & adhesive refills']];
 let L=localStorage.getItem('da-lang')||((navigator.language||'fr').startsWith('fr')?'fr':'en');
 const t=k=>T[L][k];
-let U=null,P=null,COURSES=[],ENR=new Set(),PROG={},CH={},CERTS={},mode='login',flash=null,recovery=false;
+let LOADERR=false,deferredInstall=null,U=null,P=null,COURSES=[],ENR=new Set(),PROG={},CH={},CERTS={},mode='login',flash=null,recovery=false;
 const $=s=>document.querySelector(s);
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function toast(m){const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),4000)}
@@ -170,7 +189,7 @@ async function loadUser(){
   sb.from('enrollments').select('course_id').eq('user_id',U.id),
   sb.from('attestations').select('*').eq('user_id',U.id)]);
  P=p.data||{prenom:U.user_metadata?.prenom||''};
- COURSES=(c.data||[]).sort((x,y)=>CAT.findIndex(k=>k.id===x.id)-CAT.findIndex(k=>k.id===y.id));
+ LOADERR=!!c.error;if(c.error)console.error(c.error);COURSES=(c.data||[]).sort((x,y)=>CAT.findIndex(k=>k.id===x.id)-CAT.findIndex(k=>k.id===y.id));
  ENR=new Set((e.data||[]).map(r=>r.course_id));
  CERTS={};(a.data||[]).forEach(r=>CERTS[r.course_id]=r);
  if(P.langue&&!localStorage.getItem('da-lang')){L=P.langue;document.documentElement.lang=L}
@@ -223,7 +242,7 @@ async function home(){
   const link=k.pay?`${PAY}${k.pay}?prefilled_email=${encodeURIComponent(U.email)}&client_reference_id=${U.id}`:'#';
   return `<div class="cc lock"><div class="im" style="background-image:url(${k.img})"></div><div class="bd"><span class="tag" style="color:var(--muted)">🔒 ${t('locked')}</span><h3>${esc(cname(c.id))}</h3>
    <a class="btn sm" style="margin-top:auto" href="${link}" target="_blank" rel="noopener">${t('unlock')} · ${c.prix_cad?Math.round(c.prix_cad)+' $ CA':''}</a><small class="muted">${t('payNote')}</small></div></div>`}));
- return shell('f',`<div class="kick">${t('hello')} ${esc(P.prenom||'')}</div><h1 class="t">${t('myCourses')}</h1><div class="courses">${cards.join('')}</div>`)}
+ return shell('f',`<div class="kick">${t('hello')} ${esc(P.prenom||'')}</div><h1 class="t">${t('myCourses')}</h1>${!COURSES.length?`<p class="msg err">${t('noCourses')}</p>`:''}<div class="courses">${cards.join('')}</div>${isStandalone()?'':`<div class="box2" style="margin-top:24px"><b>${t('installT')}</b><p class="muted small" style="margin:4px 0 10px">${t('installP')}</p><a class="btn sm ghost" href="#/installer">${t('install')}</a></div>`}`)}
 function guard(cid){if(!(ENR.has(cid)||P.is_admin)){go('#/');return false}return true}
 async function course(cid){
  if(!guard(cid))return'';const chs=await chapters(cid);const p=pct(cid,chs);const k=CAT.find(x=>x.id===cid)||{};
@@ -279,6 +298,33 @@ async function certs(){
 function shop(){
  return shell('b',`<div class="kick">${t('shop')}</div><h1 class="t">${L=='fr'?'Ton matériel pro':'Your pro supplies'}</h1><p class="muted">${t('shopIntro')}</p>
  <div class="courses">${SHOPI.map((s,i)=>`<div class="cc"><div class="im" style="background-image:url(${['img/qualite.jpg','img/iso-pinces.jpg','img/macro.jpg','img/profil.jpg','img/consultation.jpg','img/mains.jpg'][i]})"></div><div class="bd"><span class="tag">${t('soonShop')}</span><h3>${esc(s[L=='fr'?0:1])}</h3></div></div>`).join('')}</div>`)}
+// ---------- install + onboarding ----------
+function isStandalone(){return matchMedia('(display-mode: standalone)').matches||navigator.standalone===true}
+function isIOS(){return /iphone|ipad|ipod/i.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)}
+function installBlock(){
+ if(isStandalone())return `<p class="msg ok">${t('installed')}</p>`;
+ if(deferredInstall)return `<button class="btn" data-act="install">${t('installBtn')}</button>`;
+ if(isIOS())return `<ol class="steps-ios">${t('iosSteps').map(x=>`<li>${x}</li>`).join('')}</ol>`;
+ return `<p>${t('otherSteps')}</p>`}
+function installView(){return shell('f',`<a class="crumb" href="#/">${t('back')}</a><div class="kick">${t('install')}</div><h1 class="t">${t('installT')}</h1>
+ <p class="muted">${t('installP')}</p><div style="display:flex;gap:18px;align-items:center;margin:18px 0"><img src="img/icon-192.png" alt="" width="84" height="84" style="border-radius:20px;box-shadow:0 6px 20px rgba(0,0,0,.08)"><div>${installBlock()}</div></div>`)}
+const ONB_IMG=['img/zz-tailleur.jpg','img/cover.jpg','img/consultation.jpg','img/icon-512.png'];
+function onbView(){const sl=[...t('onb'),[t('installT'),t('installP')]];
+ return `<div class="onb" role="dialog" aria-label="Demoiselle Academy"><button class="skip" data-act="onb-end">${t('skip')}</button>
+ <div class="tr" id="otr">${sl.map((x,i)=>`<section class="sl"><div class="ph ${i==0?'col':''} ${i==3?'ic':''}" style="background-image:url(${ONB_IMG[i]});${i==0?'background-position:center 25%':''}"></div>
+ <div class="tx"><div class="kick">${i+1} / ${sl.length}</div><h2>${x[0]}</h2><p>${x[1]}</p>${i==3?installBlock():''}</div></section>`).join('')}</div>
+ <div class="ft"><div class="dots">${sl.map((x,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div><button class="btn" id="onx" data-act="onb-next">${t('next')}</button></div></div>`}
+function onbIndex(){const tr=$('#otr');return tr?Math.round(tr.scrollLeft/tr.clientWidth):0}
+function onbSync(){const i=onbIndex(),n=document.querySelectorAll('.onb .sl').length;document.querySelectorAll('.dots i').forEach((d,k)=>d.className=k===i?'on':'');const b=$('#onx');if(b)b.textContent=i>=n-1?t('go'):t('next')}
+function showOnb(){if(localStorage.getItem('da-onb'))return;const d=document.createElement('div');d.id='onbw';d.innerHTML=onbView();document.body.appendChild(d);
+ $('#otr').addEventListener('scroll',()=>{clearTimeout(window._ot);window._ot=setTimeout(onbSync,60)});
+ addEventListener('keydown',onbKey)}
+function onbKey(e){if(!$('#otr'))return;if(e.key==='ArrowRight')onbGo(1);if(e.key==='ArrowLeft')onbGo(-1);if(e.key==='Escape')onbEnd()}
+function onbGo(d){const tr=$('#otr'),n=tr.children.length,i=onbIndex()+d;if(i>=n)return onbEnd();if(i<0)return;tr.children[i].scrollIntoView({behavior:'smooth',inline:'center',block:'nearest'})}
+function onbEnd(){localStorage.setItem('da-onb','1');$('#onbw')?.remove();removeEventListener('keydown',onbKey)}
+addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredInstall=e});
+addEventListener('appinstalled',()=>{deferredInstall=null;toast(t('installed'))});
+if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
 // ---------- admin ----------
 async function admin(){
  if(!P.is_admin){go('#/');return''}
@@ -314,11 +360,12 @@ async function render(){
   else if(h[0]==='l')o=await lesson(h[1],+h[2],+h[3]);
   else if(h[0]==='q')o=await quiz(h[1],+h[2]);
   else if(h[0]==='boutique')o=shop();
+  else if(h[0]==='installer')o=installView();
   else if(h[0]==='attestations')o=await certs();
   else if(h[0]==='admin')o=await admin();
   else o=await home();
  }catch(e){console.error(e);o=shell('f',`<p class="msg err">${t('err')}</p>`)}
- if(o){root.innerHTML=o;scrollTo(0,0)}
+ if(o){root.innerHTML=o;scrollTo(0,0);showOnb()}
 }
 document.addEventListener('click',async e=>{
  const m=e.target.closest('[data-mode]');if(m){mode=m.dataset.mode;flash=null;render();return}
@@ -329,6 +376,9 @@ document.addEventListener('click',async e=>{
  if(act==='out'){await sb.auth.signOut();U=null;P=null;mode='login';flash=null;render();return}
  if(act==='rerender')return render();
  if(act==='print')return window.print();
+ if(act==='onb-next')return onbGo(1);
+ if(act==='onb-end')return onbEnd();
+ if(act==='install'){if(deferredInstall){deferredInstall.prompt();const r=await deferredInstall.userChoice;deferredInstall=null;if(r.outcome==='accepted')onbEnd();render()}return}
  a.disabled=true;
  try{
  if(act==='login'){const {error}=await sb.auth.signInWithPassword({email:v('em'),password:$('#pw').value});
