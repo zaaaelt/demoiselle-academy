@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Espace élève · Demoiselle Academy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="book.css">
+<style>
+/* VOICE: tendre, élégant, pro ; IDEA: le livret Demoiselle devenu appli ; PICTURE: photo de zz + photos N&B des livrets ;
+   COLOUR and TYPE: blanc, encre, rose Demoiselle, Bodoni Moda + Jost + Great Vibes ; LAYOUT: une colonne lisible, mobile d'abord */
+html[lang=en] .box.tip::before{content:"Pro tip"}html[lang=en] .box.warn::before{content:"Warning"}html[lang=en] .box.key::before{content:"Remember"}
+body{font:16px/1.6 Jost,system-ui,sans-serif;background:#f7f3f2;color:var(--ink);counter-reset:none;margin:0}
+*{box-sizing:border-box;min-width:0}
+.lesson{font-size:16px}
+.lesson .tt{margin:0 0 18px}.lesson .tt .big{font-size:clamp(34px,8vw,56px)}.lesson .tt .sub{font-size:13px;letter-spacing:.4em}
+.lesson .h{font-size:18px;margin:22px 0 6px}.lesson .hl{font-size:16px;margin:18px 0 6px}
+.lesson p{margin-bottom:10px}.lesson ul,.lesson ol{margin:0 0 12px 20px}.lesson li{margin-bottom:4px}
+.lesson .grid2,.lesson .grid3,.lesson .side{gap:12px}
+@media(max-width:640px){.lesson .grid2,.lesson .grid3,.lesson .side{grid-template-columns:1fr!important}}
+.lesson .card{padding:12px 14px}.lesson .card b{font-size:15px}.lesson .card p{font-size:14.5px}
+.lesson .box{padding:12px 16px;margin:12px 0}.lesson .box::before{font-size:11px!important}
+.lesson table{font-size:14.5px;display:block;overflow-x:auto}.lesson th,.lesson td{padding:8px 10px}
+.lesson img{max-width:100%;height:auto!important;border-radius:6px}.lesson .ph{max-height:420px}
+.lesson svg{max-width:100%;height:auto}
+.lesson .figure{margin:0 0 18px}.lesson .figure img{width:100%;max-height:380px;object-fit:cover;filter:grayscale(100%)}
+.lesson .figure .tt .big{font-size:30px}
+.lesson [style*="margin-right:40mm"]{margin-right:0!important}
+.lesson [style*="writing-mode"]{writing-mode:horizontal-tb!important;transform:none!important}
+.lesson .steps li{padding-left:34px}.lesson .steps li::before{width:24px;height:24px;font-size:12px}
+.lesson .check li{padding-left:26px}.lesson .check li::before{width:14px;height:14px;top:5px}
+.lesson .form-line{height:26px}.lesson *{max-width:100%}
+.app{max-width:920px;margin:0 auto;min-height:100vh;background:#fff;box-shadow:0 0 40px rgba(0,0,0,.04)}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.logo{font-family:'Bodoni Moda',serif;letter-spacing:.18em;text-transform:uppercase;font-size:15px;cursor:pointer;white-space:nowrap;text-decoration:none;color:var(--ink)}
+.logo i{font-family:'Great Vibes',cursive;font-style:normal;color:var(--rose);letter-spacing:0;text-transform:none;font-size:22px;margin-left:4px}
+.nav{display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:13px;padding:7px 11px;border-radius:20px;color:var(--ink);text-decoration:none;cursor:pointer}
+.nav a.on{background:var(--pink)}
+@media(max-width:640px){.top{flex-direction:column;align-items:stretch;gap:6px;padding:10px 12px}.logo{text-align:center}.nav{justify-content:center}.nav a{padding:6px 9px;font-size:12.5px}}
+.wrap{padding:22px 20px 60px}
+h1.t{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(28px,6vw,40px);line-height:1.1;margin:6px 0 10px}
+.kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:600}
+.muted{color:var(--muted)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:0;border-radius:30px;padding:12px 22px;min-height:44px;font:600 14px Jost,sans-serif;letter-spacing:.06em;background:var(--rose);color:#fff;cursor:pointer;text-decoration:none}
+.btn.ghost{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.sm{padding:8px 14px;font-size:12.5px;min-height:38px}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--rose);outline-offset:2px}
+.courses{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:16px;margin-top:18px}
+.cc{border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff;display:flex;flex-direction:column}
+.cc .im{height:150px;background:#eee center/cover;filter:grayscale(100%)}
+.cc.lock .im{opacity:.6}
+.cc .bd{padding:14px 16px;display:flex;flex-direction:column;gap:8px;flex:1}
+.cc h3{font-family:'Bodoni Moda',serif;font-weight:400;font-size:19px;line-height:1.2;margin:0}
+.bar{height:6px;background:#f1e6eb;border-radius:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--rose)}
+.tag{font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--rose)}
+.chap{display:flex;gap:14px;align-items:center;padding:14px;border:1px solid var(--line);border-radius:12px;margin-bottom:10px;cursor:pointer;background:#fff}
+.chap .n{font-family:'Great Vibes',cursive;color:var(--rose);font-size:34px;width:40px;text-align:center;flex:none}
+.chap .i{flex:1}.chap b{font-family:'Bodoni Moda',serif;font-weight:500;font-size:17px;display:block}
+.chap small{color:var(--muted)}.chap .st{font-size:12px;font-weight:600;white-space:nowrap}
+.done{color:#3c8f5a}
+.hero{position:relative;border-radius:14px;overflow:hidden;margin-bottom:18px}
+.hero img{width:100%;height:240px;object-fit:cover;filter:grayscale(100%);display:block}
+.hero .ov{position:absolute;left:0;right:0;bottom:0;padding:18px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff}
+.hero .ov h2{font-family:'Bodoni Moda',serif;font-weight:400;font-size:28px;margin:0}
+.lessons a{display:flex;justify-content:space-between;gap:10px;padding:12px 4px;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none;cursor:pointer}
+.crumb{font-size:13px;color:var(--muted);margin-bottom:14px;cursor:pointer;display:inline-block}
+.crumb:hover{color:var(--rose)}
+.pager{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-top:28px;padding-top:18px;border-top:1px solid var(--line)}
+.q{border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:12px}
+.q b{display:block;margin-bottom:10px}
+.q label{display:flex;gap:10px;align-items:center;padding:9px 12px;border-radius:9px;cursor:pointer;margin-bottom:6px;background:#faf6f7}
+.q label.ok{background:#e4f3e8}.q label.ko{background:#fbe3e3}
+.login{min-height:100vh;display:grid;grid-template-columns:1fr 1fr}
+.login .l{background:#9a9a9c url(img/zz-tailleur.jpg) center 30%/cover}
+.login .r{display:flex;flex-direction:column;justify-content:center;padding:40px clamp(20px,6vw,70px);background:#f2f1ef url(img/torn-a.jpg) center/cover}
+@media(max-width:720px){.login{grid-template-columns:1fr}.login .l{height:340px;background-position:center 18%}}
+label.f{display:block;font-size:14px;margin-top:4px}
+input[type=text],input[type=email],input[type=password],select{width:100%;padding:13px 14px;border:1px solid var(--line);border-radius:10px;font:16px Jost,sans-serif;margin:6px 0 12px;background:#fff;color:var(--ink)}
+.lnk{color:var(--rose);cursor:pointer;text-decoration:underline;background:none;border:0;font:inherit;padding:0}
+.msg{padding:12px 14px;border-radius:10px;margin:10px 0;font-size:14.5px}
+.msg.err{background:#fbe3e3;color:#8c2a2a}.msg.ok{background:#e4f3e8;color:#245c37}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:#2f2a2b;color:#fff;padding:12px 18px;border-radius:12px;font-size:14px;max-width:90vw;z-index:20;box-shadow:0 8px 30px rgba(0,0,0,.2)}
+.cert{max-width:760px;margin:10px auto;aspect-ratio:1.414;background:#fff url(img/torn-a.jpg) center/cover;border:1px solid var(--line);padding:6% 8%;text-align:center;display:flex;flex-direction:column;justify-content:center;gap:10px}
+.cert .s{font-family:'Great Vibes',cursive;color:var(--rose);font-size:clamp(30px,6vw,50px)}
+.cert .b{font-family:'Bodoni Moda',serif;text-transform:uppercase;letter-spacing:.12em;font-size:clamp(14px,2.6vw,22px)}
+.cert .nm{font-family:'Bodoni Moda',serif;font-size:clamp(24px,5vw,40px);border-bottom:1px solid #b9aab0;display:inline-block;padding:0 20px 4px;margin:6px auto}
+.sec{font-family:'Bodoni Moda',serif;font-weight:400;font-size:22px;margin:26px 0 8px}
+table.adm{width:100%;border-collapse:collapse;font-size:14px}table.adm td,table.adm th{border-bottom:1px solid var(--line);padding:8px 6px;text-align:left;vertical-align:top}
+.box2{border:1px solid var(--line);border-radius:12px;padding:16px;margin:12px 0}
+.load{padding:80px 20px;text-align:center;color:var(--muted)}
+@media print{.top,.noprint{display:none!important}.app{box-shadow:none}.cert{border:0}}
+</style>
+</head>
+<body>
+<div id="root"><div class="load">Chargement…</div></div>
+<script src="supabase.js"></script>
+<script>
+{
+const SB_URL='https://htxsegvmznudgjpmcqqf.supabase.co';
+const SB_KEY='sb_publishable_dreBLsOfKkTfU1yTbmcqjg_OKgmfowO';
+const sb=supabase.createClient(SB_URL,SB_KEY);
+const PAY='https://buy.stripe.com/';
+const CAT=[
+ {id:'cils-classique',img:'img/cover.jpg',pay:'5kQ14n2rReHNg0k8sKfrW00',p:59},
+ {id:'lash-lift',img:'img/macro.jpg',pay:'cNi00jd6v0QX6pK10ifrW01',p:59},
+ {id:'volume-russe',img:'img/iso-pinces.jpg',pay:'7sYfZhgiHbvBdSc8sKfrW06',p:89},
+ {id:'lipo-rf',img:'img/mains.jpg',pay:'dRm28raYnfLReWg9wOfrW02',p:59},
+ {id:'butt-lift',img:'img/miroir.jpg',pay:'cNicN58Qf2Z54hCbEWfrW03',p:59},
+ {id:'pack-laser',img:'img/profil.jpg',pay:'4gM3cvaYn6bh3dydN4frW0f',p:149},
+ {id:'business',img:'img/qualite.jpg',pay:'8x2bJ1c2rgPVaG0eR8frW07',p:49}
+];
+const T={fr:{
+ space:'Espace élève',welcome:'Bienvenue chez<br>Demoiselle Academy',loginIntro:'Connecte-toi pour retrouver tes formations, ta progression et ton attestation.',
+ email:'Courriel',pwd:'Mot de passe',first:'Prénom',login:'Me connecter',signup:'Créer mon compte',noAcc:'Pas encore de compte ?',haveAcc:'Déjà un compte ?',forgot:'Mot de passe oublié ?',
+ sendLink:'Recevoir le lien',forgotIntro:'Écris ton courriel : tu vas recevoir un lien pour choisir un nouveau mot de passe.',linkSent:'C’est envoyé ! Regarde tes courriels (et les indésirables).',
+ newPwd:'Nouveau mot de passe',savePwd:'Enregistrer',pwdSaved:'Mot de passe enregistré.',checkMail:'Ton compte est créé ! Ouvre le courriel de confirmation que tu viens de recevoir, puis reviens te connecter.',
+ badLogin:'Courriel ou mot de passe incorrect.',pwdShort:'Le mot de passe doit faire au moins 8 caractères.',
+ hello:'Bonjour',myCourses:'Mes formations',shop:'Boutique',certs:'Attestations',out:'Sortir',admin:'Admin',
+ unlocked:'Accès débloqué',locked:'À débloquer',unlock:'Débloquer',start:'Commencer',cont:'Continuer',doneP:'% terminé',program:'Voir le programme',
+ lessons:'leçons',lesson:'leçon',quiz:'Quiz',chap:'Chapitre',finished:'✓ Terminé',startChap:'Commencer le chapitre',prev:'← Précédente',nextDone:'J’ai terminé · suivante →',
+ lessonOf:(i,n)=>`Leçon ${i} sur ${n}`,check:'Vérifier mes réponses',retry:'Réessayer',nextChap:'Chapitre suivant →',bravo:(a,b)=>`Bravo, ${a}/${b} ! Chapitre terminé.`,
+ tryAgain:(a,b)=>`${a}/${b}. Les bonnes réponses sont en vert : relis-les puis réessaie.`,
+ payNote:'Après ton paiement, ton accès s’ouvre ici sous 24 h, avec le même courriel.',
+ soon:'Contenu bientôt disponible dans l’app.',noContent:'Cette formation arrive bientôt dans l’app. Tu as déjà reçu ton PDF par courriel.',
+ certT:'Attestation de suivi de formation',certGiven:'est remise à',certFor:'pour avoir suivi la formation en ligne',certOn:'le',certBy:'Demoiselle Academy, ta formatrice',
+ certLocked:p=>`Ton attestation se débloque quand toutes les leçons et tous les quiz sont terminés (tu en es à ${p} %).`,
+ certName:'Ton nom complet, tel qu’il apparaîtra sur l’attestation',getCert:'Obtenir mon attestation',print:'Imprimer / enregistrer en PDF',noCerts:'Termine une formation pour obtenir ton attestation.',
+ shopIntro:'Kits de démarrage et produits professionnels choisis et testés par Demoiselle. La boutique ouvre très bientôt.',soonShop:'Bientôt',
+ back:'← Mes formations',lang:'English',err:'Oups, une erreur est survenue. Réessaie dans un instant.'
+},en:{
+ space:'Student area',welcome:'Welcome to<br>Demoiselle Academy',loginIntro:'Log in to find your courses, your progress and your certificate.',
+ email:'Email',pwd:'Password',first:'First name',login:'Log in',signup:'Create my account',noAcc:'No account yet?',haveAcc:'Already have an account?',forgot:'Forgot your password?',
+ sendLink:'Send me the link',forgotIntro:'Enter your email: you will get a link to choose a new password.',linkSent:'Sent! Check your inbox (and spam).',
+ newPwd:'New password',savePwd:'Save',pwdSaved:'Password saved.',checkMail:'Your account is created! Open the confirmation email you just received, then come back to log in.',
+ badLogin:'Wrong email or password.',pwdShort:'Your password must be at least 8 characters.',
+ hello:'Hello',myCourses:'My courses',shop:'Shop',certs:'Certificates',out:'Log out',admin:'Admin',
+ unlocked:'Unlocked',locked:'Locked',unlock:'Unlock',start:'Start',cont:'Continue',doneP:'% complete',program:'See the programme',
+ lessons:'lessons',lesson:'lesson',quiz:'Quiz',chap:'Chapter',finished:'✓ Done',startChap:'Start the chapter',prev:'← Previous',nextDone:'Done · next →',
+ lessonOf:(i,n)=>`Lesson ${i} of ${n}`,check:'Check my answers',retry:'Try again',nextChap:'Next chapter →',bravo:(a,b)=>`Well done, ${a}/${b}! Chapter complete.`,
+ tryAgain:(a,b)=>`${a}/${b}. The right answers are in green: read them again, then retry.`,
+ payNote:'After your payment, your access opens here within 24 h, with the same email.',
+ soon:'Content coming soon to the app.',noContent:'This course is coming to the app soon. You have already received your PDF by email.',
+ certT:'Certificate of course completion',certGiven:'is awarded to',certFor:'for completing the online course',certOn:'on',certBy:'Demoiselle Academy, your trainer',
+ certLocked:p=>`Your certificate unlocks when every lesson and quiz is complete (you are at ${p}%).`,
+ certName:'Your full name, as it will appear on the certificate',getCert:'Get my certificate',print:'Print / save as PDF',noCerts:'Finish a course to get your certificate.',
+ shopIntro:'Starter kits and professional products chosen and tested by Demoiselle. The shop opens very soon.',soonShop:'Soon',
+ back:'← My courses',lang:'Français',err:'Oops, something went wrong. Please try again in a moment.'
+}};
+const SHOPI=[['Kit Découverte cils','Lash starter kit'],['Kit Pro cils classique','Pro classic lash kit'],['Kit Lash lift et teinture','Lash lift & tint kit'],['Kit Volume russe et Méga volume','Russian & mega volume kit'],['Kit entretien cliente','Client aftercare kit'],['Recharges cils et colle','Lash & adhesive refills']];
+let L=localStorage.getItem('da-lang')||((navigator.language||'fr').startsWith('fr')?'fr':'en');
+const t=k=>T[L][k];
+let U=null,P=null,COURSES=[],ENR=new Set(),PROG={},CH={},CERTS={},mode='login',flash=null,recovery=false;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function toast(m){const d=document.createElement('div');d.className='toast';d.textContent=m;document.body.appendChild(d);setTimeout(()=>d.remove(),4000)}
+const go=h=>{location.hash=h};
+const cname=id=>{const c=COURSES.find(x=>x.id===id);return c?(L==='fr'?c.titre_fr:c.titre_en):id};
+function setLang(l){L=l;localStorage.setItem('da-lang',l);document.documentElement.lang=l;if(U)sb.from('profiles').update({langue:l}).eq('id',U.id).then(()=>{});CH={};render()}
+// ---------- data ----------
+async function loadUser(){
+ const {data:{session}}=await sb.auth.getSession();U=session?.user||null;
+ if(!U)return;
+ const [p,c,e,a]=await Promise.all([
+  sb.from('profiles').select('*').eq('id',U.id).maybeSingle(),
+  sb.from('courses').select('*').eq('actif',true),
+  sb.from('enrollments').select('course_id').eq('user_id',U.id),
+  sb.from('attestations').select('*').eq('user_id',U.id)]);
+ P=p.data||{prenom:U.user_metadata?.prenom||''};
+ COURSES=(c.data||[]).sort((x,y)=>CAT.findIndex(k=>k.id===x.id)-CAT.findIndex(k=>k.id===y.id));
+ ENR=new Set((e.data||[]).map(r=>r.course_id));
+ CERTS={};(a.data||[]).forEach(r=>CERTS[r.course_id]=r);
+ if(P.langue&&!localStorage.getItem('da-lang')){L=P.langue;document.documentElement.lang=L}
+ const pr=await sb.from('progress').select('course_id,item').eq('user_id',U.id);
+ PROG={};(pr.data||[]).forEach(r=>{(PROG[r.course_id]=PROG[r.course_id]||new Set()).add(r.item)});
+}
+async function chapters(cid){
+ const k=cid+L;if(CH[k])return CH[k];
+ let {data}=await sb.from('chapters').select('*').eq('course_id',cid).eq('lang',L).order('n');
+ if(!data||!data.length)({data}=await sb.from('chapters').select('*').eq('course_id',cid).eq('lang','fr').order('n'));
+ return CH[k]=data||[];
+}
+const items=chs=>chs.reduce((a,c)=>a+c.lessons.length+(c.quiz.length?1:0),0);
+const pct=(cid,chs)=>{const n=items(chs);return n?Math.min(100,Math.round(100*((PROG[cid]?.size)||0)/n)):0};
+const has=(cid,it)=>PROG[cid]?.has(it);
+const chDone=(cid,c)=>c.lessons.every((l,i)=>has(cid,`l-${c.n}-${i}`))&&(!c.quiz.length||has(cid,'q-'+c.n));
+async function mark(cid,it){
+ if(has(cid,it))return;
+ const {error}=await sb.from('progress').upsert({user_id:U.id,course_id:cid,item:it});
+ if(error){toast(t('err'));return}
+ (PROG[cid]=PROG[cid]||new Set()).add(it);
+}
+// ---------- views ----------
+function shell(tab,inner){
+ return `<div class="app"><div class="top"><a class="logo" href="#/">Demoiselle<i>Academy</i></a>
+ <nav class="nav"><a class="${tab=='f'?'on':''}" href="#/">${t('myCourses')}</a><a class="${tab=='b'?'on':''}" href="#/boutique">${t('shop')}</a><a class="${tab=='a'?'on':''}" href="#/attestations">${t('certs')}</a>${P?.is_admin?`<a class="${tab=='x'?'on':''}" href="#/admin">${t('admin')}</a>`:''}<a data-act="lang">${t('lang')}</a><a data-act="out">${t('out')}</a></nav></div>
+ <div class="wrap">${inner}</div></div>`}
+function authView(){
+ const m=flash?`<div class="msg ${flash[0]}">${esc(flash[1])}</div>`:'';
+ let f;
+ if(recovery)f=`<label class="f">${t('newPwd')}</label><input id="np" type="password" autocomplete="new-password"><button class="btn" data-act="setpwd">${t('savePwd')}</button>`;
+ else if(mode==='signup')f=`<label class="f">${t('first')}</label><input id="fn" type="text" autocomplete="given-name">
+  <label class="f">${t('email')}</label><input id="em" type="email" autocomplete="email"><label class="f">${t('pwd')}</label><input id="pw" type="password" autocomplete="new-password">
+  <button class="btn" data-act="signup">${t('signup')}</button><p style="margin-top:14px">${t('haveAcc')} <button class="lnk" data-mode="login">${t('login')}</button></p>`;
+ else if(mode==='forgot')f=`<p class="muted">${t('forgotIntro')}</p><label class="f">${t('email')}</label><input id="em" type="email" autocomplete="email">
+  <button class="btn" data-act="forgot">${t('sendLink')}</button><p style="margin-top:14px"><button class="lnk" data-mode="login">← ${t('login')}</button></p>`;
+ else f=`<label class="f">${t('email')}</label><input id="em" type="email" autocomplete="email"><label class="f">${t('pwd')}</label><input id="pw" type="password" autocomplete="current-password">
+  <button class="btn" data-act="login">${t('login')}</button>
+  <p style="margin-top:14px"><button class="lnk" data-mode="forgot">${t('forgot')}</button></p><p>${t('noAcc')} <button class="lnk" data-mode="signup">${t('signup')}</button></p>`;
+ return `<div class="login"><div class="l" role="img" aria-label="Demoiselle Academy"></div><div class="r">
+ <div class="kick">${t('space')}</div><h1 class="t">${t('welcome')}</h1><p class="muted" style="margin-bottom:14px">${t('loginIntro')}</p>${m}
+ <form onsubmit="return false">${f}</form><p class="small" style="margin-top:18px"><button class="lnk" data-act="lang">${t('lang')}</button></p></div></div>`}
+async function home(){
+ const cards=await Promise.all(COURSES.map(async c=>{
+  const k=CAT.find(x=>x.id===c.id)||{};const own=ENR.has(c.id)||P.is_admin;
+  if(own){const chs=await chapters(c.id);const p=pct(c.id,chs);
+   return `<div class="cc"><div class="im" style="background-image:url(${k.img})"></div><div class="bd"><span class="tag">${t('unlocked')}</span><h3>${esc(cname(c.id))}</h3>
+   ${chs.length?`<small class="muted">${chs.length} ${L=='fr'?'chapitres':'chapters'} · ${chs.reduce((a,x)=>a+x.lessons.length,0)} ${t('lessons')}</small><div class="bar"><i style="width:${p}%"></i></div><small>${p} ${t('doneP')}</small>
+   <a class="btn sm" style="margin-top:auto" href="#/c/${c.id}">${p?t('cont'):t('start')}</a>`:`<small class="muted">${t('noContent')}</small>`}</div></div>`}
+  const link=k.pay?`${PAY}${k.pay}?prefilled_email=${encodeURIComponent(U.email)}&client_reference_id=${U.id}`:'#';
+  return `<div class="cc lock"><div class="im" style="background-image:url(${k.img})"></div><div class="bd"><span class="tag" style="color:var(--muted)">🔒 ${t('locked')}</span><h3>${esc(cname(c.id))}</h3>
+   <a class="btn sm" style="margin-top:auto" href="${link}" target="_blank" rel="noopener">${t('unlock')} · ${c.prix_cad?Math.round(c.prix_cad)+' $ CA':''}</a><small class="muted">${t('payNote')}</small></div></div>`}));
+ return shell('f',`<div class="kick">${t('hello')} ${esc(P.prenom||'')}</div><h1 class="t">${t('myCourses')}</h1><div class="courses">${cards.join('')}</div>`)}
+function guard(cid){if(!(ENR.has(cid)||P.is_admin)){go('#/');return false}return true}
+async function course(cid){
+ if(!guard(cid))return'';const chs=await chapters(cid);const p=pct(cid,chs);const k=CAT.find(x=>x.id===cid)||{};
+ return shell('f',`<a class="crumb" href="#/">${t('back')}</a>
+ <div class="hero"><img src="${k.img}" alt=""><div class="ov"><div class="kick" style="color:#fff">${L=='fr'?'Formation':'Course'}</div><h2>${esc(cname(cid))}</h2></div></div>
+ <div class="bar" style="margin-bottom:6px"><i style="width:${p}%"></i></div><small class="muted">${p} ${t('doneP')}</small>
+ <div style="margin-top:16px">${chs.map(c=>{const d=c.lessons.filter((l,i)=>has(cid,`l-${c.n}-${i}`)).length;const ok=chDone(cid,c);
+  return `<div class="chap" data-go="#/c/${cid}/${c.n}"><div class="n">${c.n||'★'}</div><div class="i"><b>${esc(c.title)}</b><small>${c.lessons.length} ${c.lessons.length>1?t('lessons'):t('lesson')}${c.quiz.length?' + '+t('quiz').toLowerCase():''}</small></div>
+  <div class="st ${ok?'done':''}">${ok?t('finished'):d?d+'/'+c.lessons.length:''}</div></div>`}).join('')}</div>
+ ${p===100?`<div class="pager"><span></span><a class="btn" href="#/attestations">${t('getCert')}</a></div>`:''}`)}
+async function chapter(cid,n){
+ if(!guard(cid))return'';const chs=await chapters(cid);const c=chs.find(x=>x.n==n);if(!c){go('#/c/'+cid);return''}
+ return shell('f',`<a class="crumb" href="#/c/${cid}">← ${esc(cname(cid))}</a>
+ <div class="hero"><img src="${esc(c.img)}" alt=""><div class="ov"><div class="kick" style="color:#fff">${t('chap')} ${c.n||''}</div><h2>${esc(c.title)}</h2></div></div>
+ <p style="margin-bottom:14px">${c.intro||''}</p>
+ <div class="lessons">${c.lessons.map((l,i)=>`<a href="#/l/${cid}/${n}/${i}"><span>${i+1}. ${esc(l.t)}</span><span class="${has(cid,`l-${n}-${i}`)?'done':'muted'}">${has(cid,`l-${n}-${i}`)?'✓':'›'}</span></a>`).join('')}
+ ${c.quiz.length?`<a href="#/q/${cid}/${n}"><span>${t('quiz')}</span><span class="${has(cid,'q-'+n)?'done':'muted'}">${has(cid,'q-'+n)?'✓':'›'}</span></a>`:''}</div>
+ <div class="pager"><span></span><a class="btn" href="#/l/${cid}/${n}/0">${t('startChap')}</a></div>`)}
+function nextOf(cid,chs,n,i){const ci=chs.findIndex(x=>x.n==n),c=chs[ci];
+ if(i+1<c.lessons.length)return `#/l/${cid}/${n}/${i+1}`;if(c.quiz.length)return `#/q/${cid}/${n}`;if(chs[ci+1])return `#/c/${cid}/${chs[ci+1].n}`;return '#/attestations'}
+async function lesson(cid,n,i){
+ if(!guard(cid))return'';const chs=await chapters(cid);const c=chs.find(x=>x.n==n);const l=c&&c.lessons[i];if(!l){go('#/c/'+cid);return''}
+ return shell('f',`<a class="crumb" href="#/c/${cid}/${n}">← ${t('chap')} ${n||''} · ${esc(c.title)}</a>
+ <div class="kick" style="margin-bottom:12px">${t('lessonOf')(i+1,c.lessons.length)}</div><div class="lesson">${l.h}</div>
+ <div class="pager">${i>0?`<a class="btn ghost" href="#/l/${cid}/${n}/${i-1}">${t('prev')}</a>`:'<span></span>'}
+ <button class="btn" data-act="done" data-cid="${cid}" data-it="l-${n}-${i}" data-next="${nextOf(cid,chs,n,i)}">${t('nextDone')}</button></div>`)}
+async function quiz(cid,n){
+ if(!guard(cid))return'';const chs=await chapters(cid);const c=chs.find(x=>x.n==n);if(!c||!c.quiz.length){go('#/c/'+cid);return''}
+ return shell('f',`<a class="crumb" href="#/c/${cid}/${n}">← ${t('chap')} ${n} · ${esc(c.title)}</a>
+ <div class="kick">${t('quiz')}</div><h1 class="t">${esc(c.title)}</h1>
+ <form id="qf" onsubmit="return false">${c.quiz.map((q,k)=>`<div class="q"><b>${k+1}. ${esc(q.q)}</b>${q.o.map((o,j)=>`<label><input type="radio" name="q${k}" value="${j}"> ${esc(o)}</label>`).join('')}</div>`).join('')}</form>
+ <div id="qr"></div><div class="pager"><span></span><button class="btn" id="qb" data-act="quiz" data-cid="${cid}" data-n="${n}">${t('check')}</button></div>`)}
+async function checkQuiz(cid,n){
+ const chs=await chapters(cid);const ci=chs.findIndex(x=>x.n==n),c=chs[ci];let ok=0;
+ c.quiz.forEach((q,k)=>{const v=document.querySelector(`input[name=q${k}]:checked`);document.querySelectorAll(`input[name=q${k}]`).forEach(r=>{r.parentNode.className=(+r.value===q.a)?'ok':(r.checked?'ko':'')});if(v&&+v.value===q.a)ok++});
+ const pass=ok===c.quiz.length;if(pass)await mark(cid,'q-'+n);
+ const nx=chs[ci+1]?`#/c/${cid}/${chs[ci+1].n}`:'#/attestations';
+ $('#qr').innerHTML=pass?`<p class="msg ok"><b>${t('bravo')(ok,c.quiz.length)}</b></p>`:`<p class="msg err"><b>${t('tryAgain')(ok,c.quiz.length)}</b></p>`;
+ $('#qb').outerHTML=pass?`<a class="btn" href="${nx}">${t('nextChap')}</a>`:`<button class="btn" data-act="rerender">${t('retry')}</button>`;
+}
+function certCard(cid,nom,date){
+ const d=new Date(date).toLocaleDateString(L=='fr'?'fr-CA':'en-CA',{day:'numeric',month:'long',year:'numeric'});
+ return `<div class="cert"><div class="s">Demoiselle Academy</div><div class="b">${t('certT')}</div><div class="muted">${t('certGiven')}</div><div class="nm">${esc(nom)}</div>
+ <div>${t('certFor')}<br><b>${esc(cname(cid))}</b></div><div class="muted small">${t('certOn')} ${d} · ${t('certBy')}</div></div>`}
+async function certs(){
+ const own=COURSES.filter(c=>ENR.has(c.id)||P.is_admin);let out='';
+ for(const c of own){const chs=await chapters(c.id);if(!chs.length)continue;const p=pct(c.id,chs);
+  out+=`<div class="sec">${esc(cname(c.id))}</div>`;
+  if(CERTS[c.id])out+=certCard(c.id,CERTS[c.id].nom,CERTS[c.id].issued_at)+`<div class="pager noprint"><span></span><button class="btn" data-act="print">${t('print')}</button></div>`;
+  else if(p===100)out+=`<div class="box2 noprint"><label class="f">${t('certName')}</label><input type="text" id="nm-${c.id}" value="${esc(P.prenom||'')}"><button class="btn" data-act="cert" data-cid="${c.id}">${t('getCert')}</button></div>`;
+  else out+=`<p class="muted">${t('certLocked')(p)}</p>`;}
+ return shell('a',`<div class="kick">${t('certs')}</div><h1 class="t">${t('certT')}</h1>${out||`<p class="muted">${t('noCerts')}</p>`}`)}
+function shop(){
+ return shell('b',`<div class="kick">${t('shop')}</div><h1 class="t">${L=='fr'?'Ton matériel pro':'Your pro supplies'}</h1><p class="muted">${t('shopIntro')}</p>
+ <div class="courses">${SHOPI.map((s,i)=>`<div class="cc"><div class="im" style="background-image:url(${['img/qualite.jpg','img/iso-pinces.jpg','img/macro.jpg','img/profil.jpg','img/consultation.jpg','img/mains.jpg'][i]})"></div><div class="bd"><span class="tag">${t('soonShop')}</span><h3>${esc(s[L=='fr'?0:1])}</h3></div></div>`).join('')}</div>`)}
+// ---------- admin ----------
+async function admin(){
+ if(!P.is_admin){go('#/');return''}
+ const [pr,en]=await Promise.all([sb.from('profiles').select('id,prenom,email,created_at').order('created_at',{ascending:false}),sb.from('enrollments').select('user_id,course_id')]);
+ const by={};(en.data||[]).forEach(r=>(by[r.user_id]=by[r.user_id]||[]).push(r.course_id));
+ const opts=COURSES.map(c=>`<option value="${c.id}">${esc(c.titre_fr)}</option>`).join('');
+ return shell('x',`<div class="kick">Admin</div><h1 class="t">Mon espace formatrice</h1>
+ <div class="sec">Donner un accès</div><div class="box2"><p class="muted small">L’élève doit d’abord créer son compte avec le même courriel que son paiement.</p>
+ <label class="f">Courriel de l’élève</label><input type="email" id="ga-em"><label class="f">Formation</label><select id="ga-c">${opts}</select>
+ <button class="btn" data-act="grant">Donner l’accès</button></div>
+ <div class="sec">Mes élèves (${(pr.data||[]).length})</div>
+ <div style="overflow-x:auto"><table class="adm"><tr><th>Prénom</th><th>Courriel</th><th>Formations</th></tr>${(pr.data||[]).map(p=>`<tr><td>${esc(p.prenom)}</td><td>${esc(p.email)}</td><td>${(by[p.id]||[]).map(c=>esc(cname(c))).join('<br>')||'<span class="muted">aucune</span>'}</td></tr>`).join('')}</table></div>
+ <div class="sec">Importer une formation</div><div class="box2"><p class="muted small">Choisis le fichier .json que Claude t’a préparé. Ça remplace le contenu de cette formation (FR et EN).</p>
+ <input type="file" id="imp" accept=".json,application/json"><div id="impr"></div></div>`)}
+async function importFile(f){
+ const out=$('#impr');out.innerHTML='<p class="muted">Import en cours…</p>';
+ try{const d=JSON.parse(await f.text());const rows=[];
+  for(const lang of ['fr','en'])(d[lang]||[]).forEach(c=>rows.push({course_id:d.course_id,lang,n:c.n,title:c.title,intro:c.intro,img:c.img,lessons:c.lessons,quiz:c.quiz}));
+  if(!rows.length)throw new Error('fichier vide');
+  const del=await sb.from('chapters').delete().eq('course_id',d.course_id);if(del.error)throw del.error;
+  const {error}=await sb.from('chapters').insert(rows);if(error)throw error;
+  CH={};out.innerHTML=`<p class="msg ok">✅ ${rows.length} chapitres importés pour « ${esc(cname(d.course_id))} ».</p>`;
+ }catch(e){out.innerHTML=`<p class="msg err">Erreur : ${esc(e.message||e)}</p>`}}
+// ---------- router ----------
+async function render(){
+ document.documentElement.lang=L;
+ const root=$('#root');
+ if(!U||recovery){root.innerHTML=authView();return}
+ const h=location.hash.replace(/^#\/?/,'').split('/');let o;
+ try{
+  if(h[0]==='c'&&h[2]!==undefined)o=await chapter(h[1],+h[2]);
+  else if(h[0]==='c')o=await course(h[1]);
+  else if(h[0]==='l')o=await lesson(h[1],+h[2],+h[3]);
+  else if(h[0]==='q')o=await quiz(h[1],+h[2]);
+  else if(h[0]==='boutique')o=shop();
+  else if(h[0]==='attestations')o=await certs();
+  else if(h[0]==='admin')o=await admin();
+  else o=await home();
+ }catch(e){console.error(e);o=shell('f',`<p class="msg err">${t('err')}</p>`)}
+ if(o){root.innerHTML=o;scrollTo(0,0)}
+}
+document.addEventListener('click',async e=>{
+ const m=e.target.closest('[data-mode]');if(m){mode=m.dataset.mode;flash=null;render();return}
+ const g=e.target.closest('[data-go]');if(g){go(g.dataset.go);return}
+ const a=e.target.closest('[data-act]');if(!a)return;const act=a.dataset.act;
+ const v=id=>($('#'+id)?.value||'').trim();
+ if(act==='lang')return setLang(L==='fr'?'en':'fr');
+ if(act==='out'){await sb.auth.signOut();U=null;P=null;mode='login';flash=null;render();return}
+ if(act==='rerender')return render();
+ if(act==='print')return window.print();
+ a.disabled=true;
+ try{
+ if(act==='login'){const {error}=await sb.auth.signInWithPassword({email:v('em'),password:$('#pw').value});
+  if(error){flash=['err',/confirm/i.test(error.message)?t('checkMail'):t('badLogin')];render();return}
+  await loadUser();flash=null;render();}
+ else if(act==='signup'){if($('#pw').value.length<8){flash=['err',t('pwdShort')];render();return}
+  const {data,error}=await sb.auth.signUp({email:v('em'),password:$('#pw').value,options:{data:{prenom:v('fn'),langue:L},emailRedirectTo:location.origin+location.pathname}});
+  if(error){flash=['err',error.message];render();return}
+  if(data.session){await loadUser();flash=null;render()}else{mode='login';flash=['ok',t('checkMail')];render()}}
+ else if(act==='forgot'){const {error}=await sb.auth.resetPasswordForEmail(v('em'),{redirectTo:location.origin+location.pathname});
+  flash=error?['err',error.message]:['ok',t('linkSent')];render();}
+ else if(act==='setpwd'){if($('#np').value.length<8){flash=['err',t('pwdShort')];render();return}
+  const {error}=await sb.auth.updateUser({password:$('#np').value});
+  if(error){flash=['err',error.message];render();return}recovery=false;await loadUser();toast(t('pwdSaved'));go('#/');render();}
+ else if(act==='done'){await mark(a.dataset.cid,a.dataset.it);go(a.dataset.next);}
+ else if(act==='quiz'){await checkQuiz(a.dataset.cid,+a.dataset.n);}
+ else if(act==='cert'){const cid=a.dataset.cid;const nom=v('nm-'+cid);if(!nom)return;
+  const {data,error}=await sb.rpc('issue_attestation',{p_course:cid,p_nom:nom});
+  if(error){toast(t('err'));return}CERTS[cid]={nom,issued_at:data};render();}
+ else if(act==='grant'){const {data,error}=await sb.rpc('grant_access',{p_email:v('ga-em'),p_course:$('#ga-c').value});
+  toast(error?('Erreur : '+error.message):data==='ok'?'✅ Accès donné':'Aucun compte avec ce courriel. Demande à l’élève de créer son compte d’abord.');if(!error&&data==='ok')render();}
+ }finally{a.disabled=false}
+});
+document.addEventListener('change',e=>{if(e.target.id==='imp'&&e.target.files[0])importFile(e.target.files[0])});
+addEventListener('hashchange',()=>{if(!/access_token|error=/.test(location.hash))render()});
+sb.auth.onAuthStateChange((ev,s)=>{if(ev==='PASSWORD_RECOVERY'){recovery=true;U=s?.user||null;render()}});
+(async()=>{
+ if(/access_token|type=recovery/.test(location.hash))await new Promise(r=>setTimeout(r,400));
+ await loadUser();if(/access_token|error=/.test(location.hash))history.replaceState(null,'',location.pathname);
+ render();
+})();
+}
+</script>
+</body>
+</html>
