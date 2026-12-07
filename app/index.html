@@ -47,10 +47,12 @@ body{font:16px/1.6 Jost,system-ui,sans-serif;background:#f7f3f2;color:var(--ink)
 .top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 18px;background:rgba(255,255,255,.95);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
 .logo{font-family:'Bodoni Moda',serif;letter-spacing:.18em;text-transform:uppercase;font-size:15px;cursor:pointer;white-space:nowrap;text-decoration:none;color:var(--ink)}
 .logo i{font-family:'Great Vibes',cursive;font-style:normal;color:var(--rose);letter-spacing:0;text-transform:none;font-size:22px;margin-left:4px}
+.logo img{height:46px;width:auto;display:block}
+.llogo{width:min(300px,80%);height:auto;margin:0 0 22px -4px}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{font-size:13px;padding:7px 11px;border-radius:20px;color:var(--ink);text-decoration:none;cursor:pointer}
 .nav a.on{background:var(--pink)}
-@media(max-width:640px){.top{flex-direction:column;align-items:stretch;gap:6px;padding:10px 12px}.logo{text-align:center}.nav{justify-content:center}.nav a{padding:6px 9px;font-size:12.5px}}
+@media(max-width:640px){.top{flex-direction:column;align-items:stretch;gap:6px;padding:10px 12px}.logo{text-align:center}.logo img{margin:0 auto;height:40px}.nav{justify-content:center}.nav a{padding:6px 9px;font-size:12.5px}}
 .wrap{padding:22px 20px 60px}
 h1.t{font-family:'Bodoni Moda',serif;font-weight:400;font-size:clamp(28px,6vw,40px);line-height:1.1;margin:6px 0 10px}
 .kick{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:var(--rose);font-weight:600}
@@ -218,7 +220,7 @@ async function mark(cid,it){
 }
 // ---------- views ----------
 function shell(tab,inner){
- return `<div class="app"><div class="top"><a class="logo" href="#/">Demoiselle<i>Academy</i></a>
+ return `<div class="app"><div class="top"><a class="logo" href="#/"><img src="img/logo.png" alt="Demoiselle Academy"></a>
  <nav class="nav"><a class="${tab=='f'?'on':''}" href="#/">${t('myCourses')}</a><a class="${tab=='b'?'on':''}" href="#/boutique">${t('shop')}</a><a class="${tab=='a'?'on':''}" href="#/attestations">${t('certs')}</a>${P?.is_admin?`<a class="${tab=='x'?'on':''}" href="#/admin">${t('admin')}</a>`:''}<a data-act="lang">${t('lang')}</a><a data-act="out">${t('out')}</a></nav></div>
  <div class="wrap">${inner}</div></div>`}
 function authView(){
@@ -234,6 +236,7 @@ function authView(){
   <button class="btn" data-act="login">${t('login')}</button>
   <p style="margin-top:14px"><button class="lnk" data-mode="forgot">${t('forgot')}</button></p><p>${t('noAcc')} <button class="lnk" data-mode="signup">${t('signup')}</button></p>`;
  return `<div class="login"><div class="l" role="img" aria-label="Demoiselle Academy"></div><div class="r">
+ <img class="llogo" src="img/logo.png" alt="Demoiselle Academy">
  <div class="kick">${t('space')}</div><h1 class="t">${t('welcome')}</h1><p class="muted" style="margin-bottom:14px">${t('loginIntro')}</p>${m}
  <form onsubmit="return false">${f}</form><p class="small" style="margin-top:18px"><button class="lnk" data-act="lang">${t('lang')}</button></p></div></div>`}
 async function home(){
