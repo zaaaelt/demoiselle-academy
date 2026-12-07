@@ -132,6 +132,9 @@ const PAY='https://buy.stripe.com/';
 const CAT=[
  {id:'cils-classique',img:'img/cover.jpg',pay:'5kQ14n2rReHNg0k8sKfrW00',p:59},
  {id:'lash-lift',img:'img/macro.jpg',pay:'cNi00jd6v0QX6pK10ifrW01',p:59},
+ {id:'lash-lift-coreen',img:'img/lash-lift/resultat2.jpg',pay:'',p:69},
+ {id:'brow-lift',img:'img/contre.jpg',pay:'',p:59},
+ {id:'biologie-anatomie',img:'img/profil.jpg',pay:'',p:49},
  {id:'volume-russe',img:'img/iso-pinces.jpg',pay:'7sYfZhgiHbvBdSc8sKfrW06',p:89},
  {id:'lipo-rf',img:'img/mains.jpg',pay:'dRm28raYnfLReWg9wOfrW02',p:59},
  {id:'butt-lift',img:'img/miroir.jpg',pay:'cNicN58Qf2Z54hCbEWfrW03',p:59},
@@ -248,7 +251,7 @@ async function home(){
    <a class="btn sm" style="margin-top:auto" href="#/c/${c.id}">${p?t('cont'):t('start')}</a>`:`<small class="muted">${t('noContent')}</small>`}</div></div>`}
   const link=k.pay?`${PAY}${k.pay}?prefilled_email=${encodeURIComponent(U.email)}&client_reference_id=${U.id}`:'#';
   return `<div class="cc lock"><div class="im" style="background-image:url(${k.img})"></div><div class="bd"><span class="tag" style="color:var(--muted)">🔒 ${t('locked')}</span><h3>${esc(cname(c.id))}</h3>
-   <a class="btn sm" style="margin-top:auto" href="${link}" target="_blank" rel="noopener">${t('unlock')} · ${c.prix_cad?Math.round(c.prix_cad)+' $ CA':''}</a><small class="muted">${t('payNote')}</small></div></div>`}));
+   ${k.pay?`<a class="btn sm" style="margin-top:auto" href="${link}" target="_blank" rel="noopener">${t('unlock')} · ${c.prix_cad?Math.round(c.prix_cad)+' $ CA':''}</a><small class="muted">${t('payNote')}</small>`:`<span class="btn sm ghost" style="margin-top:auto;cursor:default">${t('soonShop')}</span>`}</div></div>`}));
  return shell('f',`<div class="kick">${t('hello')} ${esc(P.prenom||'')}</div><h1 class="t">${t('myCourses')}</h1>${!COURSES.length?`<p class="msg err">${t('noCourses')}</p>`:''}<div class="courses">${cards.join('')}</div>${isStandalone()?'':`<div class="box2" style="margin-top:24px"><b>${t('installT')}</b><p class="muted small" style="margin:4px 0 10px">${t('installP')}</p><a class="btn sm ghost" href="#/installer">${t('install')}</a></div>`}`)}
 function guard(cid){if(!(ENR.has(cid)||P.is_admin)){go('#/');return false}return true}
 async function course(cid){
