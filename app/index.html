@@ -139,7 +139,7 @@ const CAT=[
  {id:'lipo-rf',img:'img/mains.jpg',pay:'dRm28raYnfLReWg9wOfrW02',p:59},
  {id:'butt-lift',img:'img/miroir.jpg',pay:'cNicN58Qf2Z54hCbEWfrW03',p:59},
  {id:'pack-laser',img:'img/profil.jpg',pay:'4gM3cvaYn6bh3dydN4frW0f',p:149},
- {id:'business',img:'img/qualite.jpg',pay:'8x2bJ1c2rgPVaG0eR8frW07',p:49}
+ {id:'business',img:'img/portrait.jpg',pos:'center 6%',pay:'8x2bJ1c2rgPVaG0eR8frW07',p:49}
 ];
 const T={fr:{
  space:'Espace élève',welcome:'Bienvenue chez<br>Demoiselle Academy',loginIntro:'Connecte-toi pour retrouver tes formations, ta progression et ton attestation.',
@@ -246,11 +246,11 @@ async function home(){
  const cards=await Promise.all(COURSES.map(async c=>{
   const k=CAT.find(x=>x.id===c.id)||{};const own=ENR.has(c.id)||P.is_admin;
   if(own){const chs=await chapters(c.id);const p=pct(c.id,chs);
-   return `<div class="cc"><div class="im" style="background-image:url(${k.img})"></div><div class="bd"><span class="tag">${t('unlocked')}</span><h3>${esc(cname(c.id))}</h3>
+   return `<div class="cc"><div class="im" style="background-image:url(${k.img});background-position:${k.pos||'center'}"></div><div class="bd"><span class="tag">${t('unlocked')}</span><h3>${esc(cname(c.id))}</h3>
    ${chs.length?`<small class="muted">${chs.length} ${L=='fr'?'chapitres':'chapters'} · ${chs.reduce((a,x)=>a+x.lessons.length,0)} ${t('lessons')}</small><div class="bar"><i style="width:${p}%"></i></div><small>${p} ${t('doneP')}</small>
    <a class="btn sm" style="margin-top:auto" href="#/c/${c.id}">${p?t('cont'):t('start')}</a>`:`<small class="muted">${t('noContent')}</small>`}</div></div>`}
   const link=k.pay?`${PAY}${k.pay}?prefilled_email=${encodeURIComponent(U.email)}&client_reference_id=${U.id}`:'#';
-  return `<div class="cc lock"><div class="im" style="background-image:url(${k.img})"></div><div class="bd"><span class="tag" style="color:var(--muted)">🔒 ${t('locked')}</span><h3>${esc(cname(c.id))}</h3>
+  return `<div class="cc lock"><div class="im" style="background-image:url(${k.img});background-position:${k.pos||'center'}"></div><div class="bd"><span class="tag" style="color:var(--muted)">🔒 ${t('locked')}</span><h3>${esc(cname(c.id))}</h3>
    ${k.pay?`<a class="btn sm" style="margin-top:auto" href="${link}" target="_blank" rel="noopener">${t('unlock')} · ${c.prix_cad?Math.round(c.prix_cad)+' $ CA':''}</a><small class="muted">${t('payNote')}</small>`:`<span class="btn sm ghost" style="margin-top:auto;cursor:default">${t('soonShop')}</span>`}</div></div>`}));
  return shell('f',`<div class="kick">${t('hello')} ${esc(P.prenom||'')}</div><h1 class="t">${t('myCourses')}</h1>${!COURSES.length?`<p class="msg err">${t('noCourses')}</p>`:''}<div class="courses">${cards.join('')}</div>${isStandalone()?'':`<div class="box2" style="margin-top:24px"><b>${t('installT')}</b><p class="muted small" style="margin:4px 0 10px">${t('installP')}</p><a class="btn sm ghost" href="#/installer">${t('install')}</a></div>`}`)}
 function guard(cid){if(!(ENR.has(cid)||P.is_admin)){go('#/');return false}return true}
