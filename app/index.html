@@ -321,7 +321,7 @@ function installView(){return shell('f',`<a class="crumb" href="#/">${t('back')}
 const ONB_IMG=['img/zz-tailleur.jpg','img/cover.jpg','img/consultation.jpg','img/icon-512.png'];
 function onbView(){const sl=[...t('onb'),[t('installT'),t('installP')]];
  return `<div class="onb" role="dialog" aria-label="Demoiselle Academy"><button class="skip" data-act="onb-end">${t('skip')}</button>
- <div class="tr" id="otr">${sl.map((x,i)=>`<section class="sl"><div class="ph ${i==0?'col':''} ${i==3?'ic':''}" style="background-image:url(${ONB_IMG[i]});${i==0?'background-position:center 25%':''}"></div>
+ <div class="tr" id="otr">${sl.map((x,i)=>`<section class="sl"><div class="ph ${i==0?'col':''} ${i==3?'ic':''}" style="background-image:url(${ONB_IMG[i]});${i==0?'background-position:center 10%':''}"></div>
  <div class="tx"><div class="kick">${i+1} / ${sl.length}</div><h2>${x[0]}</h2><p>${x[1]}</p>${i==3?installBlock():''}</div></section>`).join('')}</div>
  <div class="ft"><div class="dots">${sl.map((x,i)=>`<i class="${i?'':'on'}"></i>`).join('')}</div><button class="btn" id="onx" data-act="onb-next">${t('next')}</button></div></div>`}
 function onbIndex(){const tr=$('#otr');return tr?Math.round(tr.scrollLeft/tr.clientWidth):0}
