@@ -441,6 +441,42 @@ td:last-child{font-weight:600;color:var(--rose)}
 footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:center;letter-spacing:.08em}
 @media(min-width:641px){footer{padding-bottom:16px}}
 
+
+/* aperçu du PDF (3 pages) */
+.apercu-pdf{margin-top:34px;text-align:center}
+.apercu-pdf h3{font-size:clamp(22px,4.6vw,30px)}
+.apercu-pdf .lead{margin-top:6px}
+.ap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.ap-grid a{display:block;text-decoration:none;position:relative;background:#fff;border:1px solid var(--line);padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.08);transition:transform .2s}
+.ap-grid a:hover{transform:translateY(-4px)}
+.ap-grid img{display:block;width:100%;height:auto}
+.ap-grid a::before{content:attr(data-tag);position:absolute;top:16px;left:16px;background:var(--rose);color:#fff;font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:4px 8px}
+.ap-grid span{display:block;font-size:13px;color:var(--muted);padding:10px 4px 2px;letter-spacing:.04em}
+.apercu-pdf .small{font-size:12.5px;color:var(--muted);margin-top:12px}
+@media(max-width:640px){.ap-grid{grid-template-columns:repeat(3,74%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;text-align:left}.ap-grid a{scroll-snap-align:center}}
+/* avis d'élèves */
+.eleves{margin-top:30px;text-align:center}
+.eleves h3{font-size:24px;margin-bottom:14px}
+.eleves .reviews{text-align:left}
+.ask-rev{font-size:15px;color:var(--muted);margin-top:22px;text-align:center}
+.ask-rev a{color:var(--rose);font-weight:600}
+/* inscription guide gratuit */
+.optin{display:grid;gap:12px;max-width:460px;margin:0 auto;text-align:left}
+.optin label{font-size:13px;letter-spacing:.06em;color:#ddd5d8}
+.optin input[type=email],.optin input[type=text]{display:block;width:100%;margin-top:4px;padding:13px 14px;font:16px Jost,system-ui,sans-serif;border:1px solid #6f6668;background:#fff;color:var(--ink)}
+.optin .ok{display:flex;gap:10px;align-items:flex-start;font-size:13px;letter-spacing:0;line-height:1.5}
+.optin .ok input{margin-top:4px;width:18px;height:18px;flex-shrink:0;accent-color:var(--rose)}
+.optin .ok a{color:#fff}
+.optin .hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.optin .btn{width:100%;justify-self:stretch;font-family:Jost,system-ui,sans-serif}
+[hidden]{display:none!important}
+.optin .err{color:var(--pink);font-size:13px;margin:0}
+.lead-magnet .thanks{display:grid;gap:14px}
+.lead-magnet .thanks .ty{font-family:'Bodoni Moda',serif;font-size:22px;color:#fff}
+.groupe-t{font-size:clamp(22px,4.6vw,30px);text-align:center;margin:10px 0 18px}
+.groupe-t + .lead{margin:-8px auto 22px}
+.grid + .groupe-t{margin-top:46px}
+
 /* mobile : barre d'achat fixe + bouton WhatsApp */
 .sticky{display:none}
 .wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:500;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.18);display:flex;align-items:center;gap:8px;font-size:15px}
@@ -547,8 +583,20 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         <p class="upsell">Want me to review your sets? <a href="#pricing">Mentored course, $229</a></p>
       </div>
     </div>
+    <div class="apercu-pdf" id="preview">
+      <h3>Flip through 3 pages of the course</h3>
+      <p class="lead">Real pages from the PDF, exactly as you'll get them: tap to see them full size.</p>
+      <div class="ap-grid">
+        <a href="../apercu-cils-en-1.webp" target="_blank" rel="noopener" data-tag="Page 3"><img src="../apercu-cils-en-1.webp" width="760" height="1076" loading="lazy" alt="Page 3 of the lash extension course: contents of the 10 chapters"><span>Contents: 10 chapters</span></a>
+        <a href="../apercu-cils-en-2.webp" target="_blank" rel="noopener" data-tag="Page 28"><img src="../apercu-cils-en-2.webp" width="760" height="1076" loading="lazy" alt="Page 28 of the lash extension course: lash mapping reference points and doll, squirrel and cat eye styles"><span>Lash mapping, with lengths</span></a>
+        <a href="../apercu-cils-en-3.webp" target="_blank" rel="noopener" data-tag="Page 34"><img src="../apercu-cils-en-3.webp" width="760" height="1076" loading="lazy" alt="Page 34 of the lash extension course: good and poor isolation, in photos"><span>Isolation, in photos</span></a>
+      </div>
+      <p class="small">From the classic lash extension course: pages 3, 28 and 34 of 53.</p>
+      <div class="cta-row"><a class="btn rose" href="https://buy.stripe.com/5kQ14n2rReHNg0k8sKfrW00" target="_blank" rel="noopener">Buy the course · $59</a><small>PDF by email the same day</small></div>
+    </div>
   </div>
 </section>
+
 
 <section id="why" class="sec plain">
   <div class="wrap">
@@ -604,6 +652,16 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
       <div class="review"><span class="st" aria-label="5 stars out of 5">★★★★★</span><q>Great customer service!!! … I will recommend.</q><small>Fresha client · Fresha · June 21, 2024</small></div>
       <div class="review"><span class="st" aria-label="5 stars out of 5">★★★★★</span><q lang="fr">Le salon est beau et propre et j'ai adoré ma pose de cils classique ! Zahira est vraiment minutieuse et adorable.</q><small>Kendra K. · Google (in French: “loved my classic lash set, very meticulous”)</small></div>
     </div>
+    <!--
+      STUDENT_REVIEWS: real student reviews only (never made up). When you get one (form /en/review/ or WhatsApp),
+      copy the template below into <div class="reviews">, then remove the word hidden from <div class="eleves" hidden>.
+      <div class="review"><span class="st" aria-label="5 stars out of 5">★★★★★</span><q>REVIEW TEXT</q><small>First name L. · City · Lash extension course</small></div>
+    -->
+    <div class="eleves" id="student-reviews" hidden>
+      <h3>From my students</h3>
+      <div class="reviews"></div>
+    </div>
+    <p class="ask-rev">Took one of my courses? <a href="review/">Leave your review here</a>, it helps future students.</p>
     <div class="cta-row"><a class="btn" href="../#avis">More reviews (in French)</a></div>
   </div>
 </section>
@@ -715,6 +773,28 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   </div>
 </section>
 
+<section id="guide" class="sec plain">
+  <div class="wrap"><div class="lead-magnet">
+    <div class="script">Not ready yet?</div>
+    <h2>Start for free</h2>
+    <p>Get my mini-guide “7 mistakes that make lash extensions fall out” (11-page PDF), then 3 emails with tips to get started. Free.</p>
+    <!-- BREVO: the Brevo form address goes in the BREVO_EN variable, at the bottom of the page. -->
+    <form class="optin" id="optin" novalidate>
+      <label>Your first name<input type="text" name="prenom" autocomplete="given-name" maxlength="60"></label>
+      <label>Your email<input type="email" name="email" required autocomplete="email" maxlength="120"></label>
+      <label class="ok"><input type="checkbox" name="accord" required><span>I agree to receive the guide and emails from Demoiselle Academy (tips and course news). I can unsubscribe in one click at any time. <a href="privacy/">Privacy</a></span></label>
+      <div class="hp" aria-hidden="true"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off"></div>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn" type="submit">Get the free guide</button>
+    </form>
+    <div class="thanks" id="optin-ok" hidden>
+      <p class="ty">Thank you! Your guide is ready.</p>
+      <a class="btn" href="../guide-7-mistakes-lash-extensions-EN.pdf" download target="_blank" rel="noopener">Download the guide (PDF)</a>
+      <p class="mailnote">I'm also sending you the link by email. Check your Promotions or Spam folder.</p>
+    </div>
+  </div></div>
+</section>
+
 <section class="faq sec plain" id="faq">
   <div class="wrap">
     <div class="tt"><span class="num">4</span><h2>Questions</h2><div class="sub">online lash course</div></div>
@@ -755,6 +835,23 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   WhatsApp
 </a>
 <script>
+/* Free guide: email sign-up with consent (Brevo).
+   BREVO_EN = the Brevo form “action” address (it ends with /serve/...). Empty = the guide downloads without sending anything to Brevo. */
+var BREVO_EN={url:'',email:'EMAIL',prenom:'PRENOM'};
+(function(){var f=document.getElementById('optin');if(!f)return;var C=BREVO_EN,err=f.querySelector('.err');
+f.addEventListener('submit',function(e){e.preventDefault();
+ var em=f.email.value.trim();
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Please enter a valid email address.';err.hidden=false;f.email.focus();return}
+ if(!f.accord.checked){err.textContent='Please tick the box to get the guide by email.';err.hidden=false;return}
+ err.hidden=true;
+ var done=function(){f.hidden=true;var ok=document.getElementById('optin-ok');ok.hidden=false;if(!C.url)ok.querySelector('.mailnote').hidden=true;ok.querySelector('a').focus()};
+ if(f.email_address_check.value){done();return}
+ if(!C.url){done();return}
+ var d=new FormData();d.append(C.email,em);if(f.prenom.value.trim())d.append(C.prenom,f.prenom.value.trim());d.append('OPT_IN','1');d.append('email_address_check','');d.append('locale','en');
+ f.querySelector('button').disabled=true;
+ fetch(C.url,{method:'POST',mode:'no-cors',body:d}).then(done,done);
+});})();
+
 (function(){var end=new Date('2026-12-15T23:59:59-05:00').getTime(),el=document.getElementById('cd');
 function t(){var d=end-Date.now();if(d<=0){el.textContent='· Ended';return}
 var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);

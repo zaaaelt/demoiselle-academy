@@ -198,6 +198,7 @@ nav a{font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decorati
 .tt .sub{font-size:13px;letter-spacing:.5em;text-transform:lowercase;margin-top:10px}
 .lead{max-width:640px;margin:14px auto 0;text-align:center;color:var(--muted)}
 .cta-row{text-align:center;margin-top:30px}
+#revbody tr.on td{background:var(--pink-soft);font-weight:600}
 .cta-row small{display:block;color:var(--muted);font-size:12px;margin-top:10px;letter-spacing:.06em}
 
 /* hero : couverture de livret */
@@ -400,6 +401,43 @@ td:last-child{font-weight:600;color:var(--rose)}
 footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:center;letter-spacing:.08em}
 @media(min-width:641px){footer{padding-bottom:16px}}
 
+
+/* aperçu du PDF (3 pages) */
+.apercu-pdf{margin-top:34px;text-align:center}
+.apercu-pdf h3{font-size:clamp(22px,4.6vw,30px)}
+.apercu-pdf .lead{margin-top:6px}
+.ap-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.ap-grid a{display:block;text-decoration:none;position:relative;background:#fff;border:1px solid var(--line);padding:8px;box-shadow:0 6px 18px rgba(0,0,0,.08);transition:transform .2s}
+.ap-grid a:hover{transform:translateY(-4px)}
+.ap-grid img{display:block;width:100%;height:auto}
+.ap-grid a::before{content:attr(data-tag);position:absolute;top:16px;left:16px;background:var(--rose);color:#fff;font-size:10px;letter-spacing:.18em;text-transform:uppercase;padding:4px 8px}
+.ap-grid span{display:block;font-size:13px;color:var(--muted);padding:10px 4px 2px;letter-spacing:.04em}
+.apercu-pdf .small{font-size:12.5px;color:var(--muted);margin-top:12px}
+@media(max-width:640px){.ap-grid{grid-template-columns:repeat(3,74%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:8px;text-align:left}.ap-grid a{scroll-snap-align:center}}
+/* avis d'élèves */
+.eleves{margin-top:30px;text-align:center}
+.eleves h3{font-size:24px;margin-bottom:14px}
+.eleves .reviews{text-align:left}
+.ask-rev{font-size:15px;color:var(--muted);margin-top:22px;text-align:center}
+.ask-rev a{color:var(--rose);font-weight:600}
+/* inscription guide gratuit */
+.optin{display:grid;gap:12px;max-width:460px;margin:0 auto;text-align:left}
+.optin label{font-size:13px;letter-spacing:.06em;color:#ddd5d8}
+.optin input[type=email],.optin input[type=text]{display:block;width:100%;margin-top:4px;padding:13px 14px;font:16px Jost,system-ui,sans-serif;border:1px solid #6f6668;background:#fff;color:var(--ink)}
+.optin .ok{display:flex;gap:10px;align-items:flex-start;font-size:13px;letter-spacing:0;line-height:1.5}
+.optin .ok input{margin-top:4px;width:18px;height:18px;flex-shrink:0;accent-color:var(--rose)}
+.optin .ok a{color:#fff}
+.optin .hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.optin .btn{width:100%;justify-self:stretch;font-family:Jost,system-ui,sans-serif}
+[hidden]{display:none!important}
+.grid.g4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.optin .err{color:var(--pink);font-size:13px;margin:0}
+.lead-magnet .thanks{display:grid;gap:14px}
+.lead-magnet .thanks .ty{font-family:'Bodoni Moda',serif;font-size:22px;color:#fff}
+.groupe-t{font-size:clamp(22px,4.6vw,30px);text-align:center;margin:10px 0 18px}
+.groupe-t + .lead{margin:-8px auto 22px}
+.grid + .groupe-t{margin-top:46px}
+
 /* mobile : barre d'achat fixe + bouton WhatsApp */
 .sticky{display:none}
 .wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;text-decoration:none;font-weight:500;padding:13px 18px;border-radius:999px;box-shadow:0 8px 24px rgba(0,0,0,.18);display:flex;align-items:center;gap:8px;font-size:15px}
@@ -474,25 +512,9 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   </div>
 </div>
 
-<section id="formations" class="sec">
-  <div class="wrap">
-    <div class="tt"><span class="num">1</span><h2>Formations beauté en ligne</h2><div class="sub">pour qui ?</div>
-      <p class="lead">Pour les débutantes, les filles en reconversion, et les esthéticiennes qui veulent ajouter un soin à leur carte.</p></div>
-    <div class="formations">
-      <div class="f"><div class="n">i</div><h3><a href="#cils" style="text-decoration:none">Extension de cils classique</a></h3><p>53 pages avec photos : matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose, fiche cliente, tableau de revenus. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
-      <div class="f"><div class="n">ii</div><h3>Lash lift &amp; teinture</h3><p>46 pages avec photos : boucliers, produits, temps de pose, teinture, après-soin, fiche cliente, quiz, tableau de revenus. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
-      <div class="f"><div class="n">iii</div><h3>Lipocavitation &amp; RF</h3><p>43 pages avec schémas : cavitation et radiofréquence, cellulite, contre-indications, séance pas à pas, réglages par zone, réactions, résultats selon les études, quiz, fiche de consentement. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
-      <div class="f"><div class="n">iv</div><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
-    </div>
-    <p class="option"><b>Nouveau : Volume russe &amp; techniques avancées</b> (FR + EN, 37 pages), pour les lash techs qui savent déjà poser en classique : toutes les techniques d'éventails, mega volume, wet look, wispy, anime, fox eye. <a href="#volume">Voir la formation</a></p>
-    <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#laser">Voir le pack</a></p>
-  </div>
-</section>
-
-
 <section id="cils" class="sec b">
   <div class="wrap">
-    <div class="tt"><span class="num">★</span><h2 class="mid">Formation extension de cils en ligne : le programme</h2><div class="sub">la plus demandée</div>
+    <div class="tt"><span class="num">★</span><h2 class="mid">Formation extension de cils en ligne : le programme</h2><div class="sub">la formation vedette</div>
       <p class="lead">Tout ce qu'il faut pour réussir ta première pose classique (1 extension sur 1 cil naturel), sans te tromper de matériel ni abîmer les cils de ta cliente. 53 pages, une photo pour chaque étape.</p></div>
     <div class="prog">
       <ol class="chap">
@@ -527,8 +549,36 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         </div>
       </div>
     </div>
+    <div class="apercu-pdf" id="apercu">
+      <h3>Feuillette 3 pages de la formation</h3>
+      <p class="lead">De vraies pages du PDF, telles que tu les recevras : clique pour les voir en grand.</p>
+      <div class="ap-grid">
+        <a href="apercu-cils-fr-1.webp" target="_blank" rel="noopener" data-tag="Page 3"><img src="apercu-cils-fr-1.webp" width="760" height="1076" loading="lazy" alt="Page 3 de la formation extension de cils : le sommaire des 10 chapitres"><span>Le sommaire : 10 chapitres</span></a>
+        <a href="apercu-cils-fr-2.webp" target="_blank" rel="noopener" data-tag="Page 28"><img src="apercu-cils-fr-2.webp" width="760" height="1076" loading="lazy" alt="Page 28 de la formation extension de cils : points de repère du lash mapping et styles poupée, écureuil, œil de chat"><span>Le lash mapping, avec les longueurs</span></a>
+        <a href="apercu-cils-fr-3.webp" target="_blank" rel="noopener" data-tag="Page 34"><img src="apercu-cils-fr-3.webp" width="760" height="1076" loading="lazy" alt="Page 34 de la formation extension de cils : bonne et mauvaise isolation, en photos"><span>L'isolation, en photos</span></a>
+      </div>
+      <p class="small">Extrait de la formation extension de cils classique : pages 3, 28 et 34 sur 53.</p>
+      <div class="cta-row"><a class="btn rose" href="https://buy.stripe.com/5kQ14n2rReHNg0k8sKfrW00" target="_blank" rel="noopener">Acheter la formation · 59 $</a><small>PDF reçu par e-mail dans la journée</small></div>
+    </div>
   </div>
 </section>
+
+<section id="formations" class="sec">
+  <div class="wrap">
+    <div class="tt"><span class="num">1</span><h2>Formations beauté en ligne</h2><div class="sub">pour qui ?</div>
+      <p class="lead">Pour les débutantes, les filles en reconversion, et les esthéticiennes qui veulent ajouter un soin à leur carte.</p></div>
+    <div class="formations">
+      <div class="f"><div class="n">i</div><h3><a href="#cils" style="text-decoration:none">Extension de cils classique</a></h3><p>53 pages avec photos : matériel, colle, isolation, mapping, pose pas à pas, remplissage, dépose, fiche cliente, tableau de revenus. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
+      <div class="f"><div class="n">ii</div><h3>Lash lift &amp; teinture</h3><p>46 pages avec photos : boucliers, produits, temps de pose, teinture, après-soin, fiche cliente, quiz, tableau de revenus. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
+      <div class="f"><div class="n">iii</div><h3>Lipocavitation &amp; RF</h3><p>43 pages avec schémas : cavitation et radiofréquence, cellulite, contre-indications, séance pas à pas, réglages par zone, réactions, résultats selon les études, quiz, fiche de consentement. Aussi en anglais.</p><span class="dispo">Disponible · FR + EN</span></div>
+      <div class="f"><div class="n">iv</div><h3>Butt lift &amp; madérothérapie</h3><p>Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, gestes, protocoles, contre-indications.</p></div>
+    </div>
+    <p class="option"><b>Nouveau : Volume russe &amp; techniques avancées</b> (FR + EN, 37 pages), pour les lash techs qui savent déjà poser en classique : toutes les techniques d'éventails, mega volume, wet look, wispy, anime, fox eye. <a href="#volume">Voir la formation</a></p>
+    <p class="option"><b>Nouveau : Pack Laser avancé</b> (IPL, laser, carbon peel), pour celles qui ont déjà des notions en laser. <a href="#laser">Voir le pack</a></p>
+  </div>
+</section>
+
+
 
 <section id="revenus" class="sec">
   <div class="wrap">
@@ -536,17 +586,18 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
       <p class="lead">Choisis un métier et regarde ce que peut rapporter ton agenda. Les mêmes chiffres que dans la page « Tes revenus » de chaque formation.</p></div>
     <div class="rev">
       <div class="tabs" role="tablist" id="revtabs"></div>
-      <div class="hl"><div class="big" id="revbig">13 000 $<small>/ mois</small></div><p id="revhl">avec 5 clientes par jour en extension de cils, à 130 $ la pose</p></div>
+      <div class="hl"><div class="big" id="revbig">5 200 $<small>/ mois</small></div><p id="revhl">avec 2 clientes par jour en extension de cils, à 130 $ la pose</p></div>
       <table aria-live="polite">
         <thead><tr><th id="revunit">Clientes / jour</th><th>Par jour</th><th>Par semaine</th><th>Par mois</th></tr></thead>
         <tbody id="revbody">
           <tr><td><b>1</b></td><td>130 $</td><td>650 $</td><td>2 600 $</td></tr>
+          <tr class="on"><td><b>2</b></td><td>260 $</td><td>1 300 $</td><td>5 200 $</td></tr>
           <tr><td><b>5</b></td><td>650 $</td><td>3 250 $</td><td>13 000 $</td></tr>
           <tr><td><b>10</b></td><td>1 300 $</td><td>6 500 $</td><td>26 000 $</td></tr>
         </tbody>
       </table>
       <div class="meta">
-        <div class="box"><span class="lbl">Est-ce réaliste ?</span><p id="revnote">Une pose complète dure environ 2 heures : seule, tu peux en faire 3 à 4 par jour. 5 clientes par jour, c'est possible en mélangeant poses et remplissages. 10 clientes par jour, c'est un salon avec 2 ou 3 techniciennes. Le vrai plus : une cliente revient pour un remplissage toutes les 2 à 3 semaines.</p></div>
+        <div class="box"><span class="lbl">Est-ce réaliste ?</span><p id="revnote">2 clientes par jour, c'est un rythme réaliste quand tu débutes, même à temps partiel. Une pose complète dure environ 2 heures : seule, tu peux en faire 3 à 4 par jour. 5 clientes par jour, c'est possible en mélangeant poses et remplissages. 10 clientes par jour, c'est un salon avec 2 ou 3 techniciennes. Le vrai plus : une cliente revient pour un remplissage toutes les 2 à 3 semaines.</p></div>
         <div class="box warn"><span class="lbl">Important</span><p>Ce sont des <strong>estimations</strong> de chiffre d'affaires <strong>brut</strong>, pas une promesse de revenus : avant tes produits, ton loyer, tes taxes et tes impôts. Prix moyens observés à Montréal, en $ CA, 5 jours par semaine et 4 semaines par mois. Au début, ton agenda se remplit petit à petit.</p></div>
       </div>
       <div class="cta-row"><a class="btn rose" href="#offres" id="revcta">Je commence avec cette formation</a><small>Une seule pose de cils rembourse ta formation</small></div>
@@ -640,6 +691,16 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Un excellent service à la clientèle…</q><small>Cliente Fresha · Fresha · 25 févr. 2025</small></div>
       <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>Très professionnelle et attentionnée.</q><small>Cliente Fresha · Fresha</small></div>
     </div></details>
+    <!--
+      AVIS_ELEVES : avis de vraies élèves seulement (jamais inventés). Quand tu en reçois un (formulaire /avis/ ou WhatsApp),
+      copie le modèle ci-dessous dans <div class="reviews">, puis enlève le mot hidden de <div class="eleves" hidden>.
+      <div class="review"><span class="st" aria-label="5 étoiles sur 5">★★★★★</span><q>TEXTE DE L'AVIS</q><small>Prénom N. · Ville · Formation extension de cils</small></div>
+    -->
+    <div class="eleves" id="avis-eleves" hidden>
+      <h3>Avis de mes élèves</h3>
+      <div class="reviews"></div>
+    </div>
+    <p class="ask-rev">Tu as suivi une de mes formations ? <a href="avis/">Laisse ton avis ici</a>, il aidera les prochaines élèves.</p>
     <div class="cta-row"><a class="btn" href="#offres">Apprendre avec moi</a></div>
   </div>
 </section>
@@ -781,74 +842,52 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   <div class="wrap"><div class="lead-magnet">
     <div class="script">Pas encore prête ?</div>
     <h2>Commence gratuitement</h2>
-    <p>Télécharge tout de suite mon mini-guide « Les 7 erreurs qui font tomber les extensions de cils ». Gratuit, sans inscription.</p>
-    <a class="btn" href="guide-7-erreurs-extensions-cils.pdf" download target="_blank" rel="noopener">Télécharger le guide gratuit (PDF)</a>
+    <p>Reçois mon mini-guide « Les 7 erreurs qui font tomber les extensions de cils » (PDF de 11 pages), puis 3 e-mails de conseils pour bien démarrer. Gratuit.</p>
+    <!-- BREVO : l'adresse du formulaire Brevo se met dans la variable BREVO_FR, en bas de la page. -->
+    <form class="optin" id="optin" novalidate>
+      <label>Ton prénom<input type="text" name="prenom" autocomplete="given-name" maxlength="60"></label>
+      <label>Ton e-mail<input type="email" name="email" required autocomplete="email" maxlength="120"></label>
+      <label class="ok"><input type="checkbox" name="accord" required><span>J'accepte de recevoir le guide et les e-mails de Demoiselle Academy (conseils et nouvelles des formations). Je peux me désinscrire en un clic, à tout moment. <a href="confidentialite/">Confidentialité</a></span></label>
+      <div class="hp" aria-hidden="true"><input type="text" name="email_address_check" tabindex="-1" autocomplete="off"></div>
+      <p class="err" role="alert" hidden></p>
+      <button class="btn" type="submit">Recevoir le guide gratuit</button>
+    </form>
+    <div class="thanks" id="optin-ok" hidden>
+      <p class="ty">Merci ! Ton guide est prêt.</p>
+      <a class="btn" href="guide-7-erreurs-extensions-cils.pdf" download target="_blank" rel="noopener">Télécharger le guide (PDF)</a>
+      <p class="mailnote">Je t'envoie aussi le lien par e-mail. Pense à regarder dans tes promotions ou tes spams.</p>
+    </div>
     <p style="font-size:14px">Une question après ta lecture ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20J%27ai%20lu%20le%20guide%20gratuit%20%C2%AB%20Les%207%20erreurs%20%C2%BB." target="_blank" rel="noopener" style="color:#fff">Écris-moi sur WhatsApp</a></p>
   </div></div>
 </section>
 
+
+<section class="faq sec plain" id="faq">
+  <div class="wrap">
+    <div class="tt"><span class="num">5</span><h2>Questions</h2><div class="sub">formation cils en ligne</div></div>
+    <details><summary>Combien coûte une formation extension de cils en ligne ?</summary><p>Ici, 59 $ CA pour la formation extension de cils classique en PDF (environ 43 $ US), ou 229 $ CA avec 1 h de visio et la correction de tes poses. Les formations en ligne avec kit coûtent souvent 600 $ à 1 000 $ : ici, tu achètes ton matériel toi-même avec la liste fournie.</p></details>
+    <details><summary>Comment je reçois ma formation ?</summary><p>Après ton paiement, tu reçois ton PDF par e-mail dans la journée, à l'adresse que tu as donnée au paiement (ou par WhatsApp si tu préfères). Tu le gardes à vie, sur ton téléphone ou ton ordinateur.</p></details>
+    <details><summary>Comment je paie ?</summary><p>Clique sur « Acheter » sous la formation choisie : le paiement est sécurisé par Stripe, en $ CA, $ US ou €. Tu choisis la langue de ton PDF (français ou anglais) pendant le paiement. Tu préfères PayPal ? Clique sur « payer avec PayPal » et écris ta formation dans la note.</p></details>
+    <details><summary>Je suis débutante, c'est pour moi ?</summary><p>Oui. La formation part de zéro : le matériel, la préparation, puis chaque étape dans l'ordre, avec une photo pour chaque geste.</p></details>
+    <details><summary>Une formation en ligne, c'est suffisant pour apprendre ?</summary><p>Le PDF te donne toute la théorie et chaque geste. Ensuite, il faut pratiquer : d'abord sur une tête d'entraînement, puis sur des modèles (amies, famille). Si tu veux qu'une formatrice regarde ton travail, prends la formation accompagnée : je corrige tes poses sur photos.</p></details>
+    <details><summary>De quel matériel j'ai besoin ?</summary><p>Pinces, colle, cils, patchs, scotch, microbrosses, nettoyant et primer, plus une tête d'entraînement pour pratiquer. La liste complète et mes conseils d'achat sont dans le PDF.</p></details>
+    <details><summary>En combien de temps j'apprends ?</summary><p>Tu peux lire le PDF en quelques soirées. Compte ensuite plusieurs séances de pratique sur tête d'entraînement avant ta première cliente. Une pose complète prend environ 2 heures.</p></details>
+    <details><summary>Je vis au Québec, ailleurs au Canada ou aux USA : c'est valable ?</summary><p>Oui, la formation est la même partout, en français ou en anglais. Les règles pour recevoir des clientes changent selon ta province ou ton État : aux USA, la plupart des États demandent une licence d'esthétique ou de cosmétologie. Vérifie les règles de ton lieu et prends une assurance avant de commencer.</p></details>
+    <details><summary>Je reçois un diplôme ?</summary><p>Tu reçois une attestation de suivi de formation avec la formule accompagnée et la formation volume russe. Ce n'est pas un diplôme d'État. Si ton assurance demande une attestation, vérifie avec elle avant d'acheter.</p></details>
+    <details><summary>Les chiffres du tableau de revenus sont garantis ?</summary><p>Non. Ce sont des estimations de chiffre d'affaires brut, avec des prix moyens observés à Montréal. Tes revenus dépendent de tes prix, de ton temps et de ta clientèle, et tu as des frais (produits, loyer, taxes).</p></details>
+    <details><summary>C'est quoi la formation accompagnée ?</summary><p>Tu reçois le PDF, puis on fait 1 h d'appel vidéo ensemble pour répondre à tes questions. Tu peux m'envoyer des photos de tes poses pour que je les corrige.</p></details>
+    <details><summary>Pack de Noël : je dois fournir quoi ?</summary><p>Ton logo, quelques photos de ton travail ou de ton lieu, et tes offres de Noël. On échange 10 minutes sur WhatsApp, puis tu reçois tout sous 48 h. Une série de corrections est comprise.</p></details>
+    <details><summary>Je peux être remboursée ?</summary><p>Non. Ce sont des produits numériques : dès que tu reçois le PDF, tu as accès à tout le contenu, donc aucun remboursement n'est possible. Si tu hésites entre deux formations, écris-moi sur WhatsApp avant d'acheter, je t'aide à choisir.</p></details>
+    <details><summary>J'ai une autre question</summary><p>Écris-moi sur WhatsApp, je réponds dans la journée.</p></details>
+  </div>
+</section>
+
 <section id="noel" class="sec b">
   <div class="wrap">
-    <div class="tt"><span class="num">5</span><h2>Packs de Noël</h2><div class="sub">pour les pros</div>
-      <p class="lead">Je prépare tes posts, stories et Reels des fêtes, avec les textes. Tu reçois tout en 48 h et tu publies jusqu'au 31 décembre (10 places seulement). Tu préfères le faire toi-même ? Prends le kit Canva.</p></div>
-    <div class="grid">
-      <div class="card">
-        <h3>Noël Express</h3>
-        <p class="who">Pour être présente pendant les fêtes</p>
-        <div class="price">379 $ <small>une fois</small></div><p class="eur">soit environ 249 €</p>
-        <p class="promo early">299 $ si tu réserves avant le dimanche 7 décembre</p>
-        <ul>
-          <li>8 posts de Noël à ton image</li>
-          <li>4 stories</li>
-          <li>2 Reels (vidéos courtes)</li>
-          <li>Tous les textes et hashtags</li>
-          <li>Calendrier : quoi publier, quel jour</li>
-        </ul>
-        <div class="buy">
-          <a class="btn rose" data-early="299" data-late="379" href="https://buy.stripe.com/aFaeVd6I78jp4hC38qfrW08" target="_blank" rel="noopener">Acheter · 299 $</a>
-          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/299CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
-          <p class="secure">Paiement sécurisé · je t'écris dans la journée</p>
-          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20Express." target="_blank" rel="noopener">WhatsApp</a></p>
-        </div>
-      </div>
-      <div class="card featured">
-        <span class="tag">Pour vendre plus</span>
-        <h3>Noël + Cartes cadeaux</h3>
-        <p class="who">Instituts, spas, salons</p>
-        <div class="price">529 $ <small>une fois</small></div><p class="eur">soit environ 349 €</p>
-        <p class="promo early">449 $ si tu réserves avant le dimanche 7 décembre</p>
-        <ul>
-          <li>Tout le pack Noël Express</li>
-          <li>Campagne « Offrez une carte cadeau »</li>
-          <li>Visuels de la carte cadeau</li>
-          <li>Message WhatsApp prêt à envoyer à tes clientes</li>
-        </ul>
-        <div class="buy">
-          <a class="btn rose" data-early="449" data-late="529" href="https://buy.stripe.com/4gM6oHfeDarx7tOfVcfrW09" target="_blank" rel="noopener">Acheter · 449 $</a>
-          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/449CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
-          <p class="secure">Paiement sécurisé · je t'écris dans la journée</p>
-          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20%2B%20Cartes%20cadeaux." target="_blank" rel="noopener">WhatsApp</a></p>
-        </div>
-      </div>
-      <div class="card">
-        <span class="tag gold">Tu le fais toi-même</span>
-        <h3>Kit Canva de Noël</h3>
-        <p class="who">Des modèles prêts, à ton nom en 5 minutes</p>
-        <div class="price">29 $ <small>une fois</small></div><p class="eur">soit environ 19 €</p>
-        <p class="promo">Lien envoyé dès le paiement confirmé</p>
-        <ul>
-          <li>Carte cadeau de Noël à imprimer</li>
-          <li>Post Instagram « Offres de Noël »</li>
-          <li>Story « Offrez une carte cadeau »</li>
-          <li>Tu changes ton nom, tes soins et tes prix sur Canva</li>
-        </ul>
-        <div class="buy">
-          <a class="btn rose" href="https://buy.stripe.com/5kQ8wP9UjgPV6pK5gyfrW0a" target="_blank" rel="noopener">Acheter · 29 $</a>
-          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/29CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
-          <p class="secure">Paiement sécurisé · modèles reçus par e-mail dans la journée</p>
-          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(29%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
-        </div>
-      </div>
+    <div class="tt"><span class="num">6</span><h2>Pour les pros</h2><div class="sub">fiches &amp; contenus</div>
+      <p class="lead">Tu as déjà ton salon ou ta cabine ? Des outils prêts à l'emploi pour gagner du temps.</p></div>
+    <h3 class="groupe-t" id="fiches">Fiches clientes à imprimer</h3>
+    <div class="grid g4">
       <div class="card">
         <span class="tag gold">Nouveau · FR + EN</span>
         <img class="apercu" src="fiches.webp" width="560" height="725" alt="Couverture du kit de fiches clientes extension de cils Demoiselle" loading="lazy">
@@ -933,26 +972,65 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         </div>
       </div>
     </div>
-  </div>
-</section>
-
-<section class="faq sec plain" id="faq">
-  <div class="wrap">
-    <div class="tt"><span class="num">6</span><h2>Questions</h2><div class="sub">formation cils en ligne</div></div>
-    <details><summary>Combien coûte une formation extension de cils en ligne ?</summary><p>Ici, 59 $ CA pour la formation extension de cils classique en PDF (environ 43 $ US), ou 229 $ CA avec 1 h de visio et la correction de tes poses. Les formations en ligne avec kit coûtent souvent 600 $ à 1 000 $ : ici, tu achètes ton matériel toi-même avec la liste fournie.</p></details>
-    <details><summary>Comment je reçois ma formation ?</summary><p>Après ton paiement, tu reçois ton PDF par e-mail dans la journée, à l'adresse que tu as donnée au paiement (ou par WhatsApp si tu préfères). Tu le gardes à vie, sur ton téléphone ou ton ordinateur.</p></details>
-    <details><summary>Comment je paie ?</summary><p>Clique sur « Acheter » sous la formation choisie : le paiement est sécurisé par Stripe, en $ CA, $ US ou €. Tu choisis la langue de ton PDF (français ou anglais) pendant le paiement. Tu préfères PayPal ? Clique sur « payer avec PayPal » et écris ta formation dans la note.</p></details>
-    <details><summary>Je suis débutante, c'est pour moi ?</summary><p>Oui. La formation part de zéro : le matériel, la préparation, puis chaque étape dans l'ordre, avec une photo pour chaque geste.</p></details>
-    <details><summary>Une formation en ligne, c'est suffisant pour apprendre ?</summary><p>Le PDF te donne toute la théorie et chaque geste. Ensuite, il faut pratiquer : d'abord sur une tête d'entraînement, puis sur des modèles (amies, famille). Si tu veux qu'une formatrice regarde ton travail, prends la formation accompagnée : je corrige tes poses sur photos.</p></details>
-    <details><summary>De quel matériel j'ai besoin ?</summary><p>Pinces, colle, cils, patchs, scotch, microbrosses, nettoyant et primer, plus une tête d'entraînement pour pratiquer. La liste complète et mes conseils d'achat sont dans le PDF.</p></details>
-    <details><summary>En combien de temps j'apprends ?</summary><p>Tu peux lire le PDF en quelques soirées. Compte ensuite plusieurs séances de pratique sur tête d'entraînement avant ta première cliente. Une pose complète prend environ 2 heures.</p></details>
-    <details><summary>Je vis au Québec, ailleurs au Canada ou aux USA : c'est valable ?</summary><p>Oui, la formation est la même partout, en français ou en anglais. Les règles pour recevoir des clientes changent selon ta province ou ton État : aux USA, la plupart des États demandent une licence d'esthétique ou de cosmétologie. Vérifie les règles de ton lieu et prends une assurance avant de commencer.</p></details>
-    <details><summary>Je reçois un diplôme ?</summary><p>Tu reçois une attestation de suivi de formation avec la formule accompagnée et la formation volume russe. Ce n'est pas un diplôme d'État. Si ton assurance demande une attestation, vérifie avec elle avant d'acheter.</p></details>
-    <details><summary>Les chiffres du tableau de revenus sont garantis ?</summary><p>Non. Ce sont des estimations de chiffre d'affaires brut, avec des prix moyens observés à Montréal. Tes revenus dépendent de tes prix, de ton temps et de ta clientèle, et tu as des frais (produits, loyer, taxes).</p></details>
-    <details><summary>C'est quoi la formation accompagnée ?</summary><p>Tu reçois le PDF, puis on fait 1 h d'appel vidéo ensemble pour répondre à tes questions. Tu peux m'envoyer des photos de tes poses pour que je les corrige.</p></details>
-    <details><summary>Pack de Noël : je dois fournir quoi ?</summary><p>Ton logo, quelques photos de ton travail ou de ton lieu, et tes offres de Noël. On échange 10 minutes sur WhatsApp, puis tu reçois tout sous 48 h. Une série de corrections est comprise.</p></details>
-    <details><summary>Je peux être remboursée ?</summary><p>Non. Ce sont des produits numériques : dès que tu reçois le PDF, tu as accès à tout le contenu, donc aucun remboursement n'est possible. Si tu hésites entre deux formations, écris-moi sur WhatsApp avant d'acheter, je t'aide à choisir.</p></details>
-    <details><summary>J'ai une autre question</summary><p>Écris-moi sur WhatsApp, je réponds dans la journée.</p></details>
+    <h3 class="groupe-t">Packs de Noël</h3>
+    <p class="lead">Je prépare tes posts, stories et Reels des fêtes, avec les textes. Tu reçois tout en 48 h et tu publies jusqu'au 31 décembre (10 places seulement). Tu préfères le faire toi-même ? Prends le kit Canva.</p>
+    <div class="grid">
+      <div class="card">
+        <h3>Noël Express</h3>
+        <p class="who">Pour être présente pendant les fêtes</p>
+        <div class="price">379 $ <small>une fois</small></div><p class="eur">soit environ 249 €</p>
+        <ul>
+          <li>8 posts de Noël à ton image</li>
+          <li>4 stories</li>
+          <li>2 Reels (vidéos courtes)</li>
+          <li>Tous les textes et hashtags</li>
+          <li>Calendrier : quoi publier, quel jour</li>
+        </ul>
+        <div class="buy">
+          <!-- STRIPE_NOEL_EXPRESS : quand le lien Stripe à 379 $ existe, le mettre ici (et remettre PayPal en lien « ou payer avec PayPal »). L'ancien lien Stripe était à 299 $ : ne plus l'utiliser. -->
+          <a class="btn rose" href="https://paypal.me/demoiselleacademy/379CAD" target="_blank" rel="noopener">Acheter · 379 $</a>
+          <p class="secure">Paiement sécurisé par PayPal (carte acceptée) · je t'écris dans la journée</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20Express." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
+      </div>
+      <div class="card featured">
+        <span class="tag">Pour vendre plus</span>
+        <h3>Noël + Cartes cadeaux</h3>
+        <p class="who">Instituts, spas, salons</p>
+        <div class="price">529 $ <small>une fois</small></div><p class="eur">soit environ 349 €</p>
+        <ul>
+          <li>Tout le pack Noël Express</li>
+          <li>Campagne « Offrez une carte cadeau »</li>
+          <li>Visuels de la carte cadeau</li>
+          <li>Message WhatsApp prêt à envoyer à tes clientes</li>
+        </ul>
+        <div class="buy">
+          <!-- STRIPE_NOEL_CADEAUX : quand le lien Stripe à 529 $ existe, le mettre ici (et remettre PayPal en lien « ou payer avec PayPal »). L'ancien lien Stripe était à 449 $ : ne plus l'utiliser. -->
+          <a class="btn rose" href="https://paypal.me/demoiselleacademy/529CAD" target="_blank" rel="noopener">Acheter · 529 $</a>
+          <p class="secure">Paiement sécurisé par PayPal (carte acceptée) · je t'écris dans la journée</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20r%C3%A9server%20le%20pack%20No%C3%ABl%20%2B%20Cartes%20cadeaux." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
+      </div>
+      <div class="card">
+        <span class="tag gold">Tu le fais toi-même</span>
+        <h3>Kit Canva de Noël</h3>
+        <p class="who">Des modèles prêts, à ton nom en 5 minutes</p>
+        <div class="price">29 $ <small>une fois</small></div><p class="eur">soit environ 19 €</p>
+        <p class="promo">Lien envoyé dès le paiement confirmé</p>
+        <ul>
+          <li>Carte cadeau de Noël à imprimer</li>
+          <li>Post Instagram « Offres de Noël »</li>
+          <li>Story « Offrez une carte cadeau »</li>
+          <li>Tu changes ton nom, tes soins et tes prix sur Canva</li>
+        </ul>
+        <div class="buy">
+          <a class="btn rose" href="https://buy.stripe.com/5kQ8wP9UjgPV6pK5gyfrW0a" target="_blank" rel="noopener">Acheter · 29 $</a>
+          <p class="alt">ou <a href="https://paypal.me/demoiselleacademy/29CAD" target="_blank" rel="noopener">payer avec PayPal</a></p>
+          <p class="secure">Paiement sécurisé · modèles reçus par e-mail dans la journée</p>
+          <p class="wa-link">Une question ? <a href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20veux%20le%20kit%20Canva%20de%20No%C3%ABl%20(29%20%24)." target="_blank" rel="noopener">WhatsApp</a></p>
+        </div>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -974,7 +1052,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   <div class="wrap">© 2026 Demoiselle Academy · Formations beauté et contenus pour les pros · <a href="confidentialite/">Politique de confidentialité</a></div>
 </footer>
 
-<div class="sticky"><div>Les 4 formations<b>149 $ <small style="font-size:13px;color:var(--muted);text-decoration:line-through">236 $</small></b></div><a class="btn rose" href="#offres">J'en profite</a></div>
+<div class="sticky"><div>Formation cils<b>59 $ <small style="font-size:13px;color:var(--muted)">CA</small></b></div><a class="btn rose" href="#cils">Voir</a></div>
 <a class="wa" href="https://wa.me/14388639709?text=Bonjour%20!%20Je%20viens%20de%20ton%20site%2C%20j%27aimerais%20des%20infos." target="_blank" rel="noopener" aria-label="M'écrire sur WhatsApp">
   <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.6-.1 1.2z"/></svg>
   WhatsApp
@@ -986,32 +1064,44 @@ function t(){var d=end-Date.now();if(d<=0){el.textContent='· Terminée';return}
 var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
 el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})();
 
-/* Packs de Noël : prix réduit jusqu'au dimanche 7 décembre, puis prix normal */
-(function(){if(Date.now()<new Date('2026-12-07T23:59:59-05:00').getTime())return;
-document.querySelectorAll('a[data-late]').forEach(function(a){var v=a.dataset.late;a.href='https://paypal.me/demoiselleacademy/'+v+'CAD';a.textContent='Payer '+v+' $ avec PayPal';var alt=a.nextElementSibling;if(alt&&alt.classList.contains('alt'))alt.style.display='none'});
-document.querySelectorAll('.promo.early').forEach(function(p){p.style.display='none'})})();
+/* Guide gratuit : inscription par e-mail avec accord (Brevo).
+   BREVO_FR = l'adresse « action » du formulaire Brevo (elle finit par /serve/...). Vide = le guide se télécharge sans envoi à Brevo. */
+var BREVO_FR={url:'',email:'EMAIL',prenom:'PRENOM'};
+(function(){var f=document.getElementById('optin');if(!f)return;var C=BREVO_FR,err=f.querySelector('.err');
+f.addEventListener('submit',function(e){e.preventDefault();
+ var em=f.email.value.trim();
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){err.textContent='Écris une adresse e-mail valide.';err.hidden=false;f.email.focus();return}
+ if(!f.accord.checked){err.textContent='Coche la case pour recevoir le guide par e-mail.';err.hidden=false;return}
+ err.hidden=true;
+ var done=function(){f.hidden=true;var ok=document.getElementById('optin-ok');ok.hidden=false;if(!C.url)ok.querySelector('.mailnote').hidden=true;ok.querySelector('a').focus()};
+ if(f.email_address_check.value){done();return}
+ if(!C.url){done();return}
+ var d=new FormData();d.append(C.email,em);if(f.prenom.value.trim())d.append(C.prenom,f.prenom.value.trim());d.append('OPT_IN','1');d.append('email_address_check','');d.append('locale','fr');
+ f.querySelector('button').disabled=true;
+ fetch(C.url,{method:'POST',mode:'no-cors',body:d}).then(done,done);
+});})();
 
 /* Tableau « Combien tu peux gagner » : mêmes prix que les pages « Tes revenus » des PDF
    (5 jours par semaine, 4 semaines par mois) */
 (function(){
 var M=[
- {k:'Extension de cils',e:'extension de cils',p:130,u:'la pose',r:[1,5,10],hl:5,unit:'Clientes / jour',
-  n:"Une pose complète dure environ 2 heures : seule, tu peux en faire 3 à 4 par jour. 5 clientes par jour, c'est possible en mélangeant poses et remplissages. 10 clientes par jour, c'est un salon avec 2 ou 3 techniciennes. Le vrai plus : une cliente revient pour un remplissage toutes les 2 à 3 semaines."},
- {k:'Lash lift',e:'lash lift',p:90,u:'le lash lift + teinture',r:[1,5,10],hl:5,unit:'Clientes / jour',
-  n:"Le soin dure 60 à 75 minutes. 5 clientes par jour, c'est une belle journée pleine. 10 clientes par jour, c'est une journée de 11 à 12 heures, ou 2 techniciennes. Le lift tient 6 à 8 semaines : une cliente contente revient 6 à 8 fois par année."},
- {k:'Volume russe',e:'volume russe',p:180,u:'la pose volume',r:[1,2,3],hl:3,unit:'Poses / jour',
-  n:"Une pose volume dure près de 3 heures : seule, 2 à 3 poses par jour est un maximum réaliste. En pratique, tu mélanges poses et remplissages."},
- {k:'Lipo & RF',e:'lipocavitation & RF',p:100,u:'la séance',r:[1,5,10],hl:5,unit:'Clientes / jour',
-  n:"Une séance dure 45 à 60 minutes, plus le temps de préparer la cabine. 5 séances par jour, c'est un bon rythme. 10, c'est une très longue journée, ou 2 appareils et 2 praticiennes. Ce soin se vend en forfait de 6 à 10 séances : une seule cliente remplit plusieurs semaines de ton agenda."},
- {k:'Butt lift & madéro',e:'butt lift & madérothérapie',p:110,u:'la séance',r:[1,5,10],hl:5,unit:'Clientes / jour',
-  n:"Une séance dure 45 à 60 minutes et la madérothérapie est physique pour tes bras et ton dos. 5 séances par jour, c'est déjà une grosse journée. 10, c'est pour une équipe de 2 praticiennes ou plus. Ces soins se vendent en forfait (souvent 6 à 10 séances) : une cliente revient chaque semaine."}
+ {k:'Extension de cils',e:'extension de cils',p:130,u:'la pose',r:[1,2,5,10],hl:2,unit:'Clientes / jour',
+  n:"2 clientes par jour, c'est un rythme réaliste quand tu débutes, même à temps partiel. Une pose complète dure environ 2 heures : seule, tu peux en faire 3 à 4 par jour. 5 clientes par jour, c'est possible en mélangeant poses et remplissages. 10 clientes par jour, c'est un salon avec 2 ou 3 techniciennes. Le vrai plus : une cliente revient pour un remplissage toutes les 2 à 3 semaines."},
+ {k:'Lash lift',e:'lash lift',p:90,u:'le lash lift + teinture',r:[1,2,5,10],hl:2,unit:'Clientes / jour',
+  n:"Le soin dure 60 à 75 minutes. 2 clientes par jour, c'est un bon départ, facile à caser autour d'un autre travail. 5 clientes par jour, c'est une belle journée pleine. 10 clientes par jour, c'est une journée de 11 à 12 heures, ou 2 techniciennes. Le lift tient 6 à 8 semaines : une cliente contente revient 6 à 8 fois par année."},
+ {k:'Volume russe',e:'volume russe',p:180,u:'la pose volume',r:[1,2,3],hl:2,unit:'Poses / jour',
+  n:"Une pose volume dure près de 3 heures : 2 poses par jour, c'est une journée pleine et confortable. seule, 2 à 3 poses par jour est un maximum réaliste. En pratique, tu mélanges poses et remplissages."},
+ {k:'Lipo & RF',e:'lipocavitation & RF',p:100,u:'la séance',r:[1,2,5,10],hl:2,unit:'Clientes / jour',
+  n:"Une séance dure 45 à 60 minutes, plus le temps de préparer la cabine. 2 séances par jour, c'est un début réaliste. 5 séances par jour, c'est un bon rythme. 10, c'est une très longue journée, ou 2 appareils et 2 praticiennes. Ce soin se vend en forfait de 6 à 10 séances : une seule cliente remplit plusieurs semaines de ton agenda."},
+ {k:'Butt lift & madéro',e:'butt lift & madérothérapie',p:110,u:'la séance',r:[1,2,5,10],hl:2,unit:'Clientes / jour',
+  n:"Une séance dure 45 à 60 minutes et la madérothérapie est physique pour tes bras et ton dos. 2 séances par jour, c'est un bon départ. 5 séances par jour, c'est déjà une grosse journée. 10, c'est pour une équipe de 2 praticiennes ou plus. Ces soins se vendent en forfait (souvent 6 à 10 séances) : une cliente revient chaque semaine."}
 ];
 var f=function(v){return v.toLocaleString('fr-CA').replace(/\s/g,' ')+' $'};
 var tabs=document.getElementById('revtabs'),body=document.getElementById('revbody');
 function show(i){var m=M[i];
  [].forEach.call(tabs.children,function(b,j){b.setAttribute('aria-selected',j===i)});
  document.getElementById('revunit').textContent=m.unit;
- body.innerHTML=m.r.map(function(c){var d=c*m.p;return '<tr><td><b>'+c+'</b></td><td>'+f(d)+'</td><td>'+f(d*5)+'</td><td>'+f(d*20)+'</td></tr>'}).join('');
+ body.innerHTML=m.r.map(function(c){var d=c*m.p;return '<tr'+(c===m.hl?' class="on"':'')+'><td><b>'+c+'</b></td><td>'+f(d)+'</td><td>'+f(d*5)+'</td><td>'+f(d*20)+'</td></tr>'}).join('');
  document.getElementById('revbig').innerHTML=f(m.hl*m.p*20)+'<small>/ mois</small>';
  document.getElementById('revhl').textContent='avec '+m.hl+(m.unit[0]==='P'?' poses':' clientes')+' par jour en '+m.e+', à '+m.p+' $ '+m.u;
  document.getElementById('revnote').textContent=m.n;
