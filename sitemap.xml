@@ -12,4 +12,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/confidentialite/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/privacy/</loc>
+    <lastmod>2026-12-12</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/confidentialite/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/privacy/"/>
+  </url>
 </urlset>
