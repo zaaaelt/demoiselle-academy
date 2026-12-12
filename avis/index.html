@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Laisse ton avis sur ta formation · Demoiselle Academy</title>
+<meta name="description" content="Tu as suivi une formation Demoiselle Academy ? Laisse ton avis en 2 minutes.">
+<meta name="robots" content="noindex, follow">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23e07a98'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23fff'%3ED%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#ecebe9;--paper2:#f5f5f3;--pink:#e9c6db;--rose:#d9579b;--ink:#2f2a2b;--muted:#6f6668;--line:#e3d2da}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--paper);color:var(--ink);font:16px/1.7 Jost,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--rose)}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+header{background:rgba(245,245,243,.92);border-bottom:1px solid #d9d4d6}
+header .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:10px;padding-bottom:10px}
+.brand{font-family:'Great Vibes',cursive;font-size:32px;line-height:1;text-decoration:none;color:var(--ink)}
+.brand small{font-family:Jost,sans-serif;font-size:9px;letter-spacing:.42em;text-transform:uppercase;margin-left:6px;vertical-align:4px;color:var(--muted)}
+header nav a{font-size:12px;letter-spacing:.18em;text-transform:uppercase;text-decoration:none;color:var(--muted)}
+main{padding:48px 0 64px}
+h1{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;text-transform:uppercase;font-size:clamp(30px,7vw,48px);line-height:1.05;margin-bottom:8px}
+h2{font-family:'Bodoni Moda',Georgia,serif;font-weight:400;font-size:22px;margin:34px 0 8px;color:var(--ink)}
+.date{color:var(--muted);font-size:14px;margin-bottom:24px}
+p,li{margin-bottom:10px}
+ul{padding-left:22px}
+.box{background:var(--paper2);border-left:3px solid var(--rose);padding:16px 18px;margin-top:12px}
+footer{background:var(--pink);padding:16px 0;font-size:12px;text-align:center;letter-spacing:.08em}
+footer a{color:inherit}
+.lead{color:var(--muted);margin-bottom:22px}
+form{display:grid;gap:16px;background:#fff;border:1px solid var(--line);padding:24px 20px}
+label{display:block;font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+input[type=text],select,textarea{display:block;width:100%;margin-top:6px;padding:12px 14px;font:16px Jost,system-ui,sans-serif;border:1px solid #cfc3c9;background:var(--paper2);color:var(--ink);text-transform:none;letter-spacing:0}
+textarea{min-height:140px;resize:vertical}
+.stars{display:flex;gap:6px;margin-top:6px;border:0}
+.stars label{font-size:30px;line-height:1;color:#d8ccd2;cursor:pointer;text-transform:none;letter-spacing:0}
+.stars input{position:absolute;opacity:0;width:1px;height:1px}
+.stars label.on{color:var(--rose)}
+.ok{display:flex;gap:10px;align-items:flex-start;text-transform:none;letter-spacing:0;font-size:14px;color:var(--ink);line-height:1.5}
+.ok input{margin-top:4px;width:18px;height:18px;flex-shrink:0;accent-color:var(--rose)}
+button{background:var(--rose);color:#fff;border:0;padding:16px 22px;font:500 13px Jost,sans-serif;letter-spacing:.16em;text-transform:uppercase;cursor:pointer}
+button:hover{background:var(--ink)}
+.err{color:#b3261e;font-size:14px;margin:0}
+.small{font-size:13px;color:var(--muted);margin-top:14px}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a class="brand" href="../">Demoiselle<small>Academy</small></a><nav><a href="../en/review/" lang="en">EN</a></nav></div></header>
+<main><div class="wrap">
+<h1>Ton avis compte</h1>
+<p class="lead">Tu as suivi une de mes formations ? Dis-moi ce que tu en as pensé, en toute honnêteté. Ton avis aide les prochaines élèves à choisir, et m'aide à améliorer mes formations. Ça prend 2 minutes.</p>
+<form id="f" novalidate>
+  <label>Ton prénom et l'initiale de ton nom<input type="text" name="nom" maxlength="60" placeholder="ex. : Sarah B." autocomplete="name"></label>
+  <label>Ta ville<input type="text" name="ville" maxlength="60" placeholder="ex. : Laval"></label>
+  <label>Ta formation<select name="formation"><option value="">Choisis ta formation</option><option>Extension de cils classique</option><option>Lash lift &amp; teinture</option><option>Volume russe &amp; techniques avancées</option><option>Lipocavitation &amp; RF</option><option>Butt lift &amp; madérothérapie</option><option>Pack Laser avancé</option><option>Guide Business beauté</option><option>Formation accompagnée</option></select></label>
+  <fieldset style="border:0"><legend style="font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)">Ta note</legend><div class="stars" id="stars"><label><input type="radio" name="note" value="1"><span aria-hidden="true">★</span><span style="position:absolute;left:-9999px">1 étoile</span></label><label><input type="radio" name="note" value="2"><span aria-hidden="true">★</span><span style="position:absolute;left:-9999px">2 étoiles</span></label><label><input type="radio" name="note" value="3"><span aria-hidden="true">★</span><span style="position:absolute;left:-9999px">3 étoiles</span></label><label><input type="radio" name="note" value="4"><span aria-hidden="true">★</span><span style="position:absolute;left:-9999px">4 étoiles</span></label><label><input type="radio" name="note" value="5"><span aria-hidden="true">★</span><span style="position:absolute;left:-9999px">5 étoiles</span></label></div></fieldset>
+  <label>Ton avis<textarea name="avis" maxlength="1200" placeholder="Ce que tu as aimé, ce que la formation t'a apporté, ta première cliente…"></textarea></label>
+  <label class="ok"><input type="checkbox" name="pub"><span>J'accepte que Demoiselle Academy publie mon avis avec mon prénom, l'initiale de mon nom et ma ville, sur son site et ses réseaux sociaux. Je peux demander son retrait à tout moment. <a href="../confidentialite/">Confidentialité</a></span></label>
+  <p class="err" role="alert" hidden></p>
+  <button type="submit">Envoyer mon avis sur WhatsApp</button>
+</form>
+<p class="small">Le bouton ouvre WhatsApp avec ton avis déjà écrit : tu n'as plus qu'à appuyer sur Envoyer.</p>
+</div></main>
+<footer><div class="wrap">© 2026 Demoiselle Academy · <a href="../">Retour au site</a> · <a href="../confidentialite/">Confidentialité</a></div></footer>
+<script>
+(function(){var T={"e_name": "Écris ton prénom.", "e_course": "Choisis ta formation.", "e_star": "Choisis une note.", "e_text": "Écris quelques mots sur ta formation.", "e_pub": "Coche la case pour que je puisse publier ton avis.", "msg": ["Bonjour Zahira ! Voici mon avis sur ma formation Demoiselle Academy :", "Prénom", "Ville", "Formation", "Note", "Avis", "J'accepte que mon avis soit publié avec mon prénom, l'initiale de mon nom et ma ville."]},f=document.getElementById('f'),err=f.querySelector('.err'),L=document.querySelectorAll('#stars label');
+function paint(n){L.forEach(function(l,i){l.classList.toggle('on',i<n)})}
+L.forEach(function(l,i){l.querySelector('input').addEventListener('change',function(){paint(i+1)})});
+function no(m,el){err.textContent=m;err.hidden=false;if(el)el.focus();return false}
+f.addEventListener('submit',function(e){e.preventDefault();
+ var n=f.nom.value.trim(),v=f.ville.value.trim(),c=f.formation.value,s=(f.querySelector('input[name=note]:checked')||{}).value,a=f.avis.value.trim();
+ if(!n)return no(T.e_name,f.nom);if(!c)return no(T.e_course,f.formation);if(!s)return no(T.e_star);if(a.length<5)return no(T.e_text,f.avis);if(!f.pub.checked)return no(T.e_pub);
+ err.hidden=true;var M=T.msg;
+ var txt=M[0]+'\n\n'+M[1]+' : '+n+'\n'+M[2]+' : '+(v||'-')+'\n'+M[3]+' : '+c+'\n'+M[4]+' : '+'★'.repeat(+s)+' ('+s+'/5)\n'+M[5]+' : '+a+'\n\n✓ '+M[6];
+ window.location.href='https://wa.me/14388639709?text='+encodeURIComponent(txt);
+});})();
+</script>
+</body>
+</html>
