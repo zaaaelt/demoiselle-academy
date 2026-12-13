@@ -36,4 +36,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-extension-cils/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-extension-course/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-lash-lift/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lash-lift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-lift-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/lash-lift-course/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lash-lift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-lift-course/"/>
+  </url>
 </urlset>
