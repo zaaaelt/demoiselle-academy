@@ -60,4 +60,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-volume-russe/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/russian-volume-lash-course/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-lipocavitation-radiofrequence/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lipocavitation-radiofrequence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/cavitation-radiofrequency-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/cavitation-radiofrequency-course/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lipocavitation-radiofrequence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/cavitation-radiofrequency-course/"/>
+  </url>
 </urlset>
