@@ -837,7 +837,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
 <script>
 /* Free guide: email sign-up with consent (Brevo).
    BREVO_EN = the Brevo form “action” address (it ends with /serve/...). Empty = the guide downloads without sending anything to Brevo. */
-var BREVO_EN={url:'',email:'EMAIL',prenom:'PRENOM'};
+/* Brevo form “Free guide EN”. Empty prenom = first name not sent (the Brevo form only has the EMAIL field; if a PRENOM field is added there, set prenom:'PRENOM'). */
+var BREVO_EN={url:'https://84dfe226.sibforms.com/serve/MUIFAFcd-P5hMTipEmREgf_tyPN1kb8x98jccQvdRmblhY5XAg8nnE9doVRwYXmVczr6wOgi0FZRC9d7-B6Tuv6dz1LPbZbsadjkMPLKi1MoqP0XkK7JedcLdE5-hn9ZJfp5qEPn05NUjYt3hA5GlndFCQQvNCcl5PPMmjYrxO_OFJS4-bFggoqidaMFQwTJ9U8R4UGuNcYYm5DBHg==',email:'EMAIL',prenom:''};
 (function(){var f=document.getElementById('optin');if(!f)return;var C=BREVO_EN,err=f.querySelector('.err');
 f.addEventListener('submit',function(e){e.preventDefault();
  var em=f.email.value.trim();
@@ -847,9 +848,9 @@ f.addEventListener('submit',function(e){e.preventDefault();
  var done=function(){f.hidden=true;var ok=document.getElementById('optin-ok');ok.hidden=false;if(!C.url)ok.querySelector('.mailnote').hidden=true;ok.querySelector('a').focus()};
  if(f.email_address_check.value){done();return}
  if(!C.url){done();return}
- var d=new FormData();d.append(C.email,em);if(f.prenom.value.trim())d.append(C.prenom,f.prenom.value.trim());d.append('OPT_IN','1');d.append('email_address_check','');d.append('locale','en');
+ var d=new FormData();d.append(C.email,em);if(C.prenom&&f.prenom.value.trim())d.append(C.prenom,f.prenom.value.trim());d.append('email_address_check','');d.append('locale','en');
  f.querySelector('button').disabled=true;
- fetch(C.url,{method:'POST',mode:'no-cors',body:d}).then(done,done);
+ fetch(C.url+(C.url.indexOf('?')<0?'?':'&')+'isAjax=1',{method:'POST',mode:'no-cors',body:d}).then(done,done);
 });})();
 
 </script>
