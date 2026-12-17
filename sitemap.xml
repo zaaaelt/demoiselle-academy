@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://demoiselleacademy.com/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/"/>
   </url>
   <url>
     <loc>https://demoiselleacademy.com/en/</loc>
-    <lastmod>2026-12-12</lastmod>
+    <lastmod>2026-12-13</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/"/>
   </url>
@@ -23,5 +23,65 @@
     <lastmod>2026-12-12</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/confidentialite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/privacy/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-extension-cils/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-extension-cils/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-extension-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/lash-extension-course/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-extension-cils/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-extension-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-lash-lift/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lash-lift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-lift-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/lash-lift-course/</loc>
+    <lastmod>2026-12-13</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lash-lift/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/lash-lift-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-volume-russe/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-volume-russe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/russian-volume-lash-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/russian-volume-lash-course/</loc>
+    <lastmod>2026-12-14</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-volume-russe/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/russian-volume-lash-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-lipocavitation-radiofrequence/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lipocavitation-radiofrequence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/cavitation-radiofrequency-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/cavitation-radiofrequency-course/</loc>
+    <lastmod>2026-12-15</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-lipocavitation-radiofrequence/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/cavitation-radiofrequency-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formation-butt-lift-maderotherapie/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-butt-lift-maderotherapie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/butt-lift-wood-therapy-course/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/butt-lift-wood-therapy-course/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-butt-lift-maderotherapie/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/butt-lift-wood-therapy-course/"/>
   </url>
 </urlset>
