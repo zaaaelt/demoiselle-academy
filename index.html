@@ -461,7 +461,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   Pour changer un prix, change le montant dans le lien ET le texte du bouton.
   Stripe perso Demoiselle (liens buy.stripe.com, JAMAIS le Stripe d'Olaé) = bouton principal « Acheter ». PayPal reste en lien « ou payer avec PayPal ». WhatsApp reste en option sous chaque bouton.
 -->
-<div class="band"><b>Offre de Noël</b> Prix spéciaux jusqu'au 15 décembre <span class="cd" id="cd"></span></div>
+<div class="band"><b>Formations en ligne</b> PDF reçu dans la journée · accès à vie</div>
 <header>
   <div class="wrap">
     <a class="brand" href="#">Demoiselle<small>Academy</small></a>
@@ -627,7 +627,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
       </table>
       <p class="small">Prix observés en décembre 2026 sur des formations en ligne vendues au Canada, kit compris.</p>
     </div>
-    <div class="cta-row"><a class="btn" href="#offres">Je choisis ma formule</a><small>Prix de Noël jusqu'au 15 décembre</small></div>
+    <div class="cta-row"><a class="btn" href="#offres">Je choisis ma formule</a><small>PDF reçu par e-mail dans la journée</small></div>
   </div>
 </section>
 
@@ -707,7 +707,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
 
 <section id="offres" class="sec">
   <div class="wrap">
-    <div class="tt"><span class="num">4</span><h2>Choisis ta formule</h2><div class="sub">prix de noël</div></div>
+    <div class="tt"><span class="num">4</span><h2>Choisis ta formule</h2><div class="sub">les prix</div></div>
     <div class="paybox">
       <div><b>1</b>Tu cliques sur « Acheter » : paiement sécurisé par Stripe, en $ CA, $ US ou €.</div>
       <div><b>2</b>Tu choisis la langue de ton PDF (français ou anglais).</div>
@@ -740,7 +740,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         <p class="who">Pour proposer 4 soins à ta carte</p>
         <span class="save">Tu économises 87 $</span>
         <div class="price">149 $ <small><s>236 $</s></small></div><p class="eur">soit environ 99 €</p>
-        <p class="promo">Prix de Noël jusqu'au 15 décembre</p>
+        <p class="promo">La formule la plus avantageuse</p>
         <ul>
           <li>Les 4 PDF complets</li>
           <li>Envoyés dès le paiement confirmé</li>
@@ -1058,11 +1058,6 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   WhatsApp
 </a>
 <script>
-/* compte à rebours jusqu'au 15/12 */
-(function(){var end=new Date('2026-12-15T23:59:59-05:00').getTime(),el=document.getElementById('cd');
-function t(){var d=end-Date.now();if(d<=0){el.textContent='· Terminée';return}
-var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
-el.textContent='· encore '+j+' j '+h+' h '+m+' min'}t();setInterval(t,30000)})();
 
 /* Guide gratuit : inscription par e-mail avec accord (Brevo).
    BREVO_FR = l'adresse « action » du formulaire Brevo (elle finit par /serve/...). Vide = le guide se télécharge sans envoi à Brevo. */
