@@ -495,7 +495,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
 </head>
 <body>
 <!-- English page (SEO USA / Canada). Same Stripe links as the French page: Stripe shows USD, CAD or EUR depending on the buyer. -->
-<div class="band"><b>Holiday offer</b> Special prices until December 15 <span class="cd" id="cd"></span></div>
+<div class="band"><b>Online courses</b> PDF the same day · lifetime access</div>
 <header>
   <div class="wrap">
     <a class="brand" href="./">Demoiselle<small>Academy</small></a>
@@ -620,7 +620,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
       </table>
       <p class="small">Prices seen in December 2026 on online lash courses sold in Canada, kit included.</p>
     </div>
-    <div class="cta-row"><a class="btn" href="#pricing">Choose my option</a><small>Holiday prices until December 15</small></div>
+    <div class="cta-row"><a class="btn" href="#pricing">Choose my option</a><small>PDF emailed the same day</small></div>
   </div>
 </section>
 
@@ -668,7 +668,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
 
 <section id="pricing" class="sec b">
   <div class="wrap">
-    <div class="tt"><span class="num">3</span><h2>Choose your option</h2><div class="sub">holiday prices</div></div>
+    <div class="tt"><span class="num">3</span><h2>Choose your option</h2><div class="sub">pricing</div></div>
     <div class="paybox">
       <div><b>1</b>Click “Buy now”: secure Stripe checkout in USD, CAD or EUR.</div>
       <div><b>2</b>Choose your PDF language (English or French).</div>
@@ -696,7 +696,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
         <p class="who">Offer 4 services on your menu</p>
         <span class="save">You save $87</span>
         <div class="price">$149 <small><s>$236</s> CAD</small></div><p class="eur">about $109 USD</p>
-        <p class="promo">Holiday price until December 15</p>
+        <p class="promo">Best value</p>
         <ul><li>Lash extensions, lash lift, cavitation &amp; RF, butt lift</li><li>All 4 full PDFs</li><li>Sent the same day</li></ul>
         <div class="buy">
           <p class="pre">Your PDF arrives by email the same day</p>
@@ -852,10 +852,6 @@ f.addEventListener('submit',function(e){e.preventDefault();
  fetch(C.url,{method:'POST',mode:'no-cors',body:d}).then(done,done);
 });})();
 
-(function(){var end=new Date('2026-12-15T23:59:59-05:00').getTime(),el=document.getElementById('cd');
-function t(){var d=end-Date.now();if(d<=0){el.textContent='· Ended';return}
-var j=Math.floor(d/864e5),h=Math.floor(d%864e5/36e5),m=Math.floor(d%36e5/6e4);
-el.textContent='· '+j+' d '+h+' h '+m+' min left'}t();setInterval(t,30000)})();
 </script>
 </body>
 </html>
