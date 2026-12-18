@@ -899,5 +899,22 @@ f.addEventListener('submit',function(e){e.preventDefault();
 });})();
 
 </script>
+<!-- Assistant de discussion MyChatBot (18/12/2026) -->
+<link rel="stylesheet" href="https://storage.googleapis.com/mychatbot-widget-assets/v1/style.css" />
+<script src="https://storage.googleapis.com/mychatbot-widget-assets/v1/widget.js"></script>
+<div id="my-chat-widget-container"></div>
+<script>
+  MyChatBot.mount('#my-chat-widget-container', {
+    account_id: "3334b151-6275-48fc-8014-b9d8998f6851",
+    widget_id: "site-demoiselle",
+    api_url: 'https://api.mychatbot.app',
+    assistant_name: "Demoiselle Academy",
+    color: "#d9579b",
+    lang: 'en',
+    ad_widget_title: '',
+    ad_widget_description: '',
+    ad_popup_messages: []
+  });
+</script>
 </body>
 </html>
