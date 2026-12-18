@@ -1061,7 +1061,8 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
 
 /* Guide gratuit : inscription par e-mail avec accord (Brevo).
    BREVO_FR = l'adresse « action » du formulaire Brevo (elle finit par /serve/...). Vide = le guide se télécharge sans envoi à Brevo. */
-var BREVO_FR={url:'',email:'EMAIL',prenom:'PRENOM'};
+/* Formulaire Brevo « Guide gratuit FR ». prenom vide = le prénom n'est pas envoyé (le formulaire Brevo n'a que le champ EMAIL ; si un champ PRENOM y est ajouté, mettre prenom:'PRENOM'). */
+var BREVO_FR={url:'https://84dfe226.sibforms.com/serve/MUIFACnRxXVsI-pVdiVmwMU-X5kD-qLIKpnCqCPfbi_x0meb9DC2LcIEiW84cK_NOOQPBjM6tRsekiLxLOTM_d47CibIoSHVv8L_bExqRl2oPupP4Tmk9xSUeTDcabxStyNQC20bb9Mm37ngm-xQhoC00I5XV8N-8KSzsxG57wf93Gy0bvNIVTfBMheTPXzM4rer_KLyqHDimuHFLg==',email:'EMAIL',prenom:''};
 (function(){var f=document.getElementById('optin');if(!f)return;var C=BREVO_FR,err=f.querySelector('.err');
 f.addEventListener('submit',function(e){e.preventDefault();
  var em=f.email.value.trim();
@@ -1071,9 +1072,9 @@ f.addEventListener('submit',function(e){e.preventDefault();
  var done=function(){f.hidden=true;var ok=document.getElementById('optin-ok');ok.hidden=false;if(!C.url)ok.querySelector('.mailnote').hidden=true;ok.querySelector('a').focus()};
  if(f.email_address_check.value){done();return}
  if(!C.url){done();return}
- var d=new FormData();d.append(C.email,em);if(f.prenom.value.trim())d.append(C.prenom,f.prenom.value.trim());d.append('OPT_IN','1');d.append('email_address_check','');d.append('locale','fr');
+ var d=new FormData();d.append(C.email,em);if(C.prenom&&f.prenom.value.trim())d.append(C.prenom,f.prenom.value.trim());d.append('email_address_check','');d.append('locale','fr');
  f.querySelector('button').disabled=true;
- fetch(C.url,{method:'POST',mode:'no-cors',body:d}).then(done,done);
+ fetch(C.url+(C.url.indexOf('?')<0?'?':'&')+'isAjax=1',{method:'POST',mode:'no-cors',body:d}).then(done,done);
 });})();
 
 /* Tableau « Combien tu peux gagner » : mêmes prix que les pages « Tes revenus » des PDF
