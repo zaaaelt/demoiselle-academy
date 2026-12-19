@@ -96,4 +96,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formation-laser-ipl-carbon-peel/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/laser-ipl-carbon-peel-course/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/formations/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formations/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/courses/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/courses/</loc>
+    <lastmod>2026-12-19</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formations/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/courses/"/>
+  </url>
 </urlset>
