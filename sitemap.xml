@@ -108,4 +108,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/formations/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/courses/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/blog/prix-formation-extension-cils/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/prix-formation-extension-cils/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-extension-course-cost/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/blog/lash-extension-course-cost/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/prix-formation-extension-cils/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-extension-course-cost/"/>
+  </url>
 </urlset>
