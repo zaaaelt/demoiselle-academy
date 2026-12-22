@@ -132,4 +132,16 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/permis-extension-cils-quebec/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-extension-license/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/blog/materiel-extension-cils-debutante/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/materiel-extension-cils-debutante/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-extension-supplies-list/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/blog/lash-extension-supplies-list/</loc>
+    <lastmod>2026-12-22</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/materiel-extension-cils-debutante/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-extension-supplies-list/"/>
+  </url>
 </urlset>
