@@ -144,4 +144,28 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/materiel-extension-cils-debutante/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-extension-supplies-list/"/>
   </url>
+  <url>
+    <loc>https://demoiselleacademy.com/blog/cils-classique-volume-russe-hybride/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/cils-classique-volume-russe-hybride/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/classic-vs-volume-vs-hybrid-lashes/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/blog/classic-vs-volume-vs-hybrid-lashes/</loc>
+    <lastmod>2026-12-23</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/cils-classique-volume-russe-hybride/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/classic-vs-volume-vs-hybrid-lashes/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/blog/salaire-technicienne-cils-montreal/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/salaire-technicienne-cils-montreal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-tech-income-canada/"/>
+  </url>
+  <url>
+    <loc>https://demoiselleacademy.com/en/blog/lash-tech-income-canada/</loc>
+    <lastmod>2026-12-24</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://demoiselleacademy.com/blog/salaire-technicienne-cils-montreal/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://demoiselleacademy.com/en/blog/lash-tech-income-canada/"/>
+  </url>
 </urlset>
