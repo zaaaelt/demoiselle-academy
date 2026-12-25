@@ -452,6 +452,18 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
  .wa svg{width:24px;height:24px}
  .sec{padding:50px 0}
 }
+/* haut de page « désir » : l'histoire de Zahira avant le produit */
+.hero .deviens{font-family:'Great Vibes',cursive;color:var(--rose);font-size:clamp(38px,9vw,60px);line-height:1;margin:18px 0 -6px}
+.hero .bigname{margin-top:0}
+.hero .pitch{margin-top:14px}
+.hero .sign{font-size:14px;margin:-10px auto 24px;max-width:520px}
+.hero .sign b{font-family:'Great Vibes',cursive;font-weight:400;font-size:30px;line-height:1;color:var(--rose);margin-right:8px}
+.hero-img img{object-position:50% 12%}
+.creed{padding:46px 0}
+.creed .tt{margin-bottom:22px}
+@media(max-width:899px){.hero-img{order:-1;height:250px}.hero-txt{padding-top:24px}.hero .deviens{margin-top:12px}}
+@media(max-width:480px){.hero h1.kicker{font-size:11.5px;letter-spacing:.2em}}
+@media(min-width:900px){.hero .sign{margin-left:0}.hero-img img{position:absolute;inset:0}}
 </style>
 </head>
 <body>
@@ -461,7 +473,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   Pour changer un prix, change le montant dans le lien ET le texte du bouton.
   Stripe perso Demoiselle (liens buy.stripe.com, JAMAIS le Stripe d'Olaé) = bouton principal « Acheter ». PayPal reste en lien « ou payer avec PayPal ». WhatsApp reste en option sous chaque bouton.
 -->
-<div class="band"><b>Formations en ligne</b> PDF reçu dans la journée · accès à vie</div>
+<div class="band"><b>L'académie</b> Le métier, appris d'une pro de salon</div>
 <header>
   <div class="wrap">
     <a class="brand" href="#">Demoiselle<small>Academy</small></a>
@@ -481,36 +493,46 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   <div class="hero-grid">
     <div class="hero-txt">
       <h1 class="kicker">Formation extension de cils en ligne</h1>
-      <div class="bigname" aria-hidden="true">Demoiselle</div>
-      <div class="sub">academy · édition 2026</div>
-      <p class="pitch">Apprends un métier de la beauté qui paie, <em>à ton rythme</em>, avec une formatrice qui a ouvert 2 salons.</p>
-      <p class="desc">Apprends à poser des extensions de cils depuis chez toi, avec un PDF de 53 pages et des photos de chaque geste. Plus de 14 ans de métier, écrits étape par étape. Aussi : lash lift, volume russe, lipo/RF, butt lift. Dès 59 $ CA, en français et en anglais, au Canada comme aux USA.</p>
+      <p class="deviens">Deviens une</p>
+      <div class="bigname">Demoiselle</div>
+      <p class="pitch">La pro précise et soignée <em>qu'on recommande à ses amies.</em></p>
+      <p class="desc">J'ai acheté mon premier salon à 23 ans. À 29 ans, j'en ai ouvert un deuxième en plein centre-ville de Montréal. Ici, je te transmets ce que j'aurais aimé savoir avant ma première cliente.</p>
+      <p class="sign"><b>Zahira</b> fondatrice, formatrice depuis 2018</p>
       <div class="ctas">
-        <a class="btn rose" href="#cils">Voir la formation cils · 59 $</a>
-        <a class="btn ghost" href="#offres">Toutes les formules</a>
+        <a class="btn rose" href="#cils">Je commence par les cils</a>
+        <a class="btn ghost" href="#apropos">Mon histoire</a>
       </div>
       <div class="chips">
-        <span>PDF reçu le jour même</span>
-        <span>Accès à vie</span>
         <span>Débutantes bienvenues</span>
-        <span>Paiement sécurisé par carte ou PayPal</span>
+        <span>À ton rythme, depuis chez toi</span>
+        <span>Dès 59 $ CA</span>
       </div>
     </div>
     <div class="hero-img">
-      <img src="hero.webp" width="1241" height="855" alt="Portrait en noir et blanc, couverture de la formation Demoiselle Academy" fetchpriority="high">
-      <div class="stamp"><div class="s1">Demoiselle</div><div class="s2">Academy · Montréal</div></div>
+      <img src="portrait.webp" width="720" height="1280" alt="Zahira, fondatrice et formatrice de Demoiselle Academy, un café à la main dans son studio" fetchpriority="high">
     </div>
   </div>
 </section>
 
 <div class="proofband" aria-label="En bref">
   <div class="wrap">
-    <div><b>2012</b><span>Esthéticienne depuis</span></div>
-    <div><b>2</b><span>Salons ouverts</span></div>
+    <div><b>2012</b><span>Diplômée en cils</span></div>
+    <div><b>23 ans</b><span>Mon premier salon</span></div>
+    <div><b>29 ans</b><span>Le 2e, à Montréal</span></div>
     <div><b>4 pays</b><span>Où j'ai formé</span></div>
-    <div><b>FR + EN</b><span>Formations bilingues</span></div>
   </div>
 </div>
+
+<section id="demoiselle" class="sec plain creed">
+  <div class="wrap">
+    <div class="tt"><h2 class="mid">Une Demoiselle, ça se reconnaît</h2></div>
+    <div class="why">
+      <div><b>Elle est précise</b><p>Elle isole chaque cil. Sa pose est nette, même de tout près.</p></div>
+      <div><b>Elle est soignée</b><p>Son poste, ses gestes, sa fiche cliente : on se sent entre de bonnes mains.</p></div>
+      <div><b>Elle est exigeante</b><p>Elle sait dire non quand un cil est trop fragile. C'est pour ça qu'on lui fait confiance.</p></div>
+    </div>
+  </div>
+</section>
 
 <section id="cils" class="sec b">
   <div class="wrap">
