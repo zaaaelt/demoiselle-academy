@@ -491,11 +491,23 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
  .wa svg{width:24px;height:24px}
  .sec{padding:50px 0}
 }
+/* haut de page « désir » : l'histoire de Zahira avant le produit */
+.hero .deviens{font-family:'Great Vibes',cursive;color:var(--rose);font-size:clamp(38px,9vw,60px);line-height:1;margin:18px 0 -6px}
+.hero .bigname{margin-top:0}
+.hero .pitch{margin-top:14px}
+.hero .sign{font-size:14px;margin:-10px auto 24px;max-width:520px}
+.hero .sign b{font-family:'Great Vibes',cursive;font-weight:400;font-size:30px;line-height:1;color:var(--rose);margin-right:8px}
+.hero-img img{object-position:50% 12%}
+.creed{padding:46px 0}
+.creed .tt{margin-bottom:22px}
+@media(max-width:899px){.hero-img{order:-1;height:250px}.hero-txt{padding-top:24px}.hero .deviens{margin-top:12px}}
+@media(max-width:480px){.hero h1.kicker{font-size:11.5px;letter-spacing:.2em}}
+@media(min-width:900px){.hero .sign{margin-left:0}.hero-img img{position:absolute;inset:0}}
 </style>
 </head>
 <body>
 <!-- English page (SEO USA / Canada). Same Stripe links as the French page: Stripe shows USD, CAD or EUR depending on the buyer. -->
-<div class="band"><b>Online courses</b> PDF the same day · lifetime access</div>
+<div class="band"><b>The academy</b> The craft, taught by a real salon pro</div>
 <header>
   <div class="wrap">
     <a class="brand" href="./">Demoiselle<small>Academy</small></a>
@@ -514,36 +526,46 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
   <div class="hero-grid">
     <div class="hero-txt">
       <h1 class="kicker">Online lash extension course</h1>
-      <div class="bigname" aria-hidden="true">Demoiselle</div>
-      <div class="sub">academy · 2026 edition</div>
-      <p class="pitch">Learn a beauty skill that pays, <em>at your own pace</em>, with a trainer who opened 2 salons.</p>
-      <p class="desc">Learn classic lash extensions from home with a 53-page PDF and a photo for every step. 14+ years in the business, written step by step. Also: lash lift, Russian volume, cavitation/RF, butt lift. From $59 CAD (about $43 USD), in English and French, for the US and Canada.</p>
+      <p class="deviens">Become a</p>
+      <div class="bigname">Demoiselle</div>
+      <p class="pitch">The precise, polished artist <em>clients tell their friends about.</em></p>
+      <p class="desc">I bought my first salon at 23. At 29, I opened a second one in downtown Montreal. Here, I teach you what I wish I had known before my first client.</p>
+      <p class="sign"><b>Zahira</b> founder, trainer since 2018</p>
       <div class="ctas">
-        <a class="btn rose" href="#course">See the lash course · $59</a>
-        <a class="btn ghost" href="#pricing">All options</a>
+        <a class="btn rose" href="#course">Start with lashes</a>
+        <a class="btn ghost" href="#about">My story</a>
       </div>
       <div class="chips">
-        <span>PDF the same day</span>
-        <span>Lifetime access</span>
         <span>Beginners welcome</span>
-        <span>Secure card or PayPal checkout</span>
+        <span>At your own pace, from home</span>
+        <span>From $59 CAD (about $43 USD)</span>
       </div>
     </div>
     <div class="hero-img">
-      <img src="../hero.webp" width="1241" height="855" alt="Black and white portrait, cover of the Demoiselle Academy lash course" fetchpriority="high">
-      <div class="stamp"><div class="s1">Demoiselle</div><div class="s2">Academy · Montréal</div></div>
+      <img src="../portrait.webp" width="720" height="1280" alt="Zahira, founder and trainer of Demoiselle Academy, holding a coffee in her studio" fetchpriority="high">
     </div>
   </div>
 </section>
 
 <div class="proofband" aria-label="At a glance">
   <div class="wrap">
-    <div><b>2012</b><span>Lash artist since</span></div>
-    <div><b>2</b><span>Salons opened</span></div>
+    <div><b>2012</b><span>Certified in lashes</span></div>
+    <div><b>Age 23</b><span>My first salon</span></div>
+    <div><b>Age 29</b><span>My 2nd, in Montreal</span></div>
     <div><b>4 countries</b><span>Where I trained students</span></div>
-    <div><b>EN + FR</b><span>Bilingual courses</span></div>
   </div>
 </div>
+
+<section id="demoiselle" class="sec plain creed">
+  <div class="wrap">
+    <div class="tt"><h2 class="mid">You can always spot a Demoiselle</h2></div>
+    <div class="why">
+      <div><b>She is precise</b><p>She isolates every lash. Her sets look clean, even up close.</p></div>
+      <div><b>She is polished</b><p>Her station, her technique, her client form: you know you're in good hands.</p></div>
+      <div><b>She has standards</b><p>She says no when a lash is too fragile. That's why clients trust her.</p></div>
+    </div>
+  </div>
+</section>
 
 <section id="course" class="sec">
   <div class="wrap">
