@@ -150,9 +150,10 @@
  ]
 }
 </script>
+<link rel="preload" as="image" href="portrait.webp" fetchpriority="high">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap"></noscript>
 <style>
 /* Même DA que les livrets de formation : papier déchiré, Bodoni Moda, Jost, bandes roses, photos noir et blanc */
 :root{--paper:#ecebe9;--paper2:#f5f5f3;--pink:#e9c6db;--pink-soft:rgba(233,198,219,.45);--rose:#d9579b;--ink:#2f2a2b;--muted:#6f6668;--line:#e3d2da;--gold:#b08a4a}
@@ -683,9 +684,9 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
       <img src="eye2.jpg" width="304" height="164" alt="Cils rehaussés et teintés après un lash lift" loading="lazy">
     </div>
     <div class="poses">
-      <video src="pose1.mp4" poster="pose1.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 1"></video>
-      <video src="pose2.mp4" poster="pose2.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 2"></video>
-      <video src="pose3.mp4" poster="pose3.jpg" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 3"></video>
+      <video src="pose1.mp4" poster="pose1.webp" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 1"></video>
+      <video src="pose2.mp4" poster="pose2.webp" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 2"></video>
+      <video src="pose3.mp4" poster="pose3.webp" autoplay muted loop playsinline preload="metadata" aria-label="Pose d'extensions de cils réalisée par Zahira, vidéo 3"></video>
     </div>
   </div>
 </section>
@@ -1128,7 +1129,7 @@ footer{background:var(--pink);padding:16px 0 96px;font-size:12px;text-align:cent
 </main>
 
 <footer>
-  <div class="wrap">© 2026 Demoiselle Academy · Formations beauté et contenus pour les pros · <a href="formations/">Toutes les formations</a> · <a href="formation-extension-cils/">Formation extension de cils en ligne</a> · <a href="formation-lash-lift/">Formation lash lift</a> · <a href="formation-volume-russe/">Formation volume russe</a> · <a href="formation-lipocavitation-radiofrequence/">Formation lipocavitation &amp; RF</a> · <a href="formation-butt-lift-maderotherapie/">Formation butt lift</a> · <a href="formation-laser-ipl-carbon-peel/">Formation laser, IPL &amp; carbon peel</a> · <a href="confidentialite/">Politique de confidentialité</a></div>
+  <div class="wrap">© 2026 Demoiselle Academy · Formations beauté et contenus pour les pros · <a href="formations/">Toutes les formations</a> · <a href="blog/">Blog</a> · <a href="formation-extension-cils/">Formation extension de cils en ligne</a> · <a href="formation-lash-lift/">Formation lash lift</a> · <a href="formation-volume-russe/">Formation volume russe</a> · <a href="formation-lipocavitation-radiofrequence/">Formation lipocavitation &amp; RF</a> · <a href="formation-butt-lift-maderotherapie/">Formation butt lift</a> · <a href="formation-laser-ipl-carbon-peel/">Formation laser, IPL &amp; carbon peel</a> · <a href="confidentialite/">Politique de confidentialité</a></div>
 </footer>
 
 <div class="sticky"><div>Formation cils<b>59 $ <small style="font-size:13px;color:var(--muted)">CA</small></b></div><a class="btn rose" href="#cils">Voir</a></div>
