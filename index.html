@@ -22,44 +22,196 @@
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%23e07a98'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='34' text-anchor='middle' fill='%23fff'%3ED%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org",
-  "@graph": [
-    {"@type": "Organization", "@id": "#org", "name": "Demoiselle Academy", "url": "https://demoiselleacademy.com/",
-     "logo": "https://demoiselleacademy.com/portrait.webp", "areaServed": ["CA", "US"],
-     "sameAs": ["https://instagram.com/demoisellemedspaacademy", "https://www.tiktok.com/@demois.elle__"]},
-    {"@type": "Course", "@id": "#cils", "name": "Formation extension de cils classique en ligne (PDF)", "inLanguage": ["fr", "en"],
-     "description": "Formation extension de cils en ligne pour débutantes : anatomie des cils, outils, colle, préparation, lash mapping, techniques d'application, stickies et erreurs, remplissage et dépose, allergies et irritations, après-soin. PDF de 53 pages avec photos, en français et en anglais.",
-     "url": "https://demoiselleacademy.com/#cils", "image": "https://demoiselleacademy.com/hero.webp",
-     "educationalLevel": "Beginner", "teaches": ["Pose d'extensions de cils classique", "Lash mapping", "Isolation", "Remplissage", "Dépose"],
-     "provider": {"@id": "#org"},
-     "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD", "availability": "https://schema.org/InStock", "url": "https://demoiselleacademy.com/#cils"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online", "courseWorkload": "PT10H"}},
-    {"@type": "Course", "name": "Formation lash lift et teinture de cils (PDF)", "inLanguage": ["fr", "en"],
-     "description": "Boucliers, produits, temps de pose, teinture, après-soin, fiche cliente et quiz. Disponible en français et en anglais.",
-     "provider": {"@id": "#org"},
-     "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
-    {"@type": "Course", "name": "Formation lipocavitation et radiofréquence (PDF)", "inLanguage": ["fr", "en"],
-     "description": "Cavitation et radiofréquence, contre-indications, séance pas à pas, réglages par zone, réactions, quiz et fiche de consentement. Disponible en français et en anglais.",
-     "provider": {"@id": "#org"},
-     "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
-    {"@type": "Course", "name": "Formation butt lift et madérothérapie (PDF)", "inLanguage": "fr",
-     "description": "Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, protocoles, contre-indications.",
-     "provider": {"@id": "#org"},
-     "offers": {"@type": "Offer", "category": "Paid", "price": "59", "priceCurrency": "CAD"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
-    {"@type": "Course", "name": "Formation volume russe et techniques avancées (PDF)", "inLanguage": ["fr", "en"],
-     "description": "Niveau avancé pour lash techs : éventails à la pince et au doigt, mega volume, wet look, wispy, anime, fox eye, mapping avancé, rétention.",
-     "provider": {"@id": "#org"},
-     "offers": {"@type": "Offer", "category": "Paid", "price": "89", "priceCurrency": "CAD"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}},
-    {"@type": "Course", "name": "Pack Laser avancé : IPL, laser et carbon peel (PDF)", "inLanguage": ["fr", "en"],
-     "description": "Pour les pros qui ont déjà des notions en laser : IPL, épilation laser (alexandrite, diode, Nd:YAG), carbon peel, réglages, phototypes, contre-indications, sécurité.",
-     "provider": {"@id": "#org"},
-     "offers": {"@type": "Offer", "category": "Paid", "price": "149", "priceCurrency": "CAD"},
-     "hasCourseInstance": {"@type": "CourseInstance", "courseMode": "Online"}}
-  ]
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "@id": "https://demoiselleacademy.com/#org",
+   "name": "Demoiselle Academy",
+   "url": "https://demoiselleacademy.com/",
+   "logo": "https://demoiselleacademy.com/portrait.webp",
+   "areaServed": [
+    "CA",
+    "US"
+   ],
+   "sameAs": [
+    "https://instagram.com/demoisellemedspaacademy",
+    "https://www.tiktok.com/@demois.elle__"
+   ],
+   "founder": {
+    "@id": "https://demoiselleacademy.com/#zahira"
+   }
+  },
+  {
+   "@type": "Person",
+   "@id": "https://demoiselleacademy.com/#zahira",
+   "name": "Zahira",
+   "jobTitle": "Formatrice en esthétique et fondatrice de Demoiselle Academy",
+   "description": "Certifiée en extension de cils depuis 2012 et formatrice depuis 2018. A ouvert deux salons, dont un au centre-ville de Montréal, et a donné des formations à Montréal, Toronto, Miami, en France et au Maroc.",
+   "image": "https://demoiselleacademy.com/portrait.webp",
+   "url": "https://demoiselleacademy.com/#apropos",
+   "worksFor": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "knowsAbout": [
+    "Extension de cils",
+    "Volume russe",
+    "Lash lift",
+    "Lipocavitation",
+    "Radiofréquence",
+    "Madérothérapie",
+    "Laser IPL",
+    "Carbon peel"
+   ],
+   "knowsLanguage": [
+    "fr",
+    "en"
+   ]
+  },
+  {
+   "@type": "Course",
+   "@id": "#cils",
+   "name": "Formation extension de cils classique en ligne (PDF)",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "description": "Formation extension de cils en ligne pour débutantes : anatomie des cils, outils, colle, préparation, lash mapping, techniques d'application, stickies et erreurs, remplissage et dépose, allergies et irritations, après-soin. PDF de 53 pages avec photos, en français et en anglais.",
+   "url": "https://demoiselleacademy.com/#cils",
+   "image": "https://demoiselleacademy.com/hero.webp",
+   "educationalLevel": "Beginner",
+   "teaches": [
+    "Pose d'extensions de cils classique",
+    "Lash mapping",
+    "Isolation",
+    "Remplissage",
+    "Dépose"
+   ],
+   "provider": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "59",
+    "priceCurrency": "CAD",
+    "availability": "https://schema.org/InStock",
+    "url": "https://demoiselleacademy.com/#cils"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online",
+    "courseWorkload": "PT10H"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Formation lash lift et teinture de cils (PDF)",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "description": "Boucliers, produits, temps de pose, teinture, après-soin, fiche cliente et quiz. Disponible en français et en anglais.",
+   "provider": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "59",
+    "priceCurrency": "CAD"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Formation lipocavitation et radiofréquence (PDF)",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "description": "Cavitation et radiofréquence, contre-indications, séance pas à pas, réglages par zone, réactions, quiz et fiche de consentement. Disponible en français et en anglais.",
+   "provider": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "59",
+    "priceCurrency": "CAD"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Formation butt lift et madérothérapie (PDF)",
+   "inLanguage": "fr",
+   "description": "Butt lift sans chirurgie et madérothérapie : déroulé d'une séance, protocoles, contre-indications.",
+   "provider": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "59",
+    "priceCurrency": "CAD"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Formation volume russe et techniques avancées (PDF)",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "description": "Niveau avancé pour lash techs : éventails à la pince et au doigt, mega volume, wet look, wispy, anime, fox eye, mapping avancé, rétention.",
+   "provider": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "89",
+    "priceCurrency": "CAD"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+   }
+  },
+  {
+   "@type": "Course",
+   "name": "Pack Laser avancé : IPL, laser et carbon peel (PDF)",
+   "inLanguage": [
+    "fr",
+    "en"
+   ],
+   "description": "Pour les pros qui ont déjà des notions en laser : IPL, épilation laser (alexandrite, diode, Nd:YAG), carbon peel, réglages, phototypes, contre-indications, sécurité.",
+   "provider": {
+    "@id": "https://demoiselleacademy.com/#org"
+   },
+   "offers": {
+    "@type": "Offer",
+    "category": "Paid",
+    "price": "149",
+    "priceCurrency": "CAD"
+   },
+   "hasCourseInstance": {
+    "@type": "CourseInstance",
+    "courseMode": "Online"
+   }
+  }
+ ]
 }
 </script>
 <script type="application/ld+json">
