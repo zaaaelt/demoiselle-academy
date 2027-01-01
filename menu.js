@@ -18,7 +18,7 @@
     ['Combien tu peux gagner', '/#revenus'],
     ['Qui suis-je', '/#apropos'],
     ['Guide gratuit', '/#guide'],
-    ['Pour les pros', '/#noel'],
+    ['Pour les pros', '/#pros'],
     ['Questions fréquentes', '/#faq'],
     ['Espace élève', '/app/'],
     ['Contact WhatsApp', WA, 0, 1],
